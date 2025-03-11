@@ -5,5 +5,7 @@ def greet(input):
         return("WHAT?")
 
 greeting = input("HI ")
-greet(greeting)
+print(greet(greeting))
+
+
 
