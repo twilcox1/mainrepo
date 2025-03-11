@@ -1,8 +1,8 @@
 def greet(input):
     if "hello" in input:
-        print("HELLO THERE")
+        return("HELLO THERE")
     else:
-        print("WHAT?")
+        return("WHAT?")
 
-greet("HELLO, computer")
+greet("hello, computer")
 
