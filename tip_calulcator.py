@@ -7,10 +7,13 @@ def main():
 
 def dollars_to_float(d):
     a = float(d)
+    return a
+
 
 
 def percent_to_float(p):
-    b = 
+    b = float(p)
+    return 
 
 
 main()
