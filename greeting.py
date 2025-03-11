@@ -4,5 +4,6 @@ def greet(input):
     else:
         return("WHAT?")
 
-greet("hello, computer")
+greeting = input("HI ")
+greet(greeting)
 
