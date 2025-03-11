@@ -4,7 +4,7 @@ def get_guess():
 
 def main():
     guess = get_guess()
-    if guess == "50":
+    if int(guess) == 50:
         print("Correct!")
     else:
         print("WRONG")
