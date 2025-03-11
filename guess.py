@@ -3,4 +3,7 @@ def get_guess():
     return guess
 
 def main():
-    guess = get_guess
+    guess = get_guess()
+    print(guess)
+
+main()
