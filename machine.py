@@ -1,6 +1,7 @@
 emoticon = "v.v"
 
 def main():
+    global
     say("is anyone there?")
     emoticon = ":D"
     say("oh, hi!")
