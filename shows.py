@@ -10,7 +10,10 @@ SHOWS = [
 ]
 
 def main():
+    cleaned_shows = []
+
     for show in SHOWS:
-        print(show.strip().title())
+        cleaned_shows.append(show.strip().title())
+        print(cleaned_shows)
 
 main()
