@@ -1,8 +1,7 @@
-def main():
-faces = input()
-text = convert(faces)
-print(text)
+print("How're you?")
+a = input()
 
-main()
+convertface = a.replace(":(", "🙁").replace(":)", "🙂")
 
+print(convertface)
 
