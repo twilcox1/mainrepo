@@ -6,11 +6,11 @@ def main():
 
 
 def dollars_to_float(d):
-    # TODO
+    a = float(d)
 
 
 def percent_to_float(p):
-    # TODO
+    b = 
 
 
 main()
