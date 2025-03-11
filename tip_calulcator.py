@@ -12,8 +12,8 @@ def dollars_to_float(d):
 
 
 def percent_to_float(p):
-    b = float(p)
-    return p
+    b = float(p / 100)
+    return b
 
 
 main()
