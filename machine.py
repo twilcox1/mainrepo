@@ -2,6 +2,7 @@ emoticon = "v.v"
 
 def main():
     say("is anyone there?")
+    emoticon = ":D"
     say("oh, hi!")
 
 
