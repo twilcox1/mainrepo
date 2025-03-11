@@ -1,2 +1,3 @@
-a = print(input("what is up?"))
-print(a)
+print("What is up?")
+a = input()
+print(a.replace(" ", "..."))
