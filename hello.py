@@ -1,3 +1,3 @@
 a = "APPLE"
-b = a.lower
-print(b)
+print(lower(a))
+
