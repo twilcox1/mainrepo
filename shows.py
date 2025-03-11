@@ -11,6 +11,6 @@ SHOWS = [
 
 def main():
     for show in SHOWS:
-        print(show.title())
+        print(show.strip().title())
 
 main()
