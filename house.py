@@ -1,9 +1,9 @@
 name = input("What's your name? ")
 match name:
-    case "Harry":
+    case "Harry" | "hermione" | "Ron":
         print("Gryffindor")
-    case "Hermione":
-        print("Gryyfindor")
+##    case "Hermione":
+##        print("Gryyfindor")
     case _:
         print("go away")
 
