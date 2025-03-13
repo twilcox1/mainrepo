@@ -12,5 +12,8 @@ else:
     print("Grade: F")
 
     ##if 90 <= score <= 100: works as well
+    ## if score >= 90:
+    ## if score >= 80:
+    ## if score >= 70:
 
 
