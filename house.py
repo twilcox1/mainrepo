@@ -2,7 +2,11 @@ name = input("What's your name? ")
 match name:
     case "Harry":
         print("Gryffindor")
-    case "Hermione
+    case "Hermione":
+        print("Gryyfindor")
+    case _:
+        print("go away")
+
 
 
 
