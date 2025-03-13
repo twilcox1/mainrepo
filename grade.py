@@ -11,4 +11,6 @@ elif score >= 60 and score < 70:
 else:
     print("Grade: F")
 
+    ##if 90 <= score <= 100: works as well
+
 
