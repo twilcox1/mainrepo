@@ -4,12 +4,15 @@ def main():
 
     if difficulty == "Difficult":
         if players == "Multiplayer":
-
+            recommend("Poker")
         else:
+            recommend("Klondike")
     else:
-        if players == "Multiplayer"
+        if players == "Multiplayer":
+            recommend("Hearts")
         else:
-            
+            recommend("Clock")
+
 
 
 
