@@ -3,7 +3,9 @@ def main():
     playercount = input("Multiplayer or Singleplayer")
 
     if difficulty == "Difficult":
+    else:
         
+
 
 
 
