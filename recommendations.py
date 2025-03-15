@@ -1,6 +1,7 @@
 def main():
     difficulty = input("Difficult or casual?")
-    if difficulty == "Difficult"
+    if difficulty == "Difficult" or difficulty == "Casual":
+        
     playercount = input("Multiplayer or Singleplayer")
 
     if difficulty == "Difficult":
