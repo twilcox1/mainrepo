@@ -1,4 +1,7 @@
 def main():
+    difficulty = input("Difficult or casual?")
+    playercount = input("Multiplayer or Singleplayer")
+
 
 
 def recommend(game):
