@@ -3,12 +3,12 @@ def main():
     playercount = input("Multiplayer or Singleplayer")
 
     if difficulty == "Difficult":
-        if players == "Multiplayer":
+        if playercount == "Multiplayer":
             recommend("Poker")
         else:
             recommend("Klondike")
     else:
-        if players == "Multiplayer":
+        if playercount == "Multiplayer":
             recommend("Hearts")
         else:
             recommend("Clock")
