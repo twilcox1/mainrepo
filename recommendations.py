@@ -5,10 +5,10 @@ def main():
     if difficulty == "Difficult":
         if playercount == "Multiplayer":
             recommend("Poker")
-        elif playercount == "SinglePlayer":
+        elif playercount == "Singleplayer":
             recommend("Klondike")
         else:
-            recommend("Enter a valid number of players")
+            print("Enter a valid number of players")
     elif difficulty == "Casual":
         if playercount == "Multiplayer":
             recommend("Hearts")
