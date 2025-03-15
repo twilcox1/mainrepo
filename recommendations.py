@@ -1,9 +1,13 @@
 def main():
     difficulty = input("Difficult or casual?")
     if not (difficulty == "Difficult" or difficulty == "Casual"):
-        print("Enter a valid number of players")
+        print("Enter a valid difficulty")
+        return
 
     playercount = input("Multiplayer or Singleplayer")
+    if not (playercount == "Singleplayer" or playercount == "Multiplayer"):
+        print("Enter a valid number of players")
+        return
 
     if difficulty == "Difficult":
         if playercount == "Multiplayer":
@@ -17,8 +21,6 @@ def main():
             recommend("Hearts")
         elif playercount == "Singleplayer":
             recommend("Clock")
-        else:
-            print("Enter a valid number of players")
 
 
 
