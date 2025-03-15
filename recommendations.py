@@ -12,10 +12,13 @@ def main():
     elif difficulty == "Casual":
         if playercount == "Multiplayer":
             recommend("Hearts")
-    elif playercount == "Singleplayer":
+        elif playercount == "Singleplayer":
             recommend("Clock")
         else:
-           
+            print("Enter a valid number of players")
+    else:
+        print("enter a valid difficulty")
+
 
 
 
