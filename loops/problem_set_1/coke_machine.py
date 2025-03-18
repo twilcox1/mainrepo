@@ -4,6 +4,7 @@
 
 
 amount_due = 50
+change_due = 0
 
 while amount_due > 0:
     print(f"amount due: {amount_due}")
@@ -14,6 +15,9 @@ while amount_due > 0:
         amount_due = amount_due - 10
     elif amount_paid == 5:
         amount_due = amount_due - 5
+
+    else:
+        print("please input a valid option")
 
 
 
