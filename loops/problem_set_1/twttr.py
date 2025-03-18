@@ -3,8 +3,12 @@ def main():
     print(remove_vowel(twt))
 
 def remove_vowel(i):
+    apple = ""
     for letter in i:
-        if letter !in 
+        if letter not in "aeiou":
+            apple + letter
+        return apple
+
 
 
 
