@@ -8,4 +8,6 @@ def main():
         moisture = sample()
         print(f"moisture is {moisture}%")
 
+    print("time to water")
+
 main()
