@@ -18,6 +18,8 @@ while amount_due > 0:
 
     else:
         print("please input a valid option")
+if amount_due < 0:
+    change_due = change_due + 
 
 
 
