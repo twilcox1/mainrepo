@@ -3,8 +3,7 @@ def main():
     print(camel_case(string))
 
 def camel_case(i):
-    for c in i:
-        print(c)
+    
 
 main()
 
