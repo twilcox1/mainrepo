@@ -1,5 +1,5 @@
 import sys
-
+## touples are better only if you will never need to change the value
 
 def main():
     coordinate_tuple = (42.376, -71.115)
