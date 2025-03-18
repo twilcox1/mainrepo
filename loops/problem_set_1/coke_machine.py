@@ -4,9 +4,10 @@ while True:
     paid = int(input("Insert Coin: "))
     if paid == 25 or paid == 10 or paid == 5 and amount_due > 0:
         amount_due -= paid
-    elif amount_due <= 0:
+    elif amount_due < 0:
          print(f"change due: {amount_due / -1}")
-         return False
+    else:
+        break
 
 
 
