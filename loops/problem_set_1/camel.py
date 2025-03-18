@@ -3,9 +3,16 @@ def main():
     print(snake_case(string))
 
 def snake_case(i):
+    new = ""
     for char in i:
-        if char.isupper():
-            
+        if char.islower():
+            new + char
+        elif char.isupper():
+            new + "_" + char.casefold()
+        return new
+
+
+
 
 
 
