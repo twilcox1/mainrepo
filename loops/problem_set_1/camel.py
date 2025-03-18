@@ -1,11 +1,12 @@
 def main():
     string = input("enter camelCase: ")
-    print(camel_case(string))
+    print(snake_case(string))
 
-def camel_case(i):
+def snake_case(i):
     for char in i:
         if char.isupper():
             
+
 
 
 main()
