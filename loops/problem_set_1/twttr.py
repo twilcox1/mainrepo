@@ -3,6 +3,7 @@ def main():
     print(remove_vowel(twt))
 
 def remove_vowel(i):
-    return i in "aeiou"
+    if i in "aeiou"
+    
 
 main()
