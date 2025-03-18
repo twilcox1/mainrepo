@@ -1,4 +1,5 @@
 def main():
-    coordinates =
+    coordinates = (42.376, -71.115)
+    print(coordinates)
 
 main()
