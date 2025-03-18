@@ -5,7 +5,7 @@ def main():
 def camel_case(i):
     for char in i:
         if char.isupper():
-            snake
+            
 
 
 main()
