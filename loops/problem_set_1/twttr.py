@@ -4,8 +4,8 @@ def main():
 
 def remove_vowel(i):
     for letter in i:
-        if letter in "aeiou":
-            i.replace("")
+        if i in "a e i o u":
+            letter.replace("")
             return letter
 
 
