@@ -5,10 +5,10 @@ new = ""
 def snake_case(i):
     for char in i:
         if char.islower():
-            new + char
+            new += char
         elif char.isupper():
             new + "_" + char.casefold()
-        return new
+    return new
 
 
 
