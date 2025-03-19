@@ -5,11 +5,10 @@ def main():
 def get_int():
     while True:
         try:
-            x = int(input("What is x? "))
+            return int(input("What is x? "))
+            ##x = int(input("What is x? "))
         except ValueError:
             print("x is not an integer")
-        else:
-            return x
 
 main()
 
