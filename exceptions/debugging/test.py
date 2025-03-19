@@ -1,4 +1,4 @@
-x = float(input("what is fraction? "))
+x = eval(input("what is fraction? "))
 
 print(x)
 
