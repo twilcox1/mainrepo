@@ -7,10 +7,26 @@ def main():
 
 
 def is_valid(s):
-    for char in s:
-            if char[:2].isdigit() == True:
-                 continue
-            if char[:]
+    if len(s) > 6 or len(s) < 2:
+        return False
+    if not s[:2].isalpha():
+        return False
+    num_found = False
+    for index, char in enumerate(s):
+        if char.isdigit():
+            if char == "0" and not num_found:
+                return False
+            num_found = True
+        elif num_found:
+            return False
+    if not s.isalnum():
+        return False
+    return True
+
+
+
+
+
 
 
     ...
