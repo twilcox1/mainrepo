@@ -6,6 +6,8 @@ def get_fraction(x):
     while True:
         try:
             answer = input(x)
+            if eval(answer) > 1:
+                pass
         except NameError:
             pass
         except ZeroDivisionError:
