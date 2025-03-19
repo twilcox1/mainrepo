@@ -5,7 +5,7 @@ def main():
 def get_fraction(x):
     while True:
         try:
-            answer = input(x)
+            answer = eval(input(x))
             if eval(answer) > 1:
                 pass
             if eval(answer) < 0:
