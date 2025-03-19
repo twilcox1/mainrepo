@@ -1,0 +1,2 @@
+def main():
+    fraction = input()
