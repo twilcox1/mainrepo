@@ -1,11 +1,11 @@
 def main():
-    x = get_int()
+    x = get_int("what's x? ")
     print(F"x is {x}")
 
-def get_int():
+def get_int(prompt):
     while True:
         try:
-            return int(input("What is x? "))
+            return int(input(prompt))
             ##x = int(input("What is x? "))
         except ValueError:
             pass
