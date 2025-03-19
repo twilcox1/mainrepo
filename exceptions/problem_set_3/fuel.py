@@ -10,6 +10,8 @@ def get_fraction(x):
                 pass
             if eval(answer) < 0:
                 pass
+            else:
+                return answer
         except NameError:
             pass
         except ZeroDivisionError:
