@@ -5,5 +5,9 @@ def main():
 def get_fraction(x):
     while True:
         try:
-            return
+            return eval(input(x *2))
+        except NameError:
+            pass
+main()
+
 
