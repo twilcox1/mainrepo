@@ -5,8 +5,10 @@ def main():
 def get_fraction(x):
     while True:
         try:
-            return eval(input(x))
+            answer = 
         except NameError:
+            pass
+        except ZeroDivisionError:
             pass
 main()
 
