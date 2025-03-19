@@ -1,3 +1,7 @@
+def main():
+    x = get_int()
+    print(F"x is {x}")
+
 def get_int():
     while True:
         try:
@@ -8,6 +12,6 @@ def get_int():
             break
     return x
 
-get_int()
+main()
 
 
