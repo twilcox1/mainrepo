@@ -1,7 +1,7 @@
 def main():
     fraction = get_fraction("What is the fraction? ")
     fraction = fraction * 100
-    if fraction > 99:
+    if fraction >= 99:
         print("F")
     elif fraction < 1:
         print("E")
@@ -21,6 +21,8 @@ def get_fraction(x):
         except NameError:
             pass
         except ZeroDivisionError:
+            pass
+        except Exception:
             pass
 main()
 
