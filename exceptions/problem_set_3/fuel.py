@@ -3,7 +3,7 @@ def main():
     fraction = fraction * 100
     if fraction >= 99:
         print("F")
-    elif fraction < 1:
+    elif fraction <= 1:
         print("E")
     else:
         print(f"{int(fraction)}%")
