@@ -6,9 +6,9 @@ def get_fraction(x):
     while True:
         try:
             answer = eval(input(x))
-            if eval(answer) > 1:
+            if answer > 1:
                 pass
-            if eval(answer) < 0:
+            if answer < 0:
                 pass
             else:
                 return answer
