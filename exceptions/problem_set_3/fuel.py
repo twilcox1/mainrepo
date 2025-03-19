@@ -3,8 +3,7 @@ def main():
     print(f"{fraction}")
 
 def get_fraction(x):
-    x, y, z =
     while True:
         try:
-
+            return
 
