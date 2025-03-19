@@ -1,4 +1,4 @@
-x, y, z = input("what is your answer? ")
+x = float(input("what is fraction? "))
+
 print(x)
-print(y)
-print(z)
+
