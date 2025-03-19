@@ -8,6 +8,8 @@ def get_fraction(x):
             answer = input(x)
             if eval(answer) > 1:
                 pass
+            if eval(answer) < 0:
+                pass
         except NameError:
             pass
         except ZeroDivisionError:
