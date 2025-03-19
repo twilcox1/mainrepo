@@ -1,4 +1,4 @@
-x, y, z = input("what is your answer? ").strip()
+x, y, z = input("what is your answer? ")
 print(x)
 print(y)
 print(z)
