@@ -8,7 +8,8 @@ def get_int():
             return int(input("What is x? "))
             ##x = int(input("What is x? "))
         except ValueError:
-            print("x is not an integer")
+            pass
+            ##print("x is not an integer")
 
 main()
 
