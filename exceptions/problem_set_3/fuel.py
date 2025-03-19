@@ -7,9 +7,9 @@ def get_fraction(x):
         try:
             answer = eval(input(x))
             if answer > 1:
-                raise Exception
+                raise NameError
             if answer < 0:
-                pass
+                raise NameError
             else:
                 return answer
         except NameError:
