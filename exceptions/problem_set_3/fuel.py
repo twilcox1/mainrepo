@@ -1,6 +1,12 @@
 def main():
     fraction = get_fraction("What is the fraction? ")
-    print(f"{int(fraction * 100)}%")
+    fraction = fraction * 100
+    if fraction > 99:
+        print("F")
+    elif fraction < 1:
+        print("E")
+    else:
+        print(f"{int(fraction)}%")
 
 def get_fraction(x):
     while True:
