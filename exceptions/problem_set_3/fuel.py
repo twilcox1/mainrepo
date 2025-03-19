@@ -7,7 +7,7 @@ def get_fraction(x):
         try:
             answer = eval(input(x))
             if answer > 1:
-                pass
+                raise Exception
             if answer < 0:
                 pass
             else:
