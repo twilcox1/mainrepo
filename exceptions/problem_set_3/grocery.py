@@ -17,9 +17,10 @@ while True:
         print("")
         break
 
-
-for key, value in groceries.items():
+for key, value in alpha.items():
     print(f"{value} {key}")
+
+
 
 
 
