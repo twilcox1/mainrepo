@@ -15,9 +15,11 @@ total = 0.00
 while True:
     try:
         choice = input("Item: ")
-        total += round(menu[choice], 3)
+        total += float(menu[choice])
         print(f"{total}")
     except Exception:
         pass
+
+
 
 
