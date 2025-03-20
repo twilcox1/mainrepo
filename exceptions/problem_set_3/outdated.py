@@ -16,7 +16,7 @@
 date = (input("enter a date: ")).strip()
 if "/" in date:
     date = date.split("/")
-    for day in date:
+    for day, spot in date:
         date[day]
 
 
