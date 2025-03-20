@@ -2,8 +2,6 @@ g = {
 
 }
 
-a = input("what ")
-
-g['a']: = 1
-
+g.update("apple": 1)
+g.update("apple": 
 print(g)
