@@ -14,7 +14,7 @@ while True:
 
         print(groceries)
     except Exception:
-        break
+        print("wow")
 
 
 
