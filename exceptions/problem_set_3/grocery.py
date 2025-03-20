@@ -16,7 +16,7 @@ while True:
     except EOFError:
         print("")
         break
-a = sorted(groceries.keys())
+a, b = sorted(groceries)
 print(a)
 
 ##for key, value in a():
