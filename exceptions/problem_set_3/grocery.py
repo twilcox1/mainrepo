@@ -3,8 +3,8 @@ groceries = {
 }
 
 while True:
-    fruit = input("Fruit: ").upper()
     try:
+        fruit = input("Fruit: ").upper()
         if fruit not in groceries.keys():
           groceries.update({fruit: 1})
         elif fruit in groceries.keys():
