@@ -18,7 +18,7 @@ if "/" in date:
     date = date.split("/")
     for day in date:
         day = day.zfill(2)
-        print(date)
+        print(day)
 
 
 else:
