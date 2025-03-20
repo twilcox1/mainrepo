@@ -5,7 +5,7 @@ groceries = {
 while True:
     fruit = input("Fruit: ")
     try:
-        groceries.update{groceries: + 1}
+        groceries.update{fruit: 1}
 
         print(groceries)
     except Exception:
