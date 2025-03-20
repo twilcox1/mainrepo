@@ -8,7 +8,8 @@ while True:
         if fruit not in groceries.keys():
           groceries.update({fruit: 1})
         elif fruit in groceries.keys():
-            groceries.update{fruit: }
+            groceries.update[fruit: 2]
+            print(groceries)
 
 
 
