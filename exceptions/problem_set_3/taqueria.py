@@ -14,11 +14,14 @@ total = 0.00
 
 while True:
     try:
-        choice = input("Item: ")
+        choice = input("Item: ").title()
         total += float(menu[choice])
-        print(f"{total}")
+        print(f"${total:.2f}")
+    except EOFError:
+        break
     except Exception:
         pass
+
 
 
 
