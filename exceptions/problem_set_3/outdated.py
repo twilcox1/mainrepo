@@ -16,9 +16,8 @@
 date = (input("enter a date: ")).strip()
 if "/" in date:
     date = date.split("/")
-    for day in date:
-        day = day.zfill(2)
-        print(day)
+    date = [day.zfill(2) for day in date]
+    print(f"{date[2]}-{date[1]}-{date[0]}")
 
 
 else:
