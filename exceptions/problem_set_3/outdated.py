@@ -26,8 +26,9 @@ if "/" in date:
     date = date.split("/")
     date = [day.zfill(2) for day in date]
     print(f"{date[2]}-{date[1]}-{date[0]}")
-if date in month:
-    print("pls work")
+else:
+    mon_nam = date.split()[0]
+    print(mon_nam)
 
 
 
