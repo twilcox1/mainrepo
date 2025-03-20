@@ -17,8 +17,8 @@ while True:
         break
 
 
-key, value = groceries
-print(f"{value} {key}")
+for key, value in groceries.items():
+    print(f"{value}{key}")
 
 
 
