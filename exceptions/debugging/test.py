@@ -1,7 +1,10 @@
 g = {
 
 }
+a = "apple"
 
-g.update({"apple": 1})
-g.update({"apple":{"apple"} + 1})
+g.update({a: 1})
+
+g[a] += 1
+
 print(g)
