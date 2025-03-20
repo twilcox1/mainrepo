@@ -3,7 +3,7 @@ groceries = {
 }
 
 while True:
-    fruit = input("Fruit: ").upper
+    fruit = input("Fruit: ").upper()
     try:
         if fruit not in groceries.keys():
           groceries.update({fruit: 1})
