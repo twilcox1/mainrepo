@@ -16,8 +16,8 @@
 date = (input("enter a date: ")).strip()
 if "/" in date:
     date = date.split("/")
-    for day, spot in date:
-        date[spot] = day.zfill(2)
+    for day, spot in enumerate(date):
+        date[spot] = day[]
         print(date)
 
 
