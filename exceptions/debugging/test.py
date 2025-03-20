@@ -13,5 +13,8 @@ month = [
     "December"
 ]
 
-convert = {num: index + 1 for index, num in enumerate(month)}
-print(convert)
+convert = {}
+for index, num in enumerate(month):
+    convert[month] = index + 1
+    print(convert)
+

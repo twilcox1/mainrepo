@@ -13,7 +13,12 @@ month = [
     "December"
 ]
 
-convert = {num: index + 1 for index, num in enumerate(month)}
+convert = {}
+for index, num in enumerate(month):
+    convert[fruit] = index + 1
+    print(convert)
+
+## convert = {num: index + 1 for index, num in enumerate(month)}
 print(convert)
 
 date = (input("enter a date: ")).strip().title()
