@@ -14,11 +14,12 @@ while True:
 
         print(groceries)
     except EOFError:
+        print("")
         break
 
 
 for key, value in groceries.items():
-    print(f"\n{value} {key}")
+    print(f"{value} {key}")
 
 
 
