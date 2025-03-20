@@ -14,8 +14,11 @@ while True:
 
         print(groceries)
     except EOFError:
-        for key, value in groceries:
-            print(f"{value} {key}")
+        return False
+
+
+for key, value in groceries:
+    print(f"{value} {key}")
 
 
 
