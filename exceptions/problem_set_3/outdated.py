@@ -26,7 +26,7 @@ if "/" in date:
     date = date.split("/")
     date = [day.zfill(2) for day in date]
     print(f"{date[2]}-{date[1]}-{date[0]}")
-elif date.split() in month:
+elif date.isalpha() in month:
     print("wow")
 
 
