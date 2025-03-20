@@ -16,11 +16,9 @@ while True:
     except EOFError:
         print("")
         break
-a, b = sorted(groceries)
-print(a)
 
-##for key, value in a():
-##    print(f"{value} {key}")
+for key, value in sorted(groceries.keys()):
+    print(f"{value} {key}")
 
 
 
