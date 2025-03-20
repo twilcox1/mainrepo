@@ -12,3 +12,7 @@
     "November",
     "December"
 ]
+
+a = input("enter a date: ")
+
+print(a[:1])
