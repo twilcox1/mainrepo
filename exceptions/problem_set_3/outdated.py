@@ -20,3 +20,4 @@ if "/" in date:
     print(date.zfill(2))
 else:
     print("omg?")
+
