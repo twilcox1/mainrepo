@@ -17,8 +17,8 @@ while True:
         print("")
         break
 
-for key, value in sorted(groceries.keys()):
-    print(f"{value} {key}")
+for key in sorted(groceries.keys()):
+    print(groceries[key])
 
 
 
