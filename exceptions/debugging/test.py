@@ -1,10 +1,17 @@
-g = {
+month = [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+]
 
-}
-a = "apple"
-
-g.update({a: 1})
-
-g[a] += 1
-
-print(g)
+convert = {num: index + 1 for index, num in enumerate(month)}
+print(convert)
