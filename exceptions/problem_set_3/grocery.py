@@ -18,7 +18,7 @@ while True:
 
 
 for key, value in groceries.items():
-    print(f"{value}{key}")
+    print(f"\n{value} {key}")
 
 
 
