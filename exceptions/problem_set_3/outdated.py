@@ -21,13 +21,14 @@ print(convert)
 ## convert = {num: index + 1 for index, num in enumerate(month)}
 
 
-date = (input("enter a date: ")).strip().title()
+date = (input("enter a date: ")).title().strip()
 if "/" in date:
     date = date.split("/")
     date = [day.zfill(2) for day in date]
     print(f"{date[2]}-{date[1]}-{date[0]}")
-else:
-    
+if month in date:
+    print("good job")
+
 
 
 
