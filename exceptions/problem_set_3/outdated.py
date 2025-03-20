@@ -13,4 +13,9 @@
     "December"
 ]
 
-a = (input("enter a date: "))
+date = (input("enter a date: ")).strip()
+if "/" in date:
+    date = date.split("/")
+    print(date)
+else:
+    print("omg?")
