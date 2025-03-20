@@ -14,8 +14,3 @@
 ]
 
 a = (input("enter a date: "))
-
-if int(a[:2]) <= 12:
-    print("Omg")
-else:
-    print("Wrong")
