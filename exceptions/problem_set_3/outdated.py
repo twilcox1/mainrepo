@@ -13,9 +13,9 @@
     "December"
 ]
 
-a = int(input("enter a date: "))
+a = (input("enter a date: "))
 
-if int a[:1] <= 12:
+if int(a[:2]) <= 12:
     print("Omg")
 else:
     print("Wrong")
