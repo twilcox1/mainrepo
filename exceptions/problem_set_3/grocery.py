@@ -17,8 +17,8 @@ while True:
         break
 
 
-for key, value in groceries:
-    print(f"{value} {key}")
+key, value = groceries
+print(f"{value} {key}")
 
 
 
