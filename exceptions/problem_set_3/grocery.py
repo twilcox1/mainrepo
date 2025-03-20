@@ -14,7 +14,7 @@ while True:
 
         print(groceries)
     except EOFError:
-        return False
+        break
 
 
 for key, value in groceries:
