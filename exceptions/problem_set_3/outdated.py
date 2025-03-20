@@ -28,7 +28,7 @@ if "/" in date:
     print(f"{date[2]}-{date[1]}-{date[0]}")
 else:
     mon_nam = date.split()[0]
-    print(mon_nam)
+    
 
 
 
