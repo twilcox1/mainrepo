@@ -10,5 +10,14 @@ menu = {
     "Tortilla Salad": 8.00
 }
 
+total = 0.00
+
 while True:
-    
+    try:
+        choice = input("Item: ")
+        total += round(float(menu[choice]), 2)
+        print(f"{total}")
+    except Exception:
+        pass
+
+
