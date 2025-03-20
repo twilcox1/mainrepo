@@ -15,7 +15,7 @@ month = [
 
 convert = {}
 for index, num in enumerate(month):
-    convert[fruit] = index + 1
+    convert[num] = index + 1
     print(convert)
 
 ## convert = {num: index + 1 for index, num in enumerate(month)}

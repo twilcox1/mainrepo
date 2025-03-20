@@ -15,6 +15,6 @@ month = [
 
 convert = {}
 for index, num in enumerate(month):
-    convert[month] = index + 1
-    print(convert)
+    convert[num] = index + 1
+print(convert)
 
