@@ -15,7 +15,9 @@
 
 date = (input("enter a date: ")).strip()
 if "/" in date:
-    date = str(date.split("/"))
+    date = date.split("/")
+    date = str(date)
+    date = date.zfill(5)
     print(date)
 else:
     print("omg?")
