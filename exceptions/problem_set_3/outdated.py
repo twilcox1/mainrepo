@@ -28,7 +28,7 @@ if "/" in date:
     print(f"{date[2]}-{date[1]}-{date[0]}")
 else:
     mon_nam = date.split()[0]
-    if mon_nam in month:
+    if mon_nam in month and int(date.split()[1]) <= 31:
         print(f"{date.split()[2]}-{convert[mon_nam]}-{date.split()[1]}")
 
 
