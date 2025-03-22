@@ -1,4 +1,3 @@
 import sys
-sys.argv
 
-print
+print("hello, my name is", sys.argv[1])
