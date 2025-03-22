@@ -11,8 +11,8 @@ apple = ["banana", "cucumber", "pizza", "tacos"]
 ##print(number)
 
 random.shuffle(apple)
-print(apple)
-
+for i in apple:
+    print(apple)
 
 
 
