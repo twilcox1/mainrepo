@@ -4,3 +4,5 @@ apple = ["banana", "cucumber", "pizza"]
 
 coin = random.choice(apple)
 print(coin)
+
+
