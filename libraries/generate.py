@@ -1,2 +1,6 @@
 import random
-print(random.choice(["heads", "tails"]))
+## print(random.choice(["heads", "tails"]))
+apple = ["banana", "cucumber", "pizza"]
+
+coin = random.choice(apple)
+print(coin)
