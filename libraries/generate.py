@@ -1,10 +1,15 @@
-from random import choice ##only imports specific function
+## from random import choice ##only imports specific function
 
-##import random
+import random
 ## print(random.choice(["heads", "tails"]))
-apple = ["banana", "cucumber", "pizza"]
+##apple = ["banana", "cucumber", "pizza"]
+## coin = random.choice(apple)
+##coin = choice(apple)
+##print(coin)
 
-coin = random.choice(apple)
-print(coin)
+number = random.randint(1,10)
+print(number)
+
+
 
 
