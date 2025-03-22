@@ -6,10 +6,11 @@ import sys
 
 if len(sys.argv) < 2:
     sys.exit("Too few arguments")
- ##   print("too few arguments")
-elif len(sys.argv) > 2:
+##   print("too few arguments")
+##elif len(sys.argv) > 2:
 ##    print("too many arguments")
-    sys.exit("too many arguments")
+##    sys.exit("too many arguments")
 
-print("hello, my name is", sys.argv[1])
+for arg in sys.argv:
+    print("hello, my name is", arg)
 
