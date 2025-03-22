@@ -12,7 +12,7 @@ apple = ["banana", "cucumber", "pizza", "tacos"]
 
 random.shuffle(apple)
 for i in apple:
-    print(apple)
+    print(i)
 
 
 
