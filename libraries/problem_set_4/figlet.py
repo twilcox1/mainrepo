@@ -12,6 +12,10 @@ def fig(txt):
             return f.renderText(txt)
         except Exception:
             print("incorrect arguments entered")
+    elif len(sys.argv) != 3:
+        sys.exit("wrong arguments")
+
+
 
 main()
 
