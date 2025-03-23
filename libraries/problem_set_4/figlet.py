@@ -5,7 +5,8 @@ def main():
     text = input("Input: ")
     print(fig(text))
 
-if len(sys.argv)
+if len(sys.argv) != 1 or len(sys.argv) != 3:
+    sys.exit("enter correct arguments")
 
 def fig(txt):
     if len(sys.argv) == 3 and len(sys.argv) > 1 and sys.argv[1] == "-f":
