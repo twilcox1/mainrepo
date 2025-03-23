@@ -1,3 +1,5 @@
 import emoji
 
-print(emoji.emojize(":thumbsup:", language='alias'))
+a = emoji.emojize("thumbsup", language='alias')
+
+print(a)
