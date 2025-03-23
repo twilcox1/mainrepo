@@ -6,7 +6,7 @@ def main():
     print(fig(text))
 
 def fig(txt):
-    if len(sys.argv) == 3 and sys.argv[1] == "-f":
+    if len(sys.argv) == 3 and sys.argv[1] == "-f" or sys.argv[1] == "--font":
         try:
             f = Figlet(font=sys.argv[2])
             return f.renderText(txt)
