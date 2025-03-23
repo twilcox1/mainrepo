@@ -2,6 +2,7 @@ from artwork import get_artworks
 def main():
     artwork = input("Artwork: ")
     artworks = get_artworks(query=artwork, limit=3)
-    print(f"*{artwork}")
+    for artwork in artworks:
+        print(f"*{artwork}")
 
 main()
