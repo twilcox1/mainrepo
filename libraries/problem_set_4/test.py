@@ -1,5 +1,3 @@
-import emoji
-
-a = emoji.emojize("thumbsup", language='alias')
-
-print(a)
+from pyfiglet import Figlet
+f = Figlet(font='slant')
+print(f.renderText('text to render'))
