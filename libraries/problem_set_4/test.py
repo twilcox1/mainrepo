@@ -1,5 +1,4 @@
-from pyfiglet import Figlet
+import pyfiglet
 import sys
-
-valid_fig = [pyfiglet.Figlet().getfonts()]
+valid_fig = [pyfiglet.Figlet.getFonts()]
 print(valid_fig)
