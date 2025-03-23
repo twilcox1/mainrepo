@@ -4,11 +4,15 @@ from pyfiglet import Figlet
 def main():
     text = input("Input: ")
     print(fig(text))
-valid_fig = [pyfiglet.figlet().getfonts()]
+
+figlet = Figlet()
+font_list = figlet.getFonts()
 if len(sys.argv) != 1 and len(sys.argv) != 3:
     sys.exit("enter correct arguments")
 elif sys.argv[1] != "-f" and sys.argv[1] != "--font":
-    sys.exit("try again")
+    sys.exit("first argument -f or --font")
+elif sys.argv[2] not in font_list:
+     sys.exit("enter a valid font name")
 
 def fig(txt):
         try:
