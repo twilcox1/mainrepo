@@ -5,11 +5,12 @@ def main():
     text = input("Input: ")
     print(fig(text))
 
-if len(sys.argv) != 1 or len(sys.argv) != 3:
+if len(sys.argv) != 1 and len(sys.argv) != 3:
     sys.exit("enter correct arguments")
+elif sys.argv[1] != "-f" or sys.argv[1] != "--font":
+    sys.exit("try again")
 
 def fig(txt):
-    if len(sys.argv) == 3 and len(sys.argv) > 1 and sys.argv[1] == "-f":
         try:
             f = Figlet(font=sys.argv[2])
             return f.renderText(txt)
