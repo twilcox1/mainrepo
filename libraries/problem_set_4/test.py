@@ -1,3 +1,4 @@
 from pyfiglet import Figlet
-f = Figlet(font='slant')
-print(f.renderText('text to render'))
+
+f = Figlet(font=sys.argv[2])
+print(f.renderText('apple'))
