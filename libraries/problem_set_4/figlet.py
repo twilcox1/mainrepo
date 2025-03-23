@@ -4,7 +4,7 @@ from pyfiglet import Figlet
 def main():
     text = input("Input: ")
     print(fig(text))
-
+valid_fig = [pyfiglet.figlet().getfonts()]
 if len(sys.argv) != 1 and len(sys.argv) != 3:
     sys.exit("enter correct arguments")
 elif sys.argv[1] != "-f" and sys.argv[1] != "--font":
