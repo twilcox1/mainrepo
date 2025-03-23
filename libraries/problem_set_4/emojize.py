@@ -6,7 +6,7 @@ def main():
 
 def emojiz(em):
     try:
-        emoji.emojize(em)
+        emoji.emojize(em, language='alias')
     except Exception:
         print("not a valid input")
 
