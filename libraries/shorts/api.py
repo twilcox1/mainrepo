@@ -2,7 +2,10 @@ import requests
 
 def main():
     try:
-        response = requests.get("https://api.artic.edu/api/v1/artworks/search")
+        response = requests.get(
+            "https://api.artic.edu/api/v1/artworks/search",
+            {"q": "Monet"}
+            )
         response.raise_for_status()
     except requests.HTTPError:
         print("couldn't complete requests!")
