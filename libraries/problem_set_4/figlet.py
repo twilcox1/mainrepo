@@ -1,5 +1,5 @@
 import sys
-import pyfiglet
+from pyfiglet import figlet
 
 def main():
     text = input("Input: ")
@@ -7,4 +7,6 @@ def main():
 
 def fig(txt):
     if len(sys.argv) == 2:
-        
+        try:
+            
+
