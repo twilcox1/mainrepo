@@ -14,8 +14,11 @@ def check_work(x, y):
     while time <= 3:
         try:
             guess = int(input(f"{x} + {y} = "))
+            time += 1
+
         except ValueError:
-            return
+            time += 1
+            continue
         if
 
 
