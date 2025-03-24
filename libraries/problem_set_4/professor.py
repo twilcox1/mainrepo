@@ -23,7 +23,20 @@ def generate_integer(l):
     if l in [1, 2, 3]:
         while count <= 10:
             count += 1
-            
+            if l == 1:
+                x = random.randrange(0, 9)
+                y = random.randrange(0, 9)
+                z = x + y
+                g = input(f"{x} + {y} = ")
+                try:
+                    g = int(g)
+                    return g
+                except ValueError:
+                    continue
+
+
+
+
 
     else:
         raise ValueError
