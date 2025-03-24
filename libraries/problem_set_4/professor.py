@@ -4,8 +4,7 @@ def main():
     get_level()
 
 def get_level():
-    while True:
-        level = input("Level: ")
+    level = input("Level: ")
 
 def generate_integer():
 
