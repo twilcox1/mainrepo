@@ -17,7 +17,7 @@ elif len(sys.argv) == 3 and sys.argv[2] not in font_list:
 
 def fig(txt):
     if len(sys.argv) == 3:
-        return 
+        return Figlet(txt, font=sys.argv[2])
 
 
 
