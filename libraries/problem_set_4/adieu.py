@@ -5,10 +5,11 @@ def main():
     who = []
     while True:
         try:
-            who += input("Name: ")
+            who += [input("Name: ")]
         except EOFError:
-            print(who)
             return False
+
+print(who)
 
 
 
