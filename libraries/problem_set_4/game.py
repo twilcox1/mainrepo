@@ -29,7 +29,7 @@ def guess_game(a):
         except ValueError:
             print("Enter a positive number")
         else:
-            if guess < 0:
+            if guess <= 0:
                 print("enter a positive number!")
             elif guess == a:
                 print("Just right!")
