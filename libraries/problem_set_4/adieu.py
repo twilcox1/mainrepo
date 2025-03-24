@@ -3,18 +3,20 @@ p = inflect.engine()
 
 def main():
     who = []
+    count = 0
     while True:
         try:
             who += [input("Name: ")]
+            count += 1
         except EOFError:
             break
-    
 
 
 
 
 
-count = 0
+
+
 main()
 
 
