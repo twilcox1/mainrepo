@@ -20,7 +20,6 @@ def check_work(x, y):
         except ValueError:
             print("EEE")
             time += 1
-            continue
         else:
             if guess == answer:
                 time += 3
