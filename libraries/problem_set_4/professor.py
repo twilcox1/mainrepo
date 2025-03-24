@@ -15,7 +15,6 @@ def check_work(x, y):
     while time < 3:
         try:
             guess = int(input(f"{x} + {y} = "))
-            time += 1
 
         except ValueError:
             print("EEE")
@@ -26,10 +25,6 @@ def check_work(x, y):
             elif guess != answer:
                 time += 1
                 print("EEE")
-
-
-
-
 
 def get_level():
     while True:
