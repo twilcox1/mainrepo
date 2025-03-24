@@ -1,13 +1,20 @@
 import random
 
 def main():
+    count = 0
     a = get_level()
-    while True:
+    while count <= 10:
+        x = generate_integer(a)
+        y = generate_integer(a)
+        answer = x + y
         try:
-            b = generate_integer(a)
-            return b
+            guess = int(input(f"{x} + {y} = "))
+            if guess != answer:
+                
         except ValueError:
-            a =get_level()
+            continue
+
+
 
 def get_level():
     while True:
@@ -19,7 +26,7 @@ def get_level():
             print("enter a level 1-3")
 
 def generate_integer(l):
-    if l not in [1, 2, 3]:
+    if int(l) not in [1, 2, 3]:
         raise ValueError
     elif l == 1:
         return random.randrange(0, 9)
