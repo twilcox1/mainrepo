@@ -2,7 +2,12 @@ import random
 
 def main():
     a = get_level()
-    generate_integer(a)
+    while True:
+        try:
+            generate_integer(a)
+            return False
+        except ValueError:
+            get_level()
 
 def get_level():
     while True:
@@ -16,6 +21,9 @@ def get_level():
 def generate_integer(l):
     if l not in [1, 2, 3]:
         raise ValueError
+    else:
+        print("yay")
+
 
 
 
