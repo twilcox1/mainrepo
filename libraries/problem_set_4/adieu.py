@@ -7,7 +7,9 @@ def main():
         try:
             who += input("Name: ")
         except EOFError:
-            
+            print(who)
+            return False
+
 
 
 count = 0
