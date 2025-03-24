@@ -33,7 +33,7 @@ def guess_game(a):
                 print("enter a positive number!")
             elif guess == a:
                 print("Just right!")
-                break
+                return False
             elif guess > a:
                 print("Too large!")
             elif guess < a:
