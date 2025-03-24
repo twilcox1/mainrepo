@@ -7,7 +7,7 @@ def main():
             b = generate_integer(a)
             return b
         except ValueError:
-            get_level()
+            a =get_level()
 
 def get_level():
     while True:
@@ -19,10 +19,14 @@ def get_level():
             print("enter a level 1-3")
 
 def generate_integer(l):
-    if l not in [1, 2, 3]:
-        raise ValueError
+    count = 0
+    if l in [1, 2, 3]:
+        while count <= 10:
+            count += 1
+            
     else:
-        print("yay")
+        raise ValueError
+
 
 
 
