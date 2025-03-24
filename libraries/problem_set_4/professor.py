@@ -7,13 +7,18 @@ def main():
         x = generate_integer(a)
         y = generate_integer(a)
         answer = x + y
+        check_work(x, y)
+
+def check_work(x, y):
+    time = 0
+    while time <= 3:
         try:
             guess = int(input(f"{x} + {y} = "))
         except ValueError:
-            continue
+            return
+        if
 
-def check_work():
-    
+
 
 
 
