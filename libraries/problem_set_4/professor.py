@@ -26,10 +26,12 @@ def check_work(x, y):
             time += 1
         else:
             if guess == answer:
-                time += 3
+                break
             elif guess != answer:
                 time += 1
                 print("EEE")
+    if time >= 3:
+        print(f"{x} + {y} = {answer}")
 
 def get_level():
     while True:
