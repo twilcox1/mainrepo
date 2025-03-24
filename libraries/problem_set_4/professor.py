@@ -32,8 +32,9 @@ def generate_integer(l):
                     g = int(g)
                     return g
                 except ValueError:
-                    if g == z:
-                        print("great job")
+                    continue
+            if g == z:
+                print("great job")
 
 
 
