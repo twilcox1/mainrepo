@@ -9,9 +9,9 @@ figlet = Figlet()
 font_list = figlet.getFonts()
 if len(sys.argv) != 1 and len(sys.argv) != 3:
     sys.exit("enter correct arguments")
-elif sys.argv[1] != "-f" and sys.argv[1] != "--font":
+elif len(sys.argv) == 3 and sys.argv[1] != "-f" and sys.argv[1] != "--font":
     sys.exit("first argument -f or --font")
-elif sys.argv[2] not in font_list:
+elif len(sys.argv) == 3 and sys.argv[2] not in font_list:
      sys.exit("enter a valid font name")
 
 def fig(txt):
