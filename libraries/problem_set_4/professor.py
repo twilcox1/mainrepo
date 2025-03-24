@@ -12,7 +12,7 @@ def get_level():
         except ValueError:
             print("enter a level 1-3")
 
-def generate_integer(l):
+##def generate_integer(l):
 
 
 
