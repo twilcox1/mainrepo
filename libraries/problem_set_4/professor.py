@@ -1,5 +1,5 @@
 import random
-
+points = 0
 def main():
     count = 0
     a = get_level()
@@ -13,6 +13,7 @@ def main():
         else:
             answer = x + y
             check_work(x, y)
+    print(f"points:{points}")
 
 def check_work(x, y):
     answer = x + y
@@ -26,6 +27,7 @@ def check_work(x, y):
             time += 1
         else:
             if guess == answer:
+                points += 1
                 break
             elif guess != answer:
                 time += 1
