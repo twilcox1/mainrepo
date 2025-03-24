@@ -23,15 +23,17 @@ def get_answer():
 
 def guess_game(a):
     while True:
-        guess = input("Guess")
+        guess = input("Guess: ")
         try:
             guess = int(guess)
         except ValueError:
             print("Enter a positive number")
+        else:
             if guess < 0:
                 print("enter a positive number!")
             elif guess == a:
                 print("Just right!")
+                break
             elif guess > a:
                 print("Too large!")
             elif guess < a:
