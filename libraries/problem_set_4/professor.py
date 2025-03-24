@@ -10,6 +10,7 @@ def main():
         check_work(x, y)
 
 def check_work(x, y):
+    answer = x + y
     time = 0
     while time <= 3:
         try:
@@ -17,9 +18,12 @@ def check_work(x, y):
             time += 1
 
         except ValueError:
+            print("EEE")
             time += 1
             continue
-        if
+        else:
+            if guess == answer:
+                time += 3
 
 
 
