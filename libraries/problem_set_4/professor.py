@@ -21,8 +21,6 @@ def get_level():
 def generate_integer(l):
     count = 0
     if l in [1, 2, 3]:
-        while count <= 10:
-            count += 1
             if l == 1:
                 x = random.randrange(0, 9)
                 y = random.randrange(0, 9)
