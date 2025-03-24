@@ -20,8 +20,8 @@ def fig(txt):
         figlet.setFont(font=sys.argv[2])
         return figlet.renderText(txt)
     elif len(sys.argv) == 1:
-        ran_font = 
-        figlet.setFont(font=)
+        figlet.setFont(font=random.choice(font_list))
+        return figlet.renderText(txt)
 
 
 
