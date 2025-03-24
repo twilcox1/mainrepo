@@ -4,8 +4,8 @@ def main():
     a = get_level()
     while True:
         try:
-            generate_integer(a)
-            return False
+            b = generate_integer(a)
+            return b
         except ValueError:
             get_level()
 
