@@ -7,9 +7,10 @@ def main():
         try:
             who += [input("Name: ")]
         except EOFError:
-            return False
+            break
+    
 
-print(who)
+
 
 
 
