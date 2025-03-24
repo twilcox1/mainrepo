@@ -9,8 +9,6 @@ def main():
         answer = x + y
         try:
             guess = int(input(f"{x} + {y} = "))
-            if guess != answer:
-                
         except ValueError:
             continue
 
