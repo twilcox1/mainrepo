@@ -4,10 +4,15 @@ def main():
     count = 0
     a = get_level()
     while count <= 10:
-        x = generate_integer(a)
-        y = generate_integer(a)
-        answer = x + y
-        check_work(x, y)
+        try:
+            x = generate_integer(a)
+            y = generate_integer(a)
+            count += 1
+        except ValueError:
+            a = get_level()
+        else:
+            answer = x + y
+            check_work(x, y)
 
 def check_work(x, y):
     answer = x + y
