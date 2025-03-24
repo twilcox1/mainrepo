@@ -17,7 +17,11 @@ elif len(sys.argv) == 3 and sys.argv[2] not in font_list:
 
 def fig(txt):
     if len(sys.argv) == 3:
-        return Figlet(txt, font=sys.argv[2])
+        figlet.setFont(font=sys.argv[2])
+        return figlet.renderText(txt)
+    elif len(sys.argv) == 1:
+        ran_font = 
+        figlet.setFont(font=)
 
 
 
