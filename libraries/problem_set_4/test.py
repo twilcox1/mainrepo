@@ -1,3 +1,5 @@
-from pyfiglet import Figlet
-f = Figlet(font='chunky')
-print(f.renderText("apple"))
+import inflect
+p = inflect.engine()
+list = ["tommy"]
+
+print(f"adieu, adieu, to {p.join((list))}")

@@ -7,7 +7,6 @@ def main():
     while True:
         try:
             who += [input("Name: ")]
-            count += 1
         except EOFError:
             print("Adieu, Adieu, to")
             break
