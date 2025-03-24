@@ -3,7 +3,7 @@ import random
 def main():
     count = 0
     a = get_level()
-    while count <= 10:
+    while count < 10:
         try:
             x = generate_integer(a)
             y = generate_integer(a)
