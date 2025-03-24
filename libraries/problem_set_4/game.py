@@ -5,10 +5,10 @@ def main():
 
 def get_level():
         while True:
-            level = input("level: ")
+            level = int(input("level: "))
             if level > 0:
-                answer = random.randrange(0, level)
-                return False
+                 answer = random.randrange(0, level)
+                 return answer
             elif level <= 0:
                 print("enter a positive value")
 
