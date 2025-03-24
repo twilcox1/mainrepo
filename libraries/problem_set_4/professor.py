@@ -1,7 +1,8 @@
 import random
 
 def main():
-    get_level()
+    a = get_level()
+    generate_integer(a)
 
 def get_level():
     while True:
@@ -12,7 +13,7 @@ def get_level():
         except ValueError:
             print("enter a level 1-3")
 
-##def generate_integer(l):
+def generate_integer(l):
 
 
 
