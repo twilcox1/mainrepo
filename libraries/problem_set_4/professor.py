@@ -12,6 +12,9 @@ def main():
         except ValueError:
             continue
 
+def check_work():
+    
+
 
 
 def get_level():
