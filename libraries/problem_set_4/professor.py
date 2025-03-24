@@ -14,6 +14,8 @@ def get_level():
             print("enter a level 1-3")
 
 def generate_integer(l):
+    if l not in [1, 2, 3]:
+        raise ValueError
 
 
 
