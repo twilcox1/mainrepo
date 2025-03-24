@@ -8,7 +8,7 @@ def main():
         try:
             who += [input("Name: ")]
         except EOFError:
-            print(f"Adieu, Adieu, to {p.join((who))}")
+            print(f"Adieu, adieu, to {p.join((who))}")
             break
 
 
