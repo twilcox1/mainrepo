@@ -14,7 +14,7 @@ def get_level():
         level = input("Level: ")
         try:
             level = int(level)
-            return False
+            return level
         except ValueError:
             print("enter a level 1-3")
 
