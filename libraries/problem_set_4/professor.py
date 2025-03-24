@@ -6,9 +6,6 @@ def main():
 def get_level():
     while True:
         level = input("Level: ")
-        try:
-            level = int(level)
-            except
 
 def generate_integer():
 
