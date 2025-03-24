@@ -12,7 +12,7 @@ def main():
 def check_work(x, y):
     answer = x + y
     time = 0
-    while time <= 3:
+    while time < 3:
         try:
             guess = int(input(f"{x} + {y} = "))
             time += 1
@@ -24,6 +24,9 @@ def check_work(x, y):
         else:
             if guess == answer:
                 time += 3
+            elif guess != answer:
+                time += 1
+                print("EEE")
 
 
 
