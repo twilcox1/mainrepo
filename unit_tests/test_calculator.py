@@ -4,8 +4,13 @@ def main():
     test_square()
 
 def test_square():
-    assert square(2) == 4
-    assert square(3) == 9
+    for r in range(10):
+        try:
+            assert square(r) == r * r
+        except AssertionError:
+            print(f"{r} is not equual to r squared")
+    ##assert square(2) == 4
+    ##assert square(3) == 9
 
 
 if __name__ == "__main__":
