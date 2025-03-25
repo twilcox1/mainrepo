@@ -13,9 +13,8 @@ def main():
     weather(lat, lon)
 
 def weather(lat, lon):
-    temp_request = requests.get(
-        f"https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid=48cb41fee32d3a70879a711f76c3dde8"
-    )
+    url = f"https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid=48cb41fee32d3a70879a711f76c3dde8"
+    temp_request = requests.get(url)
     temp = temp_request.json
     print(temp)
     print(temp_request)
