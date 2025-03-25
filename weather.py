@@ -10,5 +10,17 @@ def main():
         lon = a['lon']
         lat = a['lat']
     print(lon, lat)
+    weather(lat, lon)
+
+def weather(lat, lon):
+    temp_request = requests.get(
+        f"https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid=48cb41fee32d3a70879a711f76c3dde8"
+    )
+    temp = temp_request.json
+    for a in temp:
+        current_temp = temp['temp']
+    print(current_temp)
+
+
 
 main()
