@@ -19,11 +19,10 @@ def main():
             print("couldn't complete requests!")
             return
     content = response.json()
-    price = content['data']
-    prices = float(price.get('priceUsd'))
-    prices = prices * float(amount)
-    prices = round(prices, 4)
-    print(f"${prices:,.4f}")
+    price = float(content['data']['priceUsd'])
+    price = price * float(amount)
+    price = round(price, 4)
+    print(f"${price:,.4f}")
 
 
 
