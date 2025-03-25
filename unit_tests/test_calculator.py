@@ -4,7 +4,7 @@ def main():
     test_square()
 
 def test_square():
-    for r in range(10):
+    for r in range(-10, 10):
         try:
             assert square(r) == r * r
         except AssertionError:
