@@ -7,8 +7,8 @@ def main():
 
     re = r.json()
     for a in re:
-        lon = re.get(['lon'])
-        lat = re.get(['lat'])
+        lon = re[('lon')]
+        lat = re['lat']
     print(lon, lat)
 
 main()
