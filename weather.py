@@ -7,13 +7,13 @@ def main():
 
     re = r.json()
     for a in re:
-        lon = a['lon']
-        lat = a['lat']
+        lon = round(a['lon'], 2)
+        lat = round(a['lat'], 2)
     print(lon, lat)
     weather(lat, lon)
 
 def weather(lat, lon):
-    url = f"https://api.openweathermap.org/data/2.5/weather?lat=40.4233142&lon=-104.7091322&appid=48cb41fee32d3a70879a711f76c3dde8"
+    url = f"https://api.openweathermap.org/data/2.5/weather?lat=40.42&lon=-104.71&appid=48cb41fee32d3a70879a711f76c3dde8"
     temp_request = requests.get(url)
     temp = temp_request.json
     print(temp)
