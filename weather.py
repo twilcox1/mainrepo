@@ -34,5 +34,5 @@ def weather(lat, lon):
     ##print(current_temp)
 
 
-
-main()
+if __name__ == "__main__":
+    main()
