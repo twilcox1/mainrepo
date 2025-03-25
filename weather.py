@@ -4,7 +4,7 @@ import json
 import re
 
 def main():
-    city = re.split(input("What is your city & state? "))
+    city = re.split(" ", ",",(input("What is your city & state? ")))
     print(len(city))
     lat, lon = get_coords(city)
     current_temp = weather(lat, lon)

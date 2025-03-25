@@ -1,3 +1,5 @@
 import re
-city = re.split(input("What is your city & state? "))
-print(city)
+city = input("what is your city & state? ")
+delimiter = r"[ ,]"
+print(re.split(delimiter, city))
+
