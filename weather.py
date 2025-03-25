@@ -3,4 +3,8 @@ import sys
 
 def main():
     r = requests.get(
-        "http://api.openweathermap.org/geo/1.0/direct?q={Greeley},{CO},{USA}&limit={1}&appid={API key}")
+        "http://api.openweathermap.org/geo/1.0/direct?q={Greeley},{CO},{USA}&limit={1}&appid={48cb41fee32d3a70879a711f76c3dde8}")
+
+    print(r)
+
+main()
