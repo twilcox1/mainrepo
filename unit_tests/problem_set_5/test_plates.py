@@ -11,6 +11,6 @@ def test_short():
     assert is_valid('a') == False
 
 def test_long():
-    assert is_valid('a') == False
+    assert is_valid('abcdefg') == False
 
 
