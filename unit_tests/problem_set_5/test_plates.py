@@ -10,7 +10,7 @@ def test_letters():
 def test_short():
     assert is_valid('a') == False
 
-def test_short():
+def test_long():
     assert is_valid('a') == False
 
 
