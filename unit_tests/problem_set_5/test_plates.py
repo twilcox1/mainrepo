@@ -8,6 +8,9 @@ def test_letters():
     assert is_valid('apple') == True
 
 def test_short():
-    
+    assert is_valid('a') == False
+
+def test_short():
+    assert is_valid('a') == False
 
 
