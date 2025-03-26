@@ -4,8 +4,8 @@ import json
 import re
 
 def main():
-    city = re.split(" "(input("What is your city & state? ")))
-    print(len(city))
+    city = re.split(" ",(input("What is your city & state? ")))
+    print(city)
     lat, lon = get_coords(city)
     current_temp = weather(lat, lon)
     print(f"current temp is {round(current_temp)}")
