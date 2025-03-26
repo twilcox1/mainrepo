@@ -5,10 +5,15 @@ import re
 
 def main():
     city = re.split(" ",(input("What is your city & state? ")))
-    print(city)
-    lat, lon = get_coords(city)
+    if len(city) > 2:
+        city_format = f"{city[0]}_{city[1]}{city[2]}"
+    if len(city) == 2:
+        city_format = f"{city[0]}{city[1]}"
+
+    print(city_format)
+    lat, lon = get_coords(city_format)
     current_temp = weather(lat, lon)
-    print(f"current temp is {round(current_temp)}")
+    print(f"current temp is {round(current_temp)}F")
 
 
 def get_coords(location):
