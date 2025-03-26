@@ -7,4 +7,7 @@ def test_numfirst():
 def test_letters():
     assert is_valid('apple') == True
 
+def test_short():
+    
+
 
