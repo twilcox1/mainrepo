@@ -6,3 +6,4 @@ def main():
         img = img.rotate(180)
         img = img.filter(ImageFilter.BLUR)
         img.save("out.jpeg")
+main()
