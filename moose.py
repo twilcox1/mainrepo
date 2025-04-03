@@ -2,7 +2,10 @@ import requests
 import json
 from bs4 import BeautifulSoup
 
-s = requests.Session()
+s = requests.Session("https://moose.gg/vip/")
+cookies = s.cookies
+for cookie in cookies:
+    print(cookie.name, cookie.value)
 
 
 ##soup = BeautifulSoup("<p>Some<b>bad<i>HTML")
