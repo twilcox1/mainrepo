@@ -2,6 +2,9 @@ import requests
 import json
 from bs4 import BeautifulSoup
 
+s = requests.Session()
+
+
 ##soup = BeautifulSoup("<p>Some<b>bad<i>HTML")
 
 ##url = "https://moose.gg/index.php?app=moose&module=vip&controller=wizard"
