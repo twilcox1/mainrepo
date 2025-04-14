@@ -26,6 +26,7 @@ def create_new(b, c):
         fieldname = ['first', 'last', 'house']
         reader = csv.DictReader(oldfile)
         writer = csv.DictWriter(newfile, fieldnames=fieldname)
+        writer.writeheader()
         for row in reader:
             writer.writerow()
 
