@@ -28,8 +28,8 @@ def create_new(b, c):
         writer = csv.DictWriter(newfile, fieldnames=fieldname)
         writer.writeheader()
         for row in reader:
-            last, first = row['name'].split(',')
-            writer.writerow()
+            ##last, first = row['name'].split(',')
+            writer.writerow([row['name'].split(',')])
 
 
 
