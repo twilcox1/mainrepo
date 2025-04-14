@@ -23,9 +23,9 @@ def check_exist(a):
 
 def create_new(b, c):
     with open(b, "r") as oldfile, open(c, "w") as newfile:
-        fieldnames = ['first', 'last', 'house']
+        fieldname = ['first', 'last', 'house']
         reader = csv.DictReader(oldfile)
-        writer = csv.DictWriter(newfile, fieldname=fieldnames)
+        writer = csv.DictWriter(newfile, fieldnames=fieldname)
         for row in reader:
             writer.writerow()
 
