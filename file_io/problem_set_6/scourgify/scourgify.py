@@ -28,7 +28,7 @@ def create_new(b, c):
         writer = csv.DictWriter(newfile, fieldnames=fieldname)
         writer.writeheader()
         for row in reader:
-            
+            print(row)
 
 
 if __name__ == "__main__":
