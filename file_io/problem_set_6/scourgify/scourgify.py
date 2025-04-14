@@ -29,8 +29,7 @@ def create_new(b, c):
         writer.writeheader()
         for row in reader:
             last, first = row['name'].split(',')
-            print(last)
-            ##writer.writerow(first, last, house)
+            writer.writerow()
 
 
 
