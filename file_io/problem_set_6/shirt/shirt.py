@@ -9,12 +9,15 @@ def main():
 
 def check_valid():
     filename, ext = os.path.splitext(sys.argv[1])
+    filename2, ext2 = os.path.splitext(sys.argv[2])
     match ext.lower():
         case '.jpg' | '.png' | '.jpeg':
-            
+            match ext2.lower():
+                case '.jpeg' | '.png' | '.jpeg'
+
         case _:
             sys.exit('incorrect file type for the input')
-    filename2, ext2 = os.path.splitext(sys.argv[2])
+
     match ext2:
         case '.jpg':
             return
