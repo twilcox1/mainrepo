@@ -20,16 +20,6 @@ def check_valid():
         case _:
             sys.exit('incorrect file type for the input')
 
-    match ext2:
-        case '.jpg':
-            return
-        case '.jpeg':
-            return
-        case '.png':
-            return
-        case _:
-            sys.exit("incorrect file type for the new file")
-
     print(filename)
     print(ext)
 
