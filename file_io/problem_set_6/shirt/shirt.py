@@ -13,8 +13,10 @@ def check_valid():
     match ext.lower():
         case '.jpg' | '.png' | '.jpeg':
             match ext2.lower():
-                case '.jpeg' | '.png' | '.jpeg'
-
+                case '.jpeg' | '.png' | '.jpeg':
+                    return
+                case _:
+                    sys.exit("incorrect file type for new file")
         case _:
             sys.exit('incorrect file type for the input')
 
