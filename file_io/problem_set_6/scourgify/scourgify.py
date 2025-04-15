@@ -30,9 +30,8 @@ def create_new(b, c):
         for row in reader:
             last, first = row['name'].split(',')
             house = row['house']
-            writer.writerow(first)
-            writer.writerow(last)
-            writer.writerow(house)
+            writer.writerow({'first': first, 'last': last, 'house': house})
+            
 
 
 
