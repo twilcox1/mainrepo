@@ -1,2 +1,2 @@
 url = input("URL: ").strip()
-print(url)
+usernmae = url.replace()
