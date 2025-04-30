@@ -4,6 +4,6 @@ name = input("whats your name? ").strip()
 matches = re.search(r"^(.+), (.+)$", name)
 
 if matches:
-    last, first = matches.groups()
-    name = f"{first} {last}"
-print(f"hello, {name}")
+    last = matches.group(1)
+    first = matches.group(2)
+print(f"hello, {first} {last}")
