@@ -1,9 +1,9 @@
 import re
 
 name = input("whats your name? ").strip()
-matches = re.search(r"^(.+), (.+)$)", name)
+matches = re.search(r"^(.+), (.+)$", name)
 
 if matches:
     last, first = matches.groups()
     name = f"{first} {last}"
-    print(f"hello, {name}")
+print(f"hello, {name}")
