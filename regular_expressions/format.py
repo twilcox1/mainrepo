@@ -1,4 +1,5 @@
 import re
 
 name = input("whats your name? ").strip()
-re.search(r")
+matches = re.search(r"(^.+, .+$)", name)
+print(matches)
