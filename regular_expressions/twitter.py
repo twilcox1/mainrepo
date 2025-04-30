@@ -1,2 +1,3 @@
 url = input("URL: ").strip()
-usernmae = url.replace()
+username = url.replace("https://twitter.com/", "")
+print(f"Username: {username}")
