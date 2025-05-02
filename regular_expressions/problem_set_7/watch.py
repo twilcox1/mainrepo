@@ -2,6 +2,7 @@ import re
 import sys
 
 def main():
-    parse(a)
+    print(parse(input("HTML: ")))
 
-def parse(a)
+def parse(s)
+    pattern = 
