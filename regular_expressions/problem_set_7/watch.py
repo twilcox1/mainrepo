@@ -5,4 +5,5 @@ def main():
     print(parse(input("HTML: ")))
 
 def parse(s)
-    pattern = 
+    pattern = r""
+    match = re.search(pattern, s)
