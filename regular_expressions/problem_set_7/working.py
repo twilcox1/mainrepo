@@ -10,12 +10,14 @@ def check_pattern(a):
     match = re.fullmatch(pattern, a)
     if match:
         print("yes")
+        return match
     else:
         print("no")
 
 
 
 def convert(match):
+    i
 
 
     ...
