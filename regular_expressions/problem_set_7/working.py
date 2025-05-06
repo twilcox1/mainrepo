@@ -7,6 +7,13 @@ def main():
 
 
 def convert(s):
+    pattern = r"[0-2]?[0-9]"
+    match = re.search(pattern, s)
+    if match:
+        print("true")
+    else:
+        print("false")
+
     ...
 
 
