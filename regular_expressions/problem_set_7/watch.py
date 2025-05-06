@@ -5,7 +5,7 @@ def main():
     print(parse(input("HTML: ")))
 
 def parse(s):
-    pattern = r".*+src=\"https?://w?w?w?.?youtube.com/embed/\""
+    pattern = r".*+src=\"https?://w?w?w?.?youtube.com/embed/\"$"
     match = re.search(pattern, s)
     if match:
         print('true')
