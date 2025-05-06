@@ -9,6 +9,7 @@ def parse(s):
     match = re.search(pattern, s)
     if match:
         print('true')
+        print(match.group(1))
     else:
         print('invalid')
 
