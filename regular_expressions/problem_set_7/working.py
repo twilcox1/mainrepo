@@ -7,8 +7,8 @@ def main():
 
 
 def convert(s):
-    pattern = r"^([1-9]|1[0-2]) ?[am|pm]?"
-    match = re.search(pattern, s)
+    pattern = r"^([1-9]|1[0-2]) ?(?:am|pm)?"
+    match = re.fullmatch(pattern, s)
     if match:
         print("true")
     else:
