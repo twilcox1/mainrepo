@@ -26,7 +26,7 @@ def convert(match):
         h1 = 0 if h1 == 12 else h1
     elif p1.lower() == "pm":
         h1 = 12 if h1 == 12 else h1 + 12
-    elif p2.lower() == "am":
+    if p2.lower() == "am":
         h2 = 0 if h2 == 12 else h2
     elif p2.lower() == "pm":
         h2 = 12 if h2 == 12 else h2 + 12
