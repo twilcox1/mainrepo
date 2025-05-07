@@ -18,7 +18,8 @@ def check_pattern(a):
 
 def convert(match):
     h1, m1, p1, h2, m2, p2 = match.groups()
-    
+    if p1 == "am":
+        
 
 
 
