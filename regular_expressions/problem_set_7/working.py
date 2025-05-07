@@ -10,14 +10,16 @@ def check_pattern(a):
     match = re.fullmatch(pattern, a)
     if match:
         print("yes")
-        return match
+        print(convert(match))
     else:
         print("no")
 
 
 
 def convert(match):
-    i
+    h1, m1, p1, h2, m2, p2 = match.groups()
+    print(h1)
+
 
 
     ...
