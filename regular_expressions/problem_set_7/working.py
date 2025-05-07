@@ -23,11 +23,20 @@ def convert(match):
     if p1 == "am" and int(h1) == 12:
         print(f"0{m1}")
     elif p1 == "am":
-        return f"{h1:02}{m1}"
+        return f"{int(h1):02}{m1}"
     elif p1 == "pm" and int(h1) == 12:
         print(f"{h1}{m1}")
     elif p1 == "pm":
         print(f"{int(h1) + 12}{m1}")
+    if p2 == "am" and int(h2) == 12:
+        return f"0{m1}"
+    elif p2 == "am":
+        return f"{int(h2):02}{m2}"
+    elif p2 == "pm" and int(h2) == 12:
+        return f"{int(h2):02}{m2}"
+    elif p2 == "pm":
+        return f"{int(h2):02}{m2}"
+    
 
 
 
