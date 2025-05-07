@@ -25,8 +25,13 @@ def convert(match):
 
     if p1.lower() == "am":
         h1 = 0 if h1 == 12 else h1
-        print(h1)
-
+    elif p1.lower() == "pm":
+        h1 = 12 if h1 == 12 else h1 + 12
+    elif p2.lower() == "am":
+        h2 = 0 if h2 == 12 else h2
+    elif p2.lower() == "pm":
+        h2 = 12 if h2 == 12 else h2 + 12
+    return f"{h1:02}{m1} to {h2:02}{m2}"
 
 
 
