@@ -23,7 +23,7 @@ def convert(match):
     if p1 == "am" and int(h1) == 12:
         print(f"0{m1}")
     elif p1 == "am":
-        return f"{h1}{m1}"
+        return f"{h1:02}{m1}"
     elif p1 == "pm" and int(h1) == 12:
         print(f"{h1}{m1}")
     elif p1 == "pm":
