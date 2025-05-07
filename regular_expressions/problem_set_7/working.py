@@ -9,10 +9,9 @@ def check_pattern(a):
     pattern = r"^([1-9]|1[0-2])(:[0-5][0-9])? ?(am|pm) to ([1-9]|1[0-2])(:[0-5][0-9])? ?(am|pm)$"
     match = re.fullmatch(pattern, a)
     if match:
-        print("yes")
         print(convert(match))
     else:
-        print("no")
+        raise ValueError("Please enter correct format. HH:MM AM/PM to HH:MM AM/PM")
 
 
 
