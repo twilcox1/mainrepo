@@ -24,10 +24,10 @@ def convert(match):
         print(f"0{m1}")
     elif p1 == "am":
         print(f"{int(h1)}{m1}")
-    elif p1 == "pm" and h1 == 12:
+    elif p1 == "pm" and int(h1) == 12:
         print(f"{h1}{m1}")
     elif p1 == "pm":
-        print(f"{int(h1 + 12)}{m2}")
+        print(f"{int(h1) + 12}{m2}")
 
 
 
