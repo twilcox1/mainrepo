@@ -24,7 +24,7 @@ def convert(match):
     h2 = int(h2)
 
     if p1.lower() == "am":
-        h1 = 0 if h1 == 12 else h1 = h1
+        h1 = 0 if h1 == 12 else h1
         print(h1)
 
 
