@@ -20,11 +20,14 @@ def convert(match):
     h1, m1, p1, h2, m2, p2 = match.groups()
     m1 = m1 if m1 else ":00"
     m2 = m2 if m2 else ":00"
-    print(h1)
     if p1 == "am" and int(h1) == 12:
         print(f"0{m1}")
     elif p1 == "am":
         print(f"{int(h1)}{m1}")
+    elif p1 == "pm" and h1 == 12:
+        print(f"{h1}{m1}")
+    elif p1 == "pm":
+        print(f"{int(h1 + 12)}{m2}")
 
 
 
