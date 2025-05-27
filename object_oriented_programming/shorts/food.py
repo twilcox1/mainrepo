@@ -5,7 +5,8 @@ class Food:
     @classmethod
     def calculate_hearts(cls, ingredients):
         hearts = 1
-        hearts += 1 for ingredient in ingredients
+        for ingredient in ingredients:
+            hearts += 1
         return hearts
 
 
