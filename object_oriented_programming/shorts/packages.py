@@ -8,7 +8,7 @@ class Package:
 
 def main():
     packages = [
-        Package()
+        Package(
     ]
 
 
