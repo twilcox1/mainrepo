@@ -1,12 +1,15 @@
 class Food:
-    def __init__(self, ingredients, hearts):
+    def __init__(self, ingredients):
         self.ingredients = ingredients
         self.hearts = Food.calculate_hearts(ingredients)
     @classmethod
     def calculate_hearts(cls, ingredients):
         hearts = 1
         for ingredient in ingredients:
-            hearts += 1
+            if "hearty" in ingredient.lower():
+                hearts += 2
+            else:
+                hearts += 1
         return hearts
 
 
