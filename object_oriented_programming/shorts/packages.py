@@ -12,7 +12,7 @@ def main():
         Package(number=2, sender="Bob", receiver="Charlie", weight=5)
     ]
     for package in packages:
-        print(package.number)
+        print(f"Package
 
 
 
