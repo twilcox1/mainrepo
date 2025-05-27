@@ -3,6 +3,7 @@ from datetime import date
 class Measurelife:
     def __init__(self, dob):
         self.dob = dob
+    def calculate
     def __str__(self):
         ...
 
@@ -12,7 +13,8 @@ class Measurelife:
 
 
 def main():
-    birth = input("When)
+    birth = input("Date of Birth: ")
+    Measurelife(dob=birth)
 
 if __name__ == "__main__":
     main()
