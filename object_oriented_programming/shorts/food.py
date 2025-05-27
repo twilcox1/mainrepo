@@ -18,5 +18,7 @@ def main():
     mushroom_skewer = Food(ingredients=["Mushroom", "Hearty Mushroom"])
     print(f"This skewer heals {mushroom_skewer.hearts} hearts!")
 
+    mushroom_skewer = 
+
 main()
 
