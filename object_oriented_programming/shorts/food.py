@@ -3,7 +3,10 @@ class Food:
         self.ingredients = ingredients
         self.hearts = Food.calculate_hearts(ingredients)
     @classmethod
-    def calculate_hearts(ingredients):
+    def calculate_hearts(cls, ingredients):
+        hearts = 1
+        hearts += 1 for ingredient in ingredients
+        return hearts
 
 
 def main():
