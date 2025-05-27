@@ -8,8 +8,10 @@ class Package:
 
 def main():
     packages = [
-        Package(
+        Package(number=1, sender="Alice", receiver="Bob", weight=10),
+        Package(number=2, sender="Bob", receiver="Charlie", weight=5)
     ]
+
 
 
 main()
