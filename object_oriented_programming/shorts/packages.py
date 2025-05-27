@@ -11,6 +11,8 @@ def main():
         Package(number=1, sender="Alice", receiver="Bob", weight=10),
         Package(number=2, sender="Bob", receiver="Charlie", weight=5)
     ]
+    for package in packages:
+        print(package.number)
 
 
 
