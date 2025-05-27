@@ -5,7 +5,8 @@ class Package:
         self.receiver = receiver
         self.weight = weight
 
-    def __str__(self)
+    def __str__(self):
+        return f"Package: {self.number}\nSender: {self.sender}\nReceiver: {self.receiver}\nWeight: {self.weight}"
 
 
 def main():
