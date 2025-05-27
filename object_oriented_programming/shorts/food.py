@@ -5,7 +5,7 @@ class Food:
         self.hearts = Food.calculate_hearts(ingredients)
     @classmethod
     def calculate_hearts(cls, ingredients):
-        
+        hearts = cls.base_hearts
         for ingredient in ingredients:
             if "hearty" in ingredient.lower():
                 hearts += 2
