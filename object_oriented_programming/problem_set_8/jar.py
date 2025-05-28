@@ -9,10 +9,17 @@ class Jar:
         return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
-        self._size + n if self._size + n < self.capacity else raise ValueError("too many cookies for the jar")
+        if self._size + n <= self.capacity:
+            self._size += n
+        else:
+            raise ValueError("too many cookies in the cookie jar")
 
     def withdraw(self, n):
-        ...
+        self.n = n
+        if self._size - n >= 0:
+            self._size - n
+        else:
+            raise ValueError("too few cookies to complete withdraw")
 
     @property
     def capacity(self):
@@ -33,8 +40,11 @@ class Jar:
 
 def main ():
     j = Jar()
-    j.size = 10
-    j.deposit(n=2)
+    j.size = 4
+    print(j)
+    j.deposit(n=6)
+    print(j)
+    j.withdraw(n=2)
     print(j)
 
 main()
