@@ -2,7 +2,7 @@ class Jar:
     cookie = "🍪"
     def __init__(self, capacity=12):
         self.capacity = capacity
-        self._size = size
+        self._size = None
         ...
     def __str__(self):
         cookie = "🍪"
@@ -32,8 +32,8 @@ class Jar:
 
 def main ():
     j = Jar()
+    j.size(s=2)
     j.deposit(n=2)
-    j.size(s=3)
     print(j)
 
 main()
