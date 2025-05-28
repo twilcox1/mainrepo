@@ -9,7 +9,7 @@ class Jar:
         return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
-        if self._size < 
+        self._size + n if self._size + n < self.capacity else raise ValueError("too many cookies for the jar")
 
     def withdraw(self, n):
         ...
