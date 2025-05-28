@@ -25,10 +25,15 @@ class Jar:
     def size(self):
         ...
 
+    @size.setter
+    def size(self, s=0)
+    s = 
+
 def main ():
     j = Jar()
     j.deposit(n=2)
     print(j)
+
 main()
 
 
