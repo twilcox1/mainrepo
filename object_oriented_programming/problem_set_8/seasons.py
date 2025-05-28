@@ -33,9 +33,7 @@ def main():
         birth = date.fromisoformat(input("Date of Birth: "))
     except Exception:
         sys.exit("invalid format. YYYY-MM-DD")
-    print(birth)
-    Measurelife(dob=birth)
-    print(Measurelife)
+    print(Measurelife(dob=birth))
 
 if __name__ == "__main__":
     main()
