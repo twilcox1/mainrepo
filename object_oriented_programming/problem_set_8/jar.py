@@ -5,7 +5,7 @@ class Jar:
     def __str__(self):
         return f"{cookie * size}"
     def deposit(self, n):
-        return jar.size() + 
+        return Jar.size + n
 
     def withdraw(self, n):
     @property
@@ -16,6 +16,9 @@ class Jar:
         ...
 
 def main ():
+    Jar.deposit(2)
+    print(Jar)
+
 
 
 
