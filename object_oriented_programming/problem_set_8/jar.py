@@ -46,6 +46,8 @@ def main ():
     print(j)
     j.withdraw(n=2)
     print(j)
+    print(j.capacity)
+    print(j.size)
 
 main()
 
