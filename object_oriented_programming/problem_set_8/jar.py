@@ -30,9 +30,10 @@ class Jar:
     def size(self, s=0):
         self._size = s
 
+
 def main ():
     j = Jar()
-    j.size(s=2)
+    j.size = 10
     j.deposit(n=2)
     print(j)
 
