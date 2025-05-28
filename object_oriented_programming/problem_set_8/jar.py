@@ -8,16 +8,20 @@ class Jar:
         return Jar.size + n
 
     def withdraw(self, n):
+        ...
+
     @property
     def capacity(self):
         ...
+
     @property
     def size(self):
         ...
 
 def main ():
-    Jar.deposit(2)
+    Jar.deposit(n=2)
     print(Jar)
+main()
 
 
 
