@@ -1,4 +1,6 @@
 from datetime import date, datetime, timedelta
+import sys
+import inflect
 
 class Measurelife:
     today = date.today()
@@ -10,7 +12,7 @@ class Measurelife:
 
     @classmethod
     def calculate(cls, dob):
-        return cls.today - dob
+
 
 
 
@@ -22,7 +24,11 @@ class Measurelife:
 
 
 def main():
-    birth = input("Date of Birth: ")
+    try:
+        birth = date.fromisoformat(input("Date of Birth: "))
+    except Exception:
+        sys.exit("invalid format. YYYY-MM-DD")
+
     Measurelife(dob=birth)
 
 if __name__ == "__main__":
