@@ -7,8 +7,9 @@ class Measurelife:
         ...
 
     @classmethod
-    def calculate(cls, birth):
+    def calculate(cls, dob):
         
+
 
 
 
