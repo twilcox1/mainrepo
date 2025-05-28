@@ -35,7 +35,7 @@ def main():
         sys.exit("invalid format. YYYY-MM-DD")
     print(birth)
     Measurelife(dob=birth)
-    print(Measurelife)
+    print(Measurelife())
 
 if __name__ == "__main__":
     main()
