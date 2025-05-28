@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, datetime, timedelta
 
 class Measurelife:
     def __init__(self, dob):
@@ -8,7 +8,7 @@ class Measurelife:
 
     @classmethod
     def calculate(cls, dob):
-        today = 
+        today = datetime.today
 
 
 
