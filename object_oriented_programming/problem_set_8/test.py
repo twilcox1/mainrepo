@@ -1,4 +1,7 @@
 from datetime import date, datetime, timedelta
+import inflect
+p = inflect.engine()
+
 
 today = date.today()
 dob = date.fromisoformat("1993-10-18")
