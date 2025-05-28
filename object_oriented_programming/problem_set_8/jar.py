@@ -2,7 +2,7 @@ class Jar:
     def __init__(self, capacity=12):
         ...
     def __str__(self):
-        return f"
+        return f
         ...
     def deposit(self, n):
         ...
@@ -13,3 +13,4 @@ class Jar:
     @property
     def size(self):
         ...
+🍪
