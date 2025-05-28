@@ -17,7 +17,7 @@ class Jar:
     def withdraw(self, n):
         self.n = n
         if self._size - n >= 0:
-            self._size - n
+            self._size -= n
         else:
             raise ValueError("too few cookies to complete withdraw")
 
