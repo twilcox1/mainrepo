@@ -5,7 +5,6 @@ class Jar:
         ...
     def __str__(self):
         cookie = "🍪"
-        self.size = Jar.size
         return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
@@ -24,7 +23,7 @@ class Jar:
 
     @property
     def size(self):
-        ...
+        return self.size
 
     @size.setter
     def size(self, s=0):
