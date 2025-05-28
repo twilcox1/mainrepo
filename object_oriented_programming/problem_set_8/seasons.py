@@ -17,17 +17,6 @@ class Measurelife:
     def calculate(cls, dob):
         return int((cls.today - dob).total_seconds() / 60)
 
-
-
-
-
-
-
-
-
-
-
-
 def main():
     try:
         birth = date.fromisoformat(input("Date of Birth: "))
