@@ -15,7 +15,7 @@ class Jar:
 
     @property
     def capacity(self):
-        return self.capacity
+        return self._capacity
     @capacity.setter
     def capacity(self, c):
         self.capacity = c
@@ -23,7 +23,7 @@ class Jar:
 
     @property
     def size(self):
-        return self.size
+        return self._size
 
     @size.setter
     def size(self, s=0):
