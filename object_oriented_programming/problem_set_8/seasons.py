@@ -8,7 +8,7 @@ class Measurelife:
 
     @classmethod
     def calculate(cls, dob):
-        
+        today = 
 
 
 
