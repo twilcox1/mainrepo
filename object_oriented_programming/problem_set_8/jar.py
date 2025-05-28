@@ -1,7 +1,7 @@
 class Jar:
     cookie = "🍪"
     def __init__(self, capacity=12):
-        self.capacity = 
+        self.capacity =
         ...
     def __str__(self):
         return f"{cookie * size}"
@@ -14,9 +14,7 @@ class Jar:
 
     @property
     def capacity(self):
-        capacity = 12
-        capacity = self.capacity
-        return capacity
+        return self.capacity
 
     @property
     def size(self):
