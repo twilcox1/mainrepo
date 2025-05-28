@@ -5,7 +5,8 @@ class Measurelife:
     def __init__(self, dob):
         self.dob = dob
     def __str__(self):
-        
+        print(f")
+
 
     @classmethod
     def calculate(cls, dob):
