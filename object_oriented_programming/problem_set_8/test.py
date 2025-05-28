@@ -1,6 +1,6 @@
 from datetime import date, datetime, timedelta
 
 today = date.today()
-dob = datetime(1993, 10, 10)
+dob = date.fromisoformat("1993-10-18")
 new = today - dob
 print(new)
