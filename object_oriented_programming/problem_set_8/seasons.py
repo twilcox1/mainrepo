@@ -1,14 +1,15 @@
 from datetime import date, datetime, timedelta
 
 class Measurelife:
+    today = date.today()
     def __init__(self, dob):
         self.dob = dob
     def __str__(self):
-        ...
+        
 
     @classmethod
     def calculate(cls, dob):
-        today = datetime.today
+        return cls.today - dob
 
 
 

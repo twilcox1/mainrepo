@@ -1,3 +1,4 @@
 from datetime import date, datetime, timedelta
 
-dayone = 
+today = date.today()
+print(today)
