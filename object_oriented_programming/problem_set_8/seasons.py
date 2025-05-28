@@ -15,8 +15,7 @@ class Measurelife:
 
     @classmethod
     def calculate(cls, dob):
-        a = int((cls.today - dob).total_seconds())
-        return a
+        return int((cls.today - dob).total_seconds())
 
 
 
