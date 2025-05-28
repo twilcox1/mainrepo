@@ -15,19 +15,19 @@ class Jar:
 
     @property
     def capacity(self):
-        ...
+        return self.capacity
     @capacity.setter
-    def capacity(self, c):
-        c = self.capacity
+    def capacity(self, c=12):
+        self.capacity = c
 
 
     @property
     def size(self):
-        self.size = self
+        return self.size
 
     @size.setter
     def size(self, s=0):
-        self.s = s
+        self.size = s
 
 def main ():
     j = Jar()
