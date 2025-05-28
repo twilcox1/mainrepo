@@ -9,7 +9,7 @@ class Jar:
         return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
-        return 1
+        if self._size < 
 
     def withdraw(self, n):
         ...
