@@ -5,7 +5,7 @@ class Jar:
         ...
     def __str__(self):
         cookie = "🍪"
-        return f"{cookie}"
+        return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
         return 1
@@ -28,11 +28,11 @@ class Jar:
     @size.setter
     def size(self, s=0):
         self.s = s
-        return s
 
 def main ():
     j = Jar()
     j.deposit(n=2)
+    j.size(s=3)
     print(j)
 
 main()
