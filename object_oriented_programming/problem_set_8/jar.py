@@ -20,8 +20,9 @@ class Jar:
         ...
 
 def main ():
-    Jar.deposit(n=2)
-    print(Jar)
+    j = Jar()
+    j.deposit(n=2)
+    print()
 main()
 
 
