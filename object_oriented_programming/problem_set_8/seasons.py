@@ -10,7 +10,7 @@ class Measurelife:
         self.dob = dob
         self.diff = Measurelife.calculate(dob)
     def __str__(self):
-        return(f"{p.number_to_words(new, andword="")} minutes")
+        return(f"{p.number_to_words(self.diff, andword="")} minutes")
 
 
     @classmethod
