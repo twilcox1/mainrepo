@@ -22,7 +22,7 @@ class Jar:
 def main ():
     j = Jar()
     j.deposit(n=2)
-    print()
+    print(j)
 main()
 
 
