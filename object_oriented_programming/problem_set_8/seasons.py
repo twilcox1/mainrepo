@@ -12,7 +12,7 @@ class Measurelife:
 
     @classmethod
     def calculate(cls, dob):
-        return 
+        return int((cls.today - dob).total_seconds())
 
 
 
@@ -32,6 +32,7 @@ def main():
         sys.exit("invalid format. YYYY-MM-DD")
 
     Measurelife(dob=birth)
+    MeasureLife.
 
 if __name__ == "__main__":
     main()
