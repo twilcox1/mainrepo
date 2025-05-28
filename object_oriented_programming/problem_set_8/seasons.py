@@ -6,6 +6,11 @@ class Measurelife:
     def __str__(self):
         ...
 
+    @classmethod
+    def calculate(cls, birth):
+        
+
+
 
 
 
