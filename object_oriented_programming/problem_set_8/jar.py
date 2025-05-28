@@ -3,8 +3,9 @@ class Jar:
     def __init__(self, capacity=12):
         self.capacity = capacity
         ...
-    def __str__(self, cookie):
-        return f"{cookie * size}"
+    def __str__(self):
+        cookie = "🍪"
+        return f"{cookie * self.size}"
     def deposit(self, n):
         self.n = n
         return 1
