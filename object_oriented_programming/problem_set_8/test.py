@@ -1,4 +1,7 @@
-cookie = "🍪"
-size = 5
+from fpdf import FPDF
 
-print(f"{cookie * size}")
+pdf = FPDF(orientation="P", unit="mm", format="A4")
+pdf.add_page()
+pdf.set_font("helvetica", style="B", size=16)
+pdf.cell(40, 10, "Hello,sss World!", align='C')
+pdf.output("tut.pdf")
