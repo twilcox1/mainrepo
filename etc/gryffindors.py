@@ -9,7 +9,7 @@ def is_gryffindor(s):
     if s["house"] == "Gryffindor":
         return s["house"] == "Gryffindor"
 
-gryffindors = filter()
+gryffindors = filter(is_gryffindor, students)
 
 ##gryff = [
 ##    student["name"] for student in students if student["house"] == "Gryffindor"
