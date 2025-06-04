@@ -5,9 +5,15 @@ students = [
     {"name": "Draco", "house": "Slytherin"},
 ]
 
-gryff = [
-    student["name"] for student in students if student["house"] == "Gryffindor"
-]
+def is_gryffindor(s):
+    if s["house"] == "Gryffindor":
+        return s["house"] == "Gryffindor"
 
-for gryffs in sorted(gryff):
-    print(gryffs)
+gryffindors = filter()
+
+##gryff = [
+##    student["name"] for student in students if student["house"] == "Gryffindor"
+##]
+
+##for gryffs in sorted(gryff):
+##    print(gryffs)
