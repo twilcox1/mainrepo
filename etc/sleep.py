@@ -1,4 +1,8 @@
-n = int(input("whats n? "))
+def main():
+    n = int(input("whats n? "))
+    for i in range(n):
+        print("🐑" * i)
 
-for in in range(n):
-    
+if __name__ == "__main__":
+    main()
+
