@@ -4,7 +4,8 @@ def main():
         print(sheep(i))
 
 def sheep(n):
-    return enumerate("🐑"
+    for i in range(n):
+        yield
 
 if __name__ == "__main__":
     main()
