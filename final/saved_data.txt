@@ -1,2 +1,2 @@
-2,7,1,2, ,1,1,T,h, ,A,v,e, ,G,r,e,e,l,e,y, ,C,O
-6,2,0,0,0,0,3,2
+2100 35Th Ave Greeley CO,62000011
+2100 35Th Ave Greeley CO,62000011

@@ -14,8 +14,8 @@ def main():
             idk = get_loc()
             with open ("saved_data.txt", "w", newline="") as file:
                 writer = csv.writer(file)
-                writer.writerow(idk[0])
-                writer.writerow(idk[1])
+                writer.writerow(idk)
+                writer.writerow(idk)
 
 
 
