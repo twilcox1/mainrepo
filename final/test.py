@@ -41,23 +41,25 @@ def get_loc():
     }
     locations = requests.get(url, headers=headers)
     checkerror = locations.status_code
+    results = locations.json()
+
     if checkerror == 200:
-        results = locations.json()
-        for result in results.get("data"):
-            counter += 1
-            addr = result["address"]
-            address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
-            options[counter] = (address, result["locationId"])
-            print(f"{counter} {address}")
-        while True:
-            try:
-                return options[int(input("which store #? "))]
-            except:
-                continue
-    elif checkerror == 404:
-        print("invalid zip code provided. try again")
-    else:
-        print("something went wrong. try again later.")
+        if results.get("data"):
+            for result in results.get("data"):
+                counter += 1
+                addr = result["address"]
+                address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
+                options[counter] = (address, result["locationId"])
+                print(f"{counter} {address}")
+            while True:
+                try:
+                    return options[int(input("which store #? "))]
+                except:
+                    continue
+        elif checkerror == 404:
+            print("invalid zip code provided. try again")
+        else:
+            print("something went wrong. try again later.")
 
 def find_prod(location):
     accesstoken = get_kroger_token()
