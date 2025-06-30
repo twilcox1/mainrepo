@@ -56,6 +56,7 @@ def get_loc():
                 continue
     elif not checkerror:
         print("invalid zip code. please enter again")
+        get_loc()
 
 def find_prod(location):
     accesstoken = get_kroger_token()
