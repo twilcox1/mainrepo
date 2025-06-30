@@ -30,6 +30,7 @@ def main():
             break
 
 def get_loc():
+    location = input("what is your zip code? ")
     options = {}
     counter = 0
     accesstoken = get_kroger_token()
@@ -39,10 +40,9 @@ def get_loc():
         "Content-Type": "application/json; charset=utf-8"
     }
     locations = requests.get(url, headers=headers)
-    checkerror = locations.status_code
     results = locations.json()
-    print(checkerror)
-    if checkerror == 200:
+    checkerror = results.get("data")
+    if checkerror:
         for result in results.get("data"):
             counter += 1
             addr = result["address"]
