@@ -54,10 +54,8 @@ def get_loc():
                 return options[int(input("which store #? "))]
             except:
                 continue
-    elif checkerror == 404:
-        print("invalid zip code provided. try again")
-    else:
-        print("something went wrong. try again later.")
+    elif not checkerror:
+        print("invalid zip code. please enter again")
 
 def find_prod(location):
     accesstoken = get_kroger_token()
