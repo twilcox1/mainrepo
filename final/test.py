@@ -43,7 +43,7 @@ def get_loc():
     checkerror = locations.status_code
     if checkerror == 200:
         results = locations.json()
-        for result in results["data"]:
+        for result in results.get("data"):
             counter += 1
             addr = result["address"]
             address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
