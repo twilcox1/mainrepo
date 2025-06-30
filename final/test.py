@@ -41,6 +41,7 @@ def get_loc():
     locations = requests.get(url, headers=headers)
     checkerror = locations.status_code
     results = locations.json()
+    print(checkerror)
     if checkerror == 200:
         for result in results.get("data"):
             counter += 1
