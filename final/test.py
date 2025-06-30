@@ -2,6 +2,8 @@ import requests
 import json
 import csv
 import os
+import tkinter
+
 
 CLIENT_ID = "pricecheck-bbc69fr5"
 CLIENT_SECRET = "2-2EybzcCHULLA1I4R-xI9kr46zkzF83x_Ij7ykr"
@@ -30,33 +32,35 @@ def main():
             break
 
 def get_loc():
-    location = input("what is your zip code? ")
-    options = {}
-    counter = 0
     accesstoken = get_kroger_token()
-    url = f"https://api.kroger.com/v1/locations?filter.zipCode.near={location}&filter.limit=2"
-    headers = {
-        "Authorization": f"Bearer {accesstoken}",
-        "Content-Type": "application/json; charset=utf-8"
-    }
-    locations = requests.get(url, headers=headers)
-    results = locations.json()
-    checkerror = results.get("data")
-    if checkerror:
-        for result in results.get("data"):
-            counter += 1
-            addr = result["address"]
-            address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
-            options[counter] = (address, result["locationId"])
-            print(f"{counter} {address}")
-        while True:
-            try:
-                return options[int(input("which store #? "))]
-            except:
-                continue
-    elif not checkerror:
-        print("invalid zip code. please enter again")
-        get_loc()
+    while True:
+        location = input("what is your zip code? ")
+        options = {}
+        counter = 0
+        url = f"https://api.kroger.com/v1/locations?filter.zipCode.near={location}&filter.limit=2&filter.radiusInMiles=100"
+        headers = {
+            "Authorization": f"Bearer {accesstoken}",
+            "Content-Type": "application/json; charset=utf-8"
+        }
+        locations = requests.get(url, headers=headers)
+        results = locations.json()
+        checkerror = results.get("data")
+        if checkerror:
+            for result in results.get("data"):
+                counter += 1
+                addr = result["address"]
+                address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
+                options[counter] = (address, result["locationId"])
+                print(f"{counter} {address}")
+            while True:
+                try:
+                    return options[int(input("which store #? "))]
+                except:
+                    continue
+        elif not checkerror:
+            print("Invalid zip code or there is not a kroger location within 100 miles")
+            continue
+
 
 def find_prod(location):
     accesstoken = get_kroger_token()
