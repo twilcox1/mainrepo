@@ -2,7 +2,6 @@ import requests
 import json
 import csv
 import os
-import tkinter
 from datetime import date
 
 today = date.today()
