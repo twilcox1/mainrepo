@@ -3,7 +3,9 @@ import json
 import csv
 import os
 import tkinter
-import datetime 
+from datetime import date
+
+today = date.today()
 
 
 CLIENT_ID = "pricecheck-bbc69fr5"
@@ -140,7 +142,7 @@ def get_price(products, location):
 def new_csv(list):
     file_exists = os.path.isfile("price_history.csv")
     with open ("price_history.csv", "a", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=["product_id", "description", "regular_price", "promo_price"])
+        writer = csv.DictWriter(file, fieldnames=["product_id", "description", "regular_price", "promo_price", "date"])
         if not file_exists:
             writer.writeheader()
         for prod_id, info in list.items():
@@ -148,7 +150,8 @@ def new_csv(list):
                 "product_id": prod_id,
                 "description": info["description"],
                 "regular_price": info["regular price"],
-                "promo_price": info["promo price"]
+                "promo_price": info["promo price"],
+                "date": today,
             }
             writer.writerow(row)
 
