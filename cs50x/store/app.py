@@ -15,7 +15,7 @@ Session(app)
 def index():
     open = sqlite3.connect("store.db")
     db = open.cursor()
-    books = db.execute("SELECT * FROM store")
+    books = db.execute("SELECT * FROM store").fetchall()
     return render_template("books.html", books=books)
 
 
