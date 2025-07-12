@@ -13,7 +13,9 @@ def index():
 
 @app.route("/login", method=["POST"])
 def login():
-    return render_template("login.html")
+    name = request.form.get("name")
+    return render_template("index.html", name)
+
 
 
 
