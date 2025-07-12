@@ -19,7 +19,7 @@ def index():
     books = db.execute("SELECT * FROM store").fetchall()
     return render_template("books.html", books=books)
 
-@app.route("/cart")
+@app.route("/cart", methods=["GET", "POST"])
 def cart():
     if "cart" not in session:
         session["cart"] = []
@@ -34,7 +34,7 @@ def cart():
         db = open.cursor()
         books = db.execute("SELECT * FROM store WHERE id IN (?)", session["cart"]).fetchall()
         return render_template("cart.html", books=books)
-    
+
 
 
 
