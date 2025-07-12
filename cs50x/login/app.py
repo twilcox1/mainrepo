@@ -9,15 +9,15 @@ Session(app)
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    return render_template("index.html", name=session.get("name"))
 
 @app.route("/login", methods=["POST"])
 def login():
     if request.method == "POST":
         session["name"] = request.form.get("name")
         return redirect("/")
-    else:
-        
+    return render_template("login.html")
+
 
 
 
