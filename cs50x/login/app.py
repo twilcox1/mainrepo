@@ -13,8 +13,11 @@ def index():
 
 @app.route("/login", methods=["POST"])
 def login():
-    name = request.args.get("name")
-    return render_template("index.html", name)
+    if request.method == "POST":
+        session["name"] = request.form.get("name")
+        return redirect("/")
+    else:
+        
 
 
 
