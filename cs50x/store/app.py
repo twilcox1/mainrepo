@@ -32,8 +32,9 @@ def cart():
         open = sqlite3.connect("store.db")
         open.row_factory = sqlite3.Row
         db = open.cursor()
-        placeholders = len(db.execute("SELECT * FROM store"))
-        books = db.execute("SELECT * FROM store WHERE id IN (?)", session["cart"]).fetchall()
+        db_len = len(db.execute("SELECT * FROM store"))
+        placeholders = f"{'?, ' * int(db_len)}
+        books = db.execute(f"SELECT * FROM store WHERE id IN ({placeholders})", session["cart"]).fetchall()
         return render_template("cart.html", books=books)
 
 
