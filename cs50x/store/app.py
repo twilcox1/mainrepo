@@ -19,5 +19,14 @@ def index():
     books = db.execute("SELECT * FROM store").fetchall()
     return render_template("books.html", books=books)
 
+@app.route("/cart")
+def cart():
+    if "cart" not in session:
+        session["cart"] = []
+    if request.method == "POST":
+        book_id = request.form.get("id")
+        if book_id:
+            session["cart"].append(book_id)
+
 
 
