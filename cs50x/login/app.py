@@ -11,9 +11,9 @@ Session(app)
 def index():
     return render_template("index.html")
 
-@app.route("/login", method=["POST"])
+@app.route("/login", methods=["POST"])
 def login():
-    name = request.form.get("name")
+    name = request.args.get("name")
     return render_template("index.html", name)
 
 
