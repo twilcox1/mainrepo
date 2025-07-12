@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    {% if name %}
+        you are logged in as {{ name }}
+    {% else %}
+        you are not logged in.
+
+
+    {% endif %}

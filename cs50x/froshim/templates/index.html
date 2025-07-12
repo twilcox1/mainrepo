@@ -2,14 +2,6 @@
 
 {% block body %}
 
-    {% if name %}
-        you are logged in as {{ name }}
-    {% else %}
-        you are not logged in.
-
-
-    {% endif %}
-
     <h1>Register</h1>
     <form action="/register" method="post">
         <input autocomplete="off" autofocus name="name" placeholder="Name" type="text">
