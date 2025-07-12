@@ -4,6 +4,13 @@ import sqlite3
 
 app = Flask(__name__)
 
+open = sqlite3.connect("store.db")
+db = open.cursor()
+app.config["SESSION_PERMANENT"] = False
+app.config["SESSION_TYPE"] = "filesystem"
+Session(app)
+
+
 @app.route("/")
 def index():
     return render_template("index.html")
@@ -14,5 +21,5 @@ open.execute("""
             title TEXT NOT NULL
             );
             """)
-db = open.cursor()
+
 
