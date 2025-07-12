@@ -13,13 +13,8 @@ Session(app)
 
 @app.route("/")
 def index():
-    return render_template("index.html")
-open = sqlite3.connect("store.db")
-open.execute("""
-            CREATE TABLE IF NOT EXISTS store (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            title TEXT NOT NULL
-            );
-            """)
+    books = db.execute("SELECT * FROM store")
+    return render_template("books.html", books)
+
 
 

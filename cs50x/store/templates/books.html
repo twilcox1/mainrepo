@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    <h1> BOOKS </h1>
+    <ul>
+        {% for book in books %}
+        <li>{{ book.title }}</li>
+
+        {% endfor %}'
+    </ul>
+
+
+
+{% endblock %}
