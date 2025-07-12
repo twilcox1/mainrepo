@@ -5,7 +5,11 @@
     <h1> books </h1>
     <ul>
         {% for book in books %}
-            <li>{{ book.title }}</li>
+            <h2>{{ book.title }}</h2>
+            <form action="/cart" method="post">
+                <input name="title" value="{{ book.title }}" type="hidden">
+                <button type="submit">Add to Cart</button>
+            </form>
 
         {% endfor %}
     </ul>
