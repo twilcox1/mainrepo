@@ -39,6 +39,11 @@ def cart():
         open.close()
         return render_template("cart.html", books=books)
 
+@app.route("/clear-cart", methods=["POST"])
+def clear_cart():
+    session.clear()
+    return redirect("/cart")
+
 
 
 

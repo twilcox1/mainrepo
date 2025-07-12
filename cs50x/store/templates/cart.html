@@ -8,7 +8,9 @@
             <li>{{ book.title }}</li>
 
         {% endfor %}
+        <form action="/clear-cart" method="POST">
         <button type="submit">Clear Cart</button>
+        </form>
     </ol>
 
 
