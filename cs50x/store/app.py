@@ -13,6 +13,8 @@ Session(app)
 
 @app.route("/")
 def index():
+    open = sqlite3.connect("store.db")
+    db = open.cursor()
     books = db.execute("SELECT * FROM store")
     return render_template("books.html", books)
 
