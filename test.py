@@ -15,25 +15,20 @@ quarters = 0
 dimes = 0
 nickles = 0
 pennies = 0
-while True:
-    if a >= 25:
-        a -= 25
-        quarters += 1
-        continue
-    elif a >= 10:
-        a -= 10
-        dimes += 1
-        continue
-    elif a >= 5:
-        a-= 5
-        nickles += 1
-        continue
-    elif a >= 1:
-        a -= 1
-        pennies += 1
-        if a >
-    print(f"quarters:{quarters} dimes:{dimes} nickles:{nickles} pennies:{pennies}")
-    break
+while a >= 25:
+    a -= 25
+    quarters += 1
+while a >= 10:
+    a-= 10
+    dimes += 1
+while a >= 5:
+    a -= 5
+    nickles +1
+while a >= 1:
+    a -= 1
+    pennies += 1
+print(f"quarters:{quarters} dimes:{dimes} nickles:{nickles} pennies:{pennies}")
+
 
 
 
