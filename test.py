@@ -6,7 +6,12 @@ while True:
     while a > b:
         b += 1
         c = a - b
-        print((" " * c) + ("#" * b ))
+        d = (" " * c) + ("#" * b )
+        e = "".join(reversed(d))
+        print(d + ' ' + e)
+
+
+
 
 
 
