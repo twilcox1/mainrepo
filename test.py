@@ -23,7 +23,7 @@ while a >= 10:
     dimes += 1
 while a >= 5:
     a -= 5
-    nickles +1
+    nickles += 1
 while a >= 1:
     a -= 1
     pennies += 1
