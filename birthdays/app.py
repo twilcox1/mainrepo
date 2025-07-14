@@ -8,9 +8,15 @@ app = Flask(__name__)
 # Ensure templates are auto-reloaded
 app.config["TEMPLATES_AUTO_RELOAD"] = True
 
-# Configure CS50 Library to use SQLite database
-db = SQL("sqlite:///birthdays.db")
-
+conn = sqlite3.connect('birthdays.db')
+cursor= conn.cursor()
+cursor.execute("""
+    CREATE TABLE IF NOT EXIST birthdays (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    birthday TEXT NOT NULL
+    )
+""")
 
 @app.after_request
 def after_request(response):
