@@ -42,10 +42,6 @@ def index():
         cursor.execute("SELECT * FROM birthdays")
         people = cursor.fetchall()
         conn.close
-
-
-
-
-        return render_template("index.html")
+        return render_template("index.html", )
 
 
