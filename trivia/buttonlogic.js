@@ -9,8 +9,10 @@ document.addEventListener('DOMContentLoaded', function() {
             checkone.innerHTML = "CORRECT!";
 
         } else {
+            document.getElementById('q1a2').style.backgroundColor='
             this.style.backgroundColor = 'red';
             checkone.innerHTML = "INCORRECT!";
+
         }
         });
     });
