@@ -10,8 +10,7 @@
             <input type="submit">
         </form>
             <script>
-                let form = document.querySelector('form');
-                form.addEventListener('submit', function(event) {
+                    document.querySelector('form').addEventListener('submit', function(event) {
                     alert(`hello, ${document.querySelector('#name').value}`);
                     event.preventDefault();
                 });
