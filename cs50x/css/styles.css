@@ -11,12 +11,12 @@
         font-size: small;
     }
 
-    #google
+    .google
     {
-        color: teal;
+        color: pink;
     }
 
-    #yahoo
+    .yahoo
     {
         color: purple;
     }
