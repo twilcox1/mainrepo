@@ -5,7 +5,10 @@ document.addEventListener('DOMContentLoaded', function() {
     buttons.forEach(button => {
     button.addEventListener('click', function(event){
         if (this.id == 'q1a2') {
-            for (id in this.id not )
+            buttons.forEach(button => {
+                if (button.id !== this.id)
+                    button.style.backgroundColor = '#d9edff'
+            });
             this.style.backgroundColor = 'green';
             checkone.innerHTML = "CORRECT!";
 
