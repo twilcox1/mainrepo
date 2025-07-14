@@ -37,15 +37,15 @@ def index():
         conn = sqlite3.connect('birthdays.db')
         cursor = conn.cursor()
         cursor.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", (name, month, date))
+        conn.close()
         return redirect("/")
-
     else:
         conn = sqlite3.connect('birthdays.db')
         conn.row_factory = sqlite3.Row
         cursor = conn.cursor()
         cursor.execute("SELECT * FROM birthdays")
         birthdays = cursor.fetchall()
-        conn.close
+        conn.close()
         return render_template("index.html", birthdays=birthdays)
 
 
