@@ -37,9 +37,11 @@ def index():
 
     else:
         conn = sqlite3.connect('birthdays.db')
-        cursor.row_factory = sqlite3.Row
+        conn.row_factory = sqlite3.Row
         cursor = conn.cursor()
-        cursor.execute()
+        cursor.execute("SELECT * FROM birthdays")
+        people = cursor.fetchall()
+        conn.close
 
 
 
