@@ -40,8 +40,8 @@ def index():
         conn.row_factory = sqlite3.Row
         cursor = conn.cursor()
         cursor.execute("SELECT * FROM birthdays")
-        people = cursor.fetchall()
+        birthdays = cursor.fetchall()
         conn.close
-        return render_template("index.html", )
+        return render_template("index.html", birthdays=birthdays)
 
 

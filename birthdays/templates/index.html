@@ -33,7 +33,9 @@
                     </thead>
                     <tbody>
                         {% for person in birthdays %}
-                            <tr>{{ person }}
+                            <tr>
+                                <td>{{ person.name }}</td>
+                                <td>{{ person.birthday }}</td>
 
                         {% endfor %}
 
