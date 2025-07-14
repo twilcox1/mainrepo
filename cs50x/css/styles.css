@@ -11,14 +11,12 @@
         font-size: small;
     }
 
-    a
+    #google
     {
-        color: red;
-        text-decoration: none;
+        color: teal;
     }
 
-    a:hover
+    #yahoo
     {
-        text-decoration: underline;
-        color: pink;
+        color: purple;
     }
