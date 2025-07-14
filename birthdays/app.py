@@ -1,6 +1,5 @@
 import os
-
-from cs50 import SQL
+import sqlite3
 from flask import Flask, flash, jsonify, redirect, render_template, request, session
 
 # Configure application
@@ -30,8 +29,9 @@ def index():
         return redirect("/")
 
     else:
+        conn = sqlite3.connect('
 
-        
+
 
         return render_template("index.html")
 
