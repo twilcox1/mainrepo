@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
             checkone.innerHTML = "CORRECT!";
 
         } else {
-            this.backgroundColor = 'red';
+            this.style.backgroundColor = 'red';
             checkone.innerHTML = "INCORRECT!";
         }
         });
