@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 document.addEventListener('DOMContentLoaded', function() {
-    document.querySelector('#q2').addEventListener('click', function(event) {
+    document.querySelector('#q2').addEventListener('click', function() {
         const checktwo = document.getElementById('check2');
         const textin = document.getElementById('textin');
             if (textin === 'Shakespeare') {
