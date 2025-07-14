@@ -11,12 +11,13 @@ app.config["TEMPLATES_AUTO_RELOAD"] = True
 conn = sqlite3.connect('birthdays.db')
 cursor= conn.cursor()
 cursor.execute("""
-    CREATE TABLE IF NOT EXIST birthdays (
+    CREATE TABLE IF NOT EXISTS birthdays (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     name TEXT NOT NULL,
     birthday TEXT NOT NULL
     )
 """)
+conn.close()
 
 @app.after_request
 def after_request(response):
@@ -36,14 +37,11 @@ def index():
 
     else:
         conn = sqlite3.connect('birthdays.db')
-        cursor= conn.cursor()
-        cursor.execute("""
-                    CREATE TABLE IF NOT EXIST birthdays (
-                    id INTEGER PRIMARY KEY AUTOINCREMENT,
-                    name TEXT NOT NULL,
-                    birthday TEXT NOT NULL
-                    )
-                    """)
+        cursor.row_factory = sqlite3.Row
+        cursor = conn.cursor()
+        cursor.execute()
+
+
 
 
         return render_template("index.html")
