@@ -14,7 +14,8 @@ cursor.execute("""
     CREATE TABLE IF NOT EXISTS birthdays (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     name TEXT NOT NULL,
-    birthday TEXT NOT NULL
+    month TEXT NOT NULL,
+    day TEXT NOT NULL
     )
 """)
 conn.close()
