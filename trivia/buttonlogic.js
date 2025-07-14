@@ -10,6 +10,11 @@ document.addEventListener('DOMContentLoaded', function() {
             checkone.innerHTML = "CORRECT!";
 
         } else {
+            buttons.forEach(button => {
+                if (button.id !== this.id) {
+                    button.style.backgroundColor = '#d9edff'
+                }
+            });
             document.getElementById('q1a2').style.backgroundColor='#d9edff';
             this.style.backgroundColor = 'red';
             checkone.innerHTML = "INCORRECT!";
