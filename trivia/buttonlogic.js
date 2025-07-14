@@ -27,20 +27,19 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-document.addEventListener('DOMContentLoaded', function(event) {
-    if (this.id === 'q2') {
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelector('q2').addEventListener('click', function() {
         const checktwo = document.getElementById('check2');
-    const textin = document.getElementById('textin');
-    document.addEventListener('click', function() {
-        if (textin === 'Shakespeare') {
-            checktwo.innerHTML = "CORRECT!";
-            checktwo.style.backgroundColor = 'green';
-        } else {
-            checktwo.innerHTML = "INCORRECT!";
-            checktwo.style.backgroundColor = 'red';
-        }
+        const textin = document.getElementById('textin');
+            if (textin === 'Shakespeare') {
+                checktwo.innerHTML = "CORRECT!";
+                checktwo.style.backgroundColor = 'green';
+            } else {
+                checktwo.innerHTML = "INCORRECT!";
+                checktwo.style.backgroundColor = 'red';
+            }
     });
 
-}});
+});
 
 
