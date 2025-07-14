@@ -36,7 +36,7 @@ def index():
         date = request.form.get("date")
         conn = sqlite3.connect('birthdays.db')
         cursor = conn.cursor()
-        cursor.execute
+        cursor.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", (name, month, date))
 
 
         return redirect("/")
