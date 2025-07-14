@@ -29,8 +29,15 @@ def index():
         return redirect("/")
 
     else:
-        conn = sqlite3.connect('
-
+        conn = sqlite3.connect('birthdays.db')
+        cursor= conn.cursor()
+        cursor.execute("""
+                    CREATE TABLE IF NOT EXIST birthdays (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    name TEXT NOT NULL,
+                    birthday TEXT NOT NULL
+                    )
+                    """)
 
 
         return render_template("index.html")
