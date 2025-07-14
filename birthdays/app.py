@@ -31,7 +31,7 @@ def after_request(response):
 @app.route("/", methods=["GET", "POST"])
 def index():
     if request.method == "POST":
-        ...
+        
 
         return redirect("/")
 
