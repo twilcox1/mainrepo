@@ -2,10 +2,18 @@
 
 <html lang='en'>
     <head>
+        <script>
+            function greet()
+            {
+                alert('hello, world')
+            }
+
+
+        </script>
         <title>Hello</title>
     </head>
     <body>
-        <form>
+        <form onsubmit="greet(); return false;">
             <input autocomplete="off" autofocus id="name" placeholder="name" type="text">
             <input type="submit">
         </form>
