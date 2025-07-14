@@ -33,10 +33,10 @@ document.addEventListener('DOMContentLoaded', function() {
         const textin = document.getElementById('textin');
             if (textin.value.trim().toLowerCase() === 'shakespeare') {
                 checktwo.innerHTML = "CORRECT!";
-                checktwo.style.backgroundColor = 'green';
+                document.querySelector('#q2').style.backgroundColor = 'green';
             } else {
                 checktwo.innerHTML = "INCORRECT!";
-                checktwo.style.backgroundColor = 'red';
+                document.querySelector('#q2').style.backgroundColor = 'red';
             }
     });
 
