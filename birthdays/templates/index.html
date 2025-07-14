@@ -32,7 +32,11 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- TODO: Loop through the database entries to display them in this table -->
+                        {% for person in birthdays %}
+                            <li>{{ person }}</li>
+
+                        {% endfor %}
+
                     </tbody>
                 </table>
             </div>
