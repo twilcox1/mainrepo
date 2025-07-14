@@ -1,102 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Report</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
-        }
+  <meta charset="UTF-8">
+  <title>Report</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
 
-        .banner {
-            background-color: purple;
-            color: white;
-            padding: 20px;
-            text-align: center;
-            font-size: 2em;
-            font-weight: bold;
-        }
+    .banner {
+      background-color: purple;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+    }
 
-        .content {
-            padding: 40px;
-        }
+    .content {
+      padding: 40px;
+      position: relative;
+    }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: white;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 1;
+    }
 
-        th, td {
-            padding: 15px;
-            text-align: left;
-            vertical-align: top;
-        }
+    th, td {
+      padding: 15px;
+      text-align: left;
+      vertical-align: top;
+    }
 
-        th {
-            background-color: #663399;
-            color: white;
-        }
+    th {
+      background-color: #663399;
+      color: white;
+    }
 
-        tr:nth-child(even) {
-            background-color: #f2e6ff;
-        }
+    tr:nth-child(even) {
+      background-color: #f2e6ff;
+    }
 
-        tr:nth-child(odd) {
-            background-color: #ffffff;
-        }
+    tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
 
-        tr:hover {
-            background-color: #e0ccff;
-        }
+    tr:hover {
+      background-color: #e0ccff;
+    }
 
-        .note-icon {
-            cursor: pointer;
-            font-size: 1.2em;
-        }
+    .note-icon {
+      cursor: pointer;
+      font-size: 1.2em;
+    }
 
-        .sticky-note {
-            display: none;
-            background-color: #fff8b3;
-            border: 1px solid #ccc;
-            padding: 10px;
-            margin-top: 5px;
-            border-radius: 5px;
-            box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
-            max-width: 300px;
-        }
-    </style>
+    .sticky-note {
+      position: absolute;
+      display: none;
+      background-color: #fff8b3;
+      border: 1px solid #ccc;
+      padding: 10px;
+      border-radius: 5px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      width: 250px;
+      min-height: 100px;
+      z-index: 999;
+    }
+
+    .sticky-note[contenteditable="true"]:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px #ffeb3b;
+    }
+  </style>
 </head>
 <body>
-    <div class="banner">Report</div>
-    <div class="content">
-        <table>
-            <tr>
-                <th>Month</th>
-                <th>Income</th>
-                <th>Expenses</th>
-                <th>Savings</th>
-                <th>Notes</th>
-            </tr>
-            <tr>
-                <td>January</td>
-                <td>$3,000</td>
-                <td>$1,200</td>
-                <td>$1,800</td>
-                <td>
-                    <span class="note-icon" onclick="toggleNote(this)">📝</span>
-                    <div class="sticky-note">Paid car insurance and some medical bills.</div>
-                </td>
-            </tr>
-            <tr>
-                <td>February</td>
-                <td>$2,800</td>
-                <td>$950</td>
-                <td>$1,850</td>
-                <td>
-                    <span class="note-icon" onclick="toggleNote(this)">📝</span>
-                    <div class="sticky-note">Bonus check came in!</div>
-                </td>
+  <div class="banner">Report</div>
+  <div class="content">
+    <table>
+      <tr>
+        <th>Month</th>
+        <th>Income</th>
+        <th>Expenses</th>
+        <th>Savings</th>
+        <th>Notes</th>
+      </tr>
+      <tr>
+        <td>January</td>
+        <td>$3,000</td>
+        <td>$1,200</td>
+        <td>$1,800</td>
+        <td><span class="note-icon">📝</span></td>
+      </tr>
+      <tr>
+        <td>February</td>
+        <td>$2,800</td>
+        <td>$950</td>
+        <td>$1,850</td>
+        <td><span class="note-icon">📝</span></td>
+      </tr>
+      <tr>
+        <td>March</td>
+        <td>$3,200</td>
+        <td>$1,100</td>
+        <td>$2,100</td>
+        <td><span class="note-icon">📝</span></td>
+      </tr>
+      <tr>
+        <td>April</td>
+        <td>$3,100</td>
+        <td>$1,300</td>
+        <td>$1,800</td>
+        <td><span class="note-icon">📝</span></td>
+      </tr>
+    </table>
+
+    <!-- Floating sticky note (shared instance) -->
+    <div id="floatingNote" class="sticky-note" contenteditable="true"></div>
+  </div>
+
+  <script>
+    const floatingNote = document.getElementById('floatingNote');
+    let activeIcon = null;
+
+    document.querySelectorAll('.note-icon').forEach(icon => {
+      icon.addEventListener('click', (e) => {
+        const rect = icon.getBoundingClientRect();
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const scrollLeft = window.scrollX || document.documentElement.scrollLeft;
+
+        // Toggle display
+        if (floatingNote.style.display === 'block' && activeIcon === icon) {
+          floatingNote.style.display = 'none';
+          activeIcon = null;
+        } else {
+          floatingNote.style.left = (rect.left + scrollLeft + 20) + 'px';
+          floatingNote.style.top = (rect.top + scrollTop + 20) + 'px';
+          floatingNote.style.display = 'block';
+          activeIcon = icon;
+        }
+      });
+    });
+
+    // Click outside to close
+    document.addEventListener('click', (e) => {
+      if (!floatingNote.contains(e.target) && !e.target.classList.contains('note-icon')) {
+        floatingNote.style.display = 'none';
+        activeIcon = null;
+      }
+    });
+  </script>
+</body>
+</html>
