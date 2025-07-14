@@ -26,3 +26,18 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+
+document.addEventListener('DOMContentLoaded', function() {
+    const checktwo = document.getElementById('check2');
+    const textin = document.getElementById('textin');
+
+    if (textin === 'Shakespeare') {
+        checktwo.innerHTML = "CORRECT!";
+        checktwo.style.backgroundColor = 'green';
+    } else {
+        checktwo.innerHTML = "INCORRECT!";
+        checktwo.style.backgroundColor = 'red';
+    }
+});
+
+
