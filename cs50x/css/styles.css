@@ -13,5 +13,12 @@
 
     a
     {
-        
+        color: red;
+        text-decoration: none;
+    }
+
+    a:hover
+    {
+        text-decoration: underline;
+        color: pink;
     }
