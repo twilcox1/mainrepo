@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.querySelector('#q2').addEventListener('click', function() {
         const checktwo = document.getElementById('check2');
         const textin = document.getElementById('textin');
-            if (textin === 'Shakespeare') {
+            if (textin.value.trim().toLowerCase() === 'shakespeare') {
                 checktwo.innerHTML = "CORRECT!";
                 checktwo.style.backgroundColor = 'green';
             } else {
