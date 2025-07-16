@@ -106,7 +106,10 @@ def logout():
 @app.route("/quote", methods=["GET", "POST"])
 @login_required
 def quote():
-    """Get stock quote."""
+    ticker = request.form.get("symbol")
+    return render_template("quote.html")
+
+
     return apology("TODO")
 
 
