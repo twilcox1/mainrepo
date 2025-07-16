@@ -115,7 +115,8 @@ def quoted():
     if request.method == "POST":
         ticker = request.form.get("symbol")
         results = lookup(ticker)
-        
+        render_template("quoted.html", results)
+
 
 
 
