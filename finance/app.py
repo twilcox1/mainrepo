@@ -106,11 +106,18 @@ def logout():
 @app.route("/quote", methods=["GET", "POST"])
 @login_required
 def quote():
-    ticker = request.form.get("symbol")
     return render_template("quote.html")
-
-
     return apology("TODO")
+
+@app.route("/quoted", methods=["POST"])
+@login_required
+def quoted():
+    if request.method == "POST":
+        ticker = request.form.get("symbol")
+        results = lookup(ticker)
+        
+
+
 
 
 @app.route("/register", methods=["GET", "POST"])
