@@ -113,9 +113,15 @@ def quote():
 @login_required
 def quoted():
     if request.method == "POST":
-        ticker = request.form.get("symbol")
-        results = lookup(ticker)
-        render_template("quoted.html", results)
+        symbol = request.form.get("symbol")
+        results = lookup(symbol)
+        name = str(results["name"])
+        ticker = str(results["symbol"])
+        price = str(results["price"])
+        print(name + ticker + price)
+        render_template("quoted.html", name=name, ticker=ticker, price=price)
+    else:
+        return apology("omg")
 
 
 
