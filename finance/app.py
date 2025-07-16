@@ -119,7 +119,7 @@ def quoted():
         ticker = str(results["symbol"])
         price = str(results["price"])
         print(name + ticker + price)
-        render_template("quoted.html", name=name, ticker=ticker, price=price)
+        return render_template("quoted.html", name=name, ticker=ticker, price=price)
     else:
         return apology("omg")
 
