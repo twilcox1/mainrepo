@@ -5,7 +5,12 @@ Quoted
 {% endblock %}
 
 {% block main %}
-    <p></p>
+    {% for i in results %}
+        {% i.name %}
+        {% i.symbol %}
+        {% i.price %}
+
+    {% endfor %}
 
 
 
