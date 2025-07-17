@@ -45,7 +45,7 @@ def buy():
     if request.method == "GET":
         return render_template("buy.html")
     else:
-        ...
+        
 
 
 
