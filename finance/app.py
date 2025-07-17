@@ -46,7 +46,7 @@ def buy():
     if request.method == "GET":
         return render_template("buy.html")
     else:
-        quantity = request.form.get("quantity")
+        quantity = request.form.get("shares")
         name = session.get("user_id")
         symbol = request.form.get("symbol")
         results = lookup(symbol)
