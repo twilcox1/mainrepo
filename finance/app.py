@@ -49,7 +49,8 @@ def buy():
         name = session.get("user_id")
         symbol = request.form.get("symbol")
         results = lookup("symbol")
-        conn = sqlite3.connect("finance.db")
+        g = get_db()
+        
 
 
 
@@ -125,7 +126,7 @@ def quote():
 def quoted():
     if request.method == "POST":
         g = get_db()
-        
+
         symbol = request.form.get("symbol")
         results = lookup(symbol)
         name = str(results["name"])
