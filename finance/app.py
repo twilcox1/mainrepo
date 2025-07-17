@@ -51,7 +51,7 @@ def buy():
         symbol = request.form.get("symbol")
         results = lookup(symbol)
         g = get_db()
-        g.execute("INSERT INTO stocks (symbol) VALUES ?" (symbol,))
+        g.execute("INSERT INTO stocks (symbol,) VALUES ?" (symbol,))
         stock = g.execute("SELECT id FROM stocks WHERE symbol = ?" (symbol,)).fetchone()
         stock_id = stock["id"]
         g.execute("INSERT INTO purchases (user_id, stock_id, quantity) VALUES (?, ?, ?)", (name, stock_id, quantity))
