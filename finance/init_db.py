@@ -5,5 +5,8 @@ def initdb():
     cursor = conn.cursor()
 
     cursor.execute("""
-                    id INTEGER
+                    id INTEGER AUTOINCREMENT,
+                    userid PRIMARY KEY TEXT NOT NULL,
+                    
+
             )
