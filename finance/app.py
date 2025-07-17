@@ -155,6 +155,11 @@ def register():
             return apology("username already in use")
 
 
+@app.route('/debug')
+def debug():
+    return str(session)
+
+
 
 
     ##return apology("TODO")
