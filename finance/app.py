@@ -37,8 +37,6 @@ def after_request(response):
 @login_required
 def index():
     g = get_db()
-    g.execute("SELECT * FROM )
-    stock =
     return apology("TODO")
 
 
@@ -58,6 +56,7 @@ def buy():
         stock_id = stock["id"]
         g.execute("INSERT INTO purchases (user_id, stock_id, quantity) VALUES (?, ?, ?)", (name, stock_id, quantity))
         g.commit()
+        g.close()
         redirect('/')
 
 
