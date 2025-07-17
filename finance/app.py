@@ -50,7 +50,10 @@ def buy():
         symbol = request.form.get("symbol")
         results = lookup("symbol")
         g = get_db()
-        
+        g.execute(
+            "INSERT INTO purchases (
+        )
+
 
 
 
