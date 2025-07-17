@@ -38,7 +38,7 @@ def after_request(response):
 def index():
     purchases = get_purchase(session["user_id"])
     for row in purchases:
-        print(["symbol"])
+        print(row["symbol"])
     return render_template("index.html", purchases=purchases)
 
     return apology("TODO")
