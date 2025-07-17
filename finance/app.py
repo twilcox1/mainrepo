@@ -48,8 +48,8 @@ def buy():
     else:
         quantity = request.form.get("quantity")
         name = session.get("user_id")
-        symbol = request.form.get(symbol)
-        results = lookup("symbol")
+        symbol = request.form.get("symbol")
+        results = lookup(symbol)
         g = get_db()
         g.execute("INSERT INTO stocks (symbol) VALUES ?" (symbol,))
         stock = g.execute("SELECT id FROM stocks WHERE symbol = ?" (symbol,)).fetchone()
