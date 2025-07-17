@@ -1,4 +1,5 @@
 import os
+from datab import get_db, close_db
 
 from cs50 import SQL
 from flask import Flask, flash, redirect, render_template, request, session
@@ -123,6 +124,8 @@ def quote():
 @login_required
 def quoted():
     if request.method == "POST":
+        g = get_db()
+        
         symbol = request.form.get("symbol")
         results = lookup(symbol)
         name = str(results["name"])
