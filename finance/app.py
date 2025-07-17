@@ -37,7 +37,8 @@ def after_request(response):
 @login_required
 def index():
     purchases = get_purchase(session["user_id"])
-    print(dict(purchases for purchase in purchases))
+    for row in purchases:
+        print(dict(row))
     return render_template("index.html", purchases=purchases)
 
     return apology("TODO")
