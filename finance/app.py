@@ -60,7 +60,7 @@ def buy():
         stock_id = stock["id"]
         g.execute("INSERT INTO purchases (user_id, stock_id, quantity) VALUES (?, ?, ?)", (name, stock_id, quantity))
         g.commit()
-        g.close()
+        close_db()
         redirect('/')
 
 
