@@ -24,3 +24,4 @@ def get_purchase(id):
                      JOIN stocks ON purchases.stock_id = stocks.id
                      WHERE purchases.user_id = ?
                      """, (id,)).fetchall()
+    return rows
