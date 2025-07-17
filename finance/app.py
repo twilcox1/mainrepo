@@ -37,6 +37,7 @@ def after_request(response):
 @login_required
 def index():
     purchases = get_purchase(session["user_id"])
+    print(purchases.items())
     return render_template("index.html", purchases=purchases)
 
     return apology("TODO")
@@ -53,7 +54,7 @@ def buy():
         symbol = request.form.get("symbol")
         results = lookup(symbol)
         g = get_db()
-        g.execute("INSERT INTO stocks (symbol) VALUES (?)", (symbol,))
+        g.execute("INSERT INTO stocks (symbol) VALUES (?)", (symbol.upper(),))
         stock = g.execute("SELECT id FROM stocks WHERE symbol = ?", (symbol,)).fetchone()
         stock_id = stock["id"]
         g.execute("INSERT INTO purchases (user_id, stock_id, quantity) VALUES (?, ?, ?)", (name, stock_id, quantity))
