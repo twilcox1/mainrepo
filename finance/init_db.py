@@ -6,7 +6,7 @@ def initdb():
 
     cursor.execute("""
                     id INTEGER AUTOINCREMENT,
-                    userid PRIMARY KEY TEXT NOT NULL,
-                    
+                    userid UNIQUE TEXT NOT NULL,
+
 
             )
