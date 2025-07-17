@@ -48,7 +48,7 @@ def buy():
         name = session.get("user_id")
         symbol = request.form.get("symbol")
         results = lookup("symbol")
-        
+        conn = sqlite3.connect("finance.db")
 
 
 
