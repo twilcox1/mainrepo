@@ -47,7 +47,7 @@ def buy():
         return render_template("buy.html")
     else:
         name = session.get("user_id")
-        symbol = request.form.get("symbol")
+        symbol = request.form.get(symbol)
         results = lookup("symbol")
         g = get_db()
         g.execute("INSERT INTO stocks (symbol) VALUES ?" (symbol,))
