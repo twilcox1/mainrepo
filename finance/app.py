@@ -156,7 +156,9 @@ def register():
 
 
 @app.route('/debug')
+@login_required
 def debug():
+    print(session)
     return str(session)
 
 
