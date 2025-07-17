@@ -20,3 +20,7 @@ def initdb():
                    FOREIGN KEY (stock_id) REFERENCES stocks(id)
                    );
                    """)
+    conn.commit()
+    conn.close()
+
+initdb()
