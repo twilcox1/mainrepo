@@ -14,3 +14,13 @@ def close_db(e=None):
     db = g.pop("db", None)
     if db is not None:
         db.close()
+
+
+def get_purchase(id):
+    g = get_db()
+    rows = g.execute("""
+                     SELECT stocks.symbol, purchases.quantity
+                     FROM purchases
+                     JOIN stocks ON purchases.stock_id = stocks.id
+                     WHERE purchases.user_id = ?
+                     """, (id,)).fetchall()

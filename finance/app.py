@@ -1,5 +1,5 @@
 import os
-from datab import get_db, close_db
+from datab import get_db, close_db, get_purchase
 
 from cs50 import SQL
 from flask import Flask, flash, redirect, render_template, request, session
@@ -36,7 +36,9 @@ def after_request(response):
 @app.route("/")
 @login_required
 def index():
-    g = get_db()
+    purchases = get_purchase(session["user_id"])
+    return render_template("index.html", purchases=purchases)
+
     return apology("TODO")
 
 
