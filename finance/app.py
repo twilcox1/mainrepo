@@ -45,6 +45,7 @@ def buy():
     if request.method == "GET":
         return render_template("buy.html")
     else:
+        name = session.get("user_id")
         
 
 
