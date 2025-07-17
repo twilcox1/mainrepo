@@ -46,7 +46,9 @@ def buy():
         return render_template("buy.html")
     else:
         name = session.get("user_id")
-        ticker
+        symbol = request.form.get("symbol")
+        results = lookup("symbol")
+        
 
 
 
