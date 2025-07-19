@@ -1,6 +1,5 @@
 import os
 from datab import get_db, close_db, get_purchase
-
 from cs50 import SQL
 from flask import Flask, flash, redirect, render_template, request, session
 from flask_session import Session
