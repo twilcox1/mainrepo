@@ -165,7 +165,6 @@ def register():
         except:
             return apology("username already in use")
 
-
 @app.route('/debug')
 @login_required
 def debug():
