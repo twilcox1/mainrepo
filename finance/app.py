@@ -61,10 +61,6 @@ def buy():
         g.commit()
         close_db()
         redirect('/')
-    
-
-
-
 
     return apology("TODO")
 
