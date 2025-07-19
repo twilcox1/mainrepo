@@ -61,7 +61,7 @@ def buy():
         g.commit()
         close_db()
         redirect('/')
-
+    
 
 
 
