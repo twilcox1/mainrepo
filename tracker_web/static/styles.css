@@ -1,6 +1,8 @@
 body {
     display: flex;
-    text-align 
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .text-entry {
