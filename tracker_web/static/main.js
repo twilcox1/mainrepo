@@ -1,18 +1,25 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const zipinput = document.getElementById("zipcode_input");
-    const productinput = document.getElementById("product_entry");
+	const zipinput = document.getElementById("zipcode_input");
+	const productinput = document.getElementById("product_entry");
+	const zipbutton = document.getElementById("zip_button");
+	const zipelements = document.getElementById("zipelements");
+	const zipresults = document.getElementById("zip_results");
 
-    zipinput.addEventListener("input", () => {
-        if (zipinput.checkValidity()) {
-            zipinput.classList.remove("ring-red-500", "ring-2");
-            zipinput.classList.add("ring-1", "ring-green-500")
-            productinput.classList.remove("hidden")
-        } else {
-            zipinput.classList.add("ring-2", "ring-red-500")
-            productinput.classList.add("hidden")
-        }
-
-    });
-
-
+	zipinput.addEventListener("input", () => {
+		if (zipinput.checkValidity()) {
+			zipinput.classList.remove("ring-red-500", "ring-2");
+			zipinput.classList.add("ring-1", "ring-green-500");
+		} else {
+			zipinput.classList.add("ring-2", "ring-red-500");
+			productinput.classList.add("hidden");
+		}
+	});
+	zipbutton.addEventListener("click", () => {
+		if (zipinput.checkValidity()) {
+			requestAnimationFrame(() => {
+				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
+				zipresults.classList.add("mt-2", "opacity-100", "h-10");
+			});
+		}
+	});
 });
