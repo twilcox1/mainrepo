@@ -2,19 +2,15 @@
 
 {% block title %}
 <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-<script src="https://cdn.tailwindcss.com"></script>
+<!--<script src="https://cdn.tailwindcss.com"></script>-->
 {% endblock %}
 
 {% block main %}
-<input
-  type="text"
-  placeholder="Enter something..."
-  class="border border-gray-300 rounded-md p-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
-/>
+
     <form stlye="display: flex">
         <input type="text" id="zipcode_input" name="zipcode_input" placeholder="Enter your zip" class="text-entry" pattern="[0-9]{5}" maxlength="5" title="Enter valid zip">
         <div>
-            <button class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded shadow">Search</button>
+            <button>help</button>
         <!-- JS insert of results of zip code search-->
         </div>
         <input type="search" id="product_entry" name="product_entry" placeholder="Enter product" class="text-entry" style="display: none;">
