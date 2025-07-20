@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		}
 	});
 	zipbutton.addEventListener("click", () => {
-		for ()
+		for
 		ziplist.appendChild(document.createElement("li"));
 
 		if (zipinput.checkValidity()) {
