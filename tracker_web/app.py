@@ -32,3 +32,5 @@ def index():
 
 string = "hello
 string.
+
+"hello\tworld".r
