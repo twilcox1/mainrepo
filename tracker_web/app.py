@@ -28,7 +28,9 @@ def index():
     else:
         return render_template("error.html")
 
+@app.route("/")
 
+a = x*
 
 
 
