@@ -13,6 +13,7 @@ app.config["SESSION_PERMANENT"] = False
 app.config["SESSION_TYPE"] = "filesystem"
 Session(app)
 
+
 @app.after_request
 def after_request(response):
     response.headers["Cache-Control"] = "no-cache, no store, must revalidate"
@@ -28,9 +29,4 @@ def index():
     else:
         return render_template("error.html")
 
-@app.route("/")
-
-a = x*
-
-
-
+@app.
