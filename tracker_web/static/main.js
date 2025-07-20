@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	const zipbutton = document.getElementById("zip_button");
 	const zipelements = document.getElementById("zipelements");
 	const zipresults = document.getElementById("zip_results");
+	const ziplist = document.getElementById("ziplist");
 
 	zipinput.addEventListener("input", () => {
 		if (zipinput.checkValidity()) {
@@ -19,10 +20,8 @@ document.addEventListener("DOMContentLoaded", () => {
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
 				zipresults.classList.add("mt-2", "opacity-100", "h-10");
-				zipresults.appendChild(document.createElement("ul"))
-
+				ziplist.appendChild(document.createElement("li"));
 			});
 		}
 	});
 });
-
