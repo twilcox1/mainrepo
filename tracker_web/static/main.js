@@ -28,11 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then((data) => {
 					for (const two of data) {
 						console.log(two);
-					}
-				}
-
-							);
-
+					}});
 						}
 				});
 			requestAnimationFrame(() => {
