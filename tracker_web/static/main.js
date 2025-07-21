@@ -37,13 +37,15 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add(
 								"transition-all",
-								"duration-[9000ms]",
+								"duration-900",
 								"opacity-0",
 								"scale-95",
 								"ease-in-out",
 								"m-1",
 								"h-0",
-								"font-pippins"
+								"font-pippins",
+								"font-bold",
+								"text-sm"
 							);
 							zipresults.appendChild(li);
 							setTimeout(() => {
