@@ -33,9 +33,11 @@ def index():
 @app.route("/location", methods=["POST"])
 def location():
     if request.method == "POST":
-        zip_entry = str(request.get_json())
-        if len(zip_entry) == 5:
-            print(get_loc(zip_entry))
+        print("HI")
+        zip_entry = request.get_json()
+        print(zip_entry)
+
+        print(get_loc(zip_entry))
 
 
 @app.route("/product")
