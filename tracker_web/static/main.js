@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							setTimeout(() => {
 								li.classList.remove("opacity-0", "scale-95");
 								li.classList.add("opacity-100", "scale-100");
-							});
+							}, 20);
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
