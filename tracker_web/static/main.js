@@ -37,13 +37,16 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add(
 								"transition-all",
-								"duration-600",
+								"duration-[9000ms]",
 								"opacity-0",
-								"scale-95"
+								"scale-95",
+								"ease-in-out",
+								"m-1",
+								"h-0"
 							);
 							zipresults.appendChild(li);
 							setTimeout(() => {
-								li.classList.remove("opacity-0", "scale-95");
+								li.classList.remove("opacity-0", "scale-95", "h-0");
 								li.classList.add("opacity-100", "scale-100");
 							}, 20);
 							li.addEventListener("click", () => {
