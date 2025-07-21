@@ -88,8 +88,8 @@ def find_prod(product, location):
         for prod in prodz['data']:
             for i in prod['images']:
                 for x, y in i.items():
-                    print(x, y)
-
+                    for z in y:
+                        print(z)
                 #         desc = prod["description"]
                 #         prod_id = prod["productId"]
 
