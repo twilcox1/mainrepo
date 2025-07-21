@@ -13,9 +13,10 @@ TOKEN_URL = "https://api.kroger.com/v1/connect/oauth2/token"
 
 
 def main():
-    #loc_check()
+    # loc_check()
     while True:
-        choice = input("What would you like to do? \n1. Update Location \n2. Track a new product \n3. Check price history \n4. Perform a price check \n5. Exit \n")
+        choice = input(
+            "What would you like to do? \n1. Update Location \n2. Track a new product \n3. Check price history \n4. Perform a price check \n5. Exit \n")
         if choice == "1":
             _ = get_loc()
             save_loc(_)
@@ -32,6 +33,7 @@ def main():
             new_csv(new_check)
         elif choice == "5":
             break
+
 
 def get_loc(zip):
     options = {}
@@ -68,10 +70,6 @@ def get_loc(zip):
 
 def find_prod(product, location):
     accesstoken = get_kroger_token()
-    # while True:
-    #     if len(product) <= 3 or len(product) >= 128:
-    #         print("must have three or more characters and less than 128")
-    #         continue
     options = {}
     counter = 0
     url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}"
@@ -92,15 +90,6 @@ def find_prod(product, location):
     else:
         return options
     return options
-        # while True:
-        #     try:
-        #         return options[int(input("which item? "))]
-        #     except:
-        #         print("Invalid choice. Please choose a valid option")
-        #         continue
-    # else:
-    #     print("No results found. Please try again")
-    #     continue
 
 
 def get_price(products, location):
@@ -135,17 +124,18 @@ def get_price(products, location):
         else:
             return "error"
 
-
     return tracklist
-        ##print(regular, promo, prodid)
-        ##print(f"{counter} {prod["description"]} {price}")
+    # print(regular, promo, prodid)
+    # print(f"{counter} {prod["description"]} {price}")
 
-##    print(json.dumps(prodz[], indent=2))
+# print(json.dumps(prodz[], indent=2))
+
 
 def new_csv(list):
     file_exists = os.path.isfile("price_history.csv")
-    with open ("price_history.csv", "a", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=["product_id", "description", "regular_price", "promo_price", "date"])
+    with open("price_history.csv", "a", newline="", encoding="utf-8") as file:
+        writer = csv.DictWriter(file, fieldnames=[
+                                "product_id", "description", "regular_price", "promo_price", "date"])
         if not file_exists:
             writer.writeheader()
         for prod_id, info in list.items():
@@ -157,7 +147,6 @@ def new_csv(list):
                 "date": today,
             }
             writer.writerow(row)
-
 
 
 def get_kroger_token():
@@ -176,9 +165,11 @@ def get_kroger_token():
     token_data = response.json()
     return token_data.get("access_token")
 
+
 def save_loc(tup):
     with open("location_data.json", "w") as file:
         json.dump(tup, file, indent=2)
+
 
 def load_loc():
     file_exists = os.path.isfile("location_data.json")
@@ -187,6 +178,7 @@ def load_loc():
             return json.load(file)
     else:
         return "error"
+
 
 def save_prod(prods):
     print(prods)
@@ -197,6 +189,7 @@ def save_prod(prods):
             writer.writerow(["product_id", "product_description"])
         for product_id, description in prods.items():
             writer.writerow([product_id, description])
+
 
 def load_prod():
     id_list = []
@@ -212,10 +205,12 @@ def load_prod():
         return
     return id_list, desc_list
 
+
 def log_error(err):
     with open("error_handling.csv", "a") as file:
         writer = csv.writer(file)
         writer.writerow([err["productId"], err["description"]])
+
 
 def loc_check():
     file_check = os.path.isfile("location_data.json")
@@ -243,6 +238,8 @@ def loc_check():
             save_loc(idk)
         else:
             return
+
+
 def open_csv():
     file_exist = os.path.isfile("price_history.csv")
     if file_exist:
@@ -252,9 +249,5 @@ def open_csv():
         return
 
 
-
-
-
 if __name__ == "__main__":
     main()
-
