@@ -79,17 +79,18 @@ def find_prod(product, location):
     }
     prodlists = requests.get(url, headers=headers)
     prodz = prodlists.json()
-    if prodz.get("data"):
-        for prod in prodz['data']:
-            desc = prod["description"]
-            prod_id = prod["productId"]
-            if desc not in options.values():
-                options[prod_id] = desc
-            else:
-                continue
-    else:
-        return options
-    return options
+    print(prodz)
+    # if prodz.get("data"):
+    #     for prod in prodz['data']:
+    #         desc = prod["description"]
+    #         prod_id = prod["productId"]
+    #         if desc not in options.values():
+    #             options[prod_id] = desc
+    #         else:
+    #             continue
+    # else:
+    #     return options
+    # return options
 
 
 def get_price(products, location):
