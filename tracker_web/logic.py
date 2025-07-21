@@ -88,7 +88,7 @@ def find_prod(product, location):
         for prod in prodz['data']:
             for i in prod['images']:
                 for a in i.values():
-                    if True not in a:
+                    if a != True:
                         if "front" in a:
                             print(a)
 
