@@ -33,10 +33,7 @@ def index():
 @app.route("/location", methods=["POST"])
 def location():
     if request.method == "POST":
-        print("HI")
         zip_entry = request.get_json()
-        print("bye")
-        print(type(zip_entry))
         a = get_loc(zip_entry)
         return jsonify(a)
 
