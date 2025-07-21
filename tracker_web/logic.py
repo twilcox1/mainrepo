@@ -13,26 +13,30 @@ TOKEN_URL = "https://api.kroger.com/v1/connect/oauth2/token"
 
 
 def main():
+    location = "62000032"
+    product = "milk"
+    find_prod(product, location)
+
     # loc_check()
-    while True:
-        choice = input(
-            "What would you like to do? \n1. Update Location \n2. Track a new product \n3. Check price history \n4. Perform a price check \n5. Exit \n")
-        if choice == "1":
-            _ = get_loc()
-            save_loc(_)
-        elif choice == "2":
-            _ = load_loc()
-            new_item = (find_prod(_[1]))
-            save_prod(new_item)
-        elif choice == "3":
-            print(load_prod())
-        elif choice == "4":
-            prod_list = load_prod()
-            _ = load_loc()
-            new_check = get_price(prod_list, _[1])
-            new_csv(new_check)
-        elif choice == "5":
-            break
+    # while True:
+    #     choice = input(
+    #         "What would you like to do? \n1. Update Location \n2. Track a new product \n3. Check price history \n4. Perform a price check \n5. Exit \n")
+    #     if choice == "1":
+    #         _ = get_loc()
+    #         save_loc(_)
+    #     elif choice == "2":
+    #         _ = load_loc()
+    #         new_item = (find_prod(_[1]))
+    #         save_prod(new_item)
+    #     elif choice == "3":
+    #         print(load_prod())
+    #     elif choice == "4":
+    #         prod_list = load_prod()
+    #         _ = load_loc()
+    #         new_check = get_price(prod_list, _[1])
+    #         new_csv(new_check)
+    #     elif choice == "5":
+    #         break
 
 
 def get_loc(zip):
@@ -68,7 +72,7 @@ def get_loc(zip):
     #     continue
 
 
-def find_prod(product, location):
+def find_prod(product,):
     accesstoken = get_kroger_token()
     options = {}
     counter = 0
