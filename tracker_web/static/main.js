@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				zipresults.classList.add("mt-2", "opacity-100", "flex-col");
 				setTimeout(() => {
 					ziplist.classList.remove("opacity-0", "h-0");
-				}, 1000);
+				}, 5000);
 			});
 		}
 	});
