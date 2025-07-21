@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	zipbutton.addEventListener("click", () => {
 		ziplist.appendChild(document.createElement("li"));
 		if (zipinput.checkValidity()) {
-			fetch("/location") {
+			fetch("/location"),
 				{
 					method: "POST",
 					headers: {
@@ -29,10 +29,10 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then(res => res.json())
 				.then(data => {
 					for (const one of many) {
-						
+
 					}
 				})
-			}
+			})
 
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
