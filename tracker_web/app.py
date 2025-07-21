@@ -37,8 +37,8 @@ def location():
         zip_entry = request.get_json()
         print("bye")
         print(type(zip_entry))
-
-        print(get_loc(zip_entry))
+        a = get_loc(zip_entry)
+        print(a)
 
 
 @app.route("/product")
