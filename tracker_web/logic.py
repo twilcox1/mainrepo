@@ -16,7 +16,7 @@ def main():
     location = "62000032"
     product = "milk"
     tup = find_prod(product, location)
-    save_loc(tup)
+    # save_loc(tup)
 
     # loc_check()
     # while True:
@@ -84,8 +84,9 @@ def find_prod(product, location):
     }
     prodlists = requests.get(url, headers=headers)
     prodz = prodlists.json()
+    test = prodz.get("data")
+    print(test)
 
-    
     # if prodz.get("data"):
     #     for prod in prodz['data']:
     #         desc = prod["description"]
