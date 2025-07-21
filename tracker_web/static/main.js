@@ -34,7 +34,12 @@ document.addEventListener("DOMContentLoaded", () => {
 							const li = document.createElement("li");
 							li.id = strnm;
 							li.textContent = addr;
-							li.classList.add("transition-all", "duration-300");
+							li.classList.add(
+								"transition-all",
+								"duration-300",
+								"opacity-0",
+								"h-0"
+							);
 							ziplist.appendChild(li);
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
