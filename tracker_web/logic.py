@@ -72,7 +72,7 @@ def get_loc(zip):
     #     continue
 
 
-def find_prod(product,):
+def find_prod(product, location):
     accesstoken = get_kroger_token()
     options = {}
     counter = 0
