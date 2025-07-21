@@ -35,6 +35,7 @@ def location():
     if request.method == "POST":
         print("HI")
         zip_entry = request.get_json()
+        print("bye")
         print(zip_entry)
 
         print(get_loc(zip_entry))
