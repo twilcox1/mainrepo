@@ -25,15 +25,16 @@ def after_request(response):
 
 @app.route("/")
 def index():
-    if request.method == "GET":
+    if request.method == "POST":
         return render_template("index.html")
     else:
         return render_template("error.html")
 
 
-@app.route("/location")
+@app.route("/location" methods=["POST"])
 def location():
-    if request.method == "GET":
+    if request.method == "POST":
+        zip_entry = request.get_json()
         get_loc(zip_entry)
 
 
