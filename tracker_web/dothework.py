@@ -37,7 +37,7 @@ def main():
 
 
 def get_loc(zip):
-    options = {}
+    options = []
     accesstoken = get_kroger_token()
     counter = 0
     url = f"https://api.kroger.com/v1/locations?filter.zipCode.near={zip}&filter.limit=2&filter.radiusInMiles=100"
@@ -53,8 +53,9 @@ def get_loc(zip):
             counter += 1
             addr = result["address"]
             address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
-            options[address] = result["locationId"]
-    if options != {}:
+            options.append(f"{address}: )
+            #options[address] = result["locationId"]
+    if options != []:
         return options
     else:
         options["error": "error"]
