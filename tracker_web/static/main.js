@@ -34,7 +34,12 @@ document.addEventListener("DOMContentLoaded", () => {
 							const li = document.createElement("li");
 							li.id = strnm;
 							li.textContent = addr;
-							li.classList.add("transition-all", "duration-300 h-0 opacity-0");
+							li.classList.add(
+								"transition-all",
+								"duration-300",
+								" h-0",
+								"opacity-0"
+							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
@@ -45,13 +50,11 @@ document.addEventListener("DOMContentLoaded", () => {
 									body: JSON.stringify({ strnm: addr }),
 								});
 							});
-
 						}
 					}
 				});
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
-				
 
 				zipresults.classList.add("mt-2", "opacity-100", "flex-col");
 			});
