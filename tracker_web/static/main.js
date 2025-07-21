@@ -30,11 +30,11 @@ document.addEventListener("DOMContentLoaded", () => {
 					for (const one of data) {
 						console.log(one.key);
 					}
-				}),
-				requestAnimationFrame(() => {
-					zipresults.classList.remove("h-0", "opacity-0", "mt-5");
-					zipresults.classList.add("mt-2", "opacity-100", "h-10");
 				});
+			requestAnimationFrame(() => {
+				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
+				zipresults.classList.add("mt-2", "opacity-100", "h-10");
+			});
 		}
 	});
 });
