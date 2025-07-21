@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add("transition-all", "duration-300 h-0 opacity-0");
 							li.addEventListener("click", () => {
-								fetch("/get-store", {
+								fetch("/save-store", {
 									method: "POST",
 									headers: {
 										"Content-Type": "application/json",

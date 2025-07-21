@@ -4,7 +4,7 @@ from flask import Flask, flash, redirect, render_template, request, session, jso
 from flask_session import Session
 from werkzeug.security import check_password_hash, generate_password_hash
 import sqlite3
-from dothework import find_prod, get_loc
+from dothework import find_prod, get_loc, save_loc
 
 
 app = Flask(__name__)
@@ -43,7 +43,8 @@ def product():
     if request.method == "GET":
         return jsonify(find_prod())
 
-@app.route("/get-store", methods=["POST"])
-def get_store():
+
+@app.route("/save-store", methods=["POST"])
+def save_store():
     if request.method == "POST":
-        
+        save_loc

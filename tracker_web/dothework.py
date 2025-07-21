@@ -3,6 +3,7 @@ import json
 import csv
 import os
 from datetime import date
+from db import get_db, close_db
 
 today = date.today()
 
@@ -171,9 +172,7 @@ def get_kroger_token():
     return token_data.get("access_token")
 
 
-def save_loc(tup):
-    with open("test.json", "w") as file:
-        json.dump(tup, file, indent=2)
+def save_loc(x):
 
 
 def load_loc():
