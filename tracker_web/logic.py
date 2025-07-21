@@ -84,8 +84,8 @@ def find_prod(product, location):
     }
     prodlists = requests.get(url, headers=headers)
     prodz = prodlists.json()
-    print(prodz)
-    return prodz
+
+    
     # if prodz.get("data"):
     #     for prod in prodz['data']:
     #         desc = prod["description"]
