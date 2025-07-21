@@ -61,7 +61,8 @@ def get_loc(zip):
     if options != {}:
         return options
     else:
-        return "error"
+        options["error": "error"]
+        return options
 
     #     while True:
     #         try:
