@@ -24,13 +24,13 @@ document.addEventListener("DOMContentLoaded", () => {
 					"Content-Type": "text/plain",
 				},
 				body: `${zipresults.value}`
+			});
 					.then((res) => res.json())
 					.then((data) => {
 						for (const one of many) {
 							console.log(one.key);
 						}
 					}),
-			});
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
 				zipresults.classList.add("mt-2", "opacity-100", "h-10");
