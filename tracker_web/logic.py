@@ -92,9 +92,9 @@ def find_prod(product, location):
                 options[prod_id] = desc
             else:
                 continue
-            else:
-                return options
+    else:
         return options
+    return options
 
 
 def get_price(products, location):
