@@ -37,7 +37,7 @@ def main():
 
 
 def get_loc(zip):
-    options = []
+    options = {}
     accesstoken = get_kroger_token()
     counter = 0
     url = f"https://api.kroger.com/v1/locations?filter.zipCode.near={zip}&filter.limit=2&filter.radiusInMiles=100"
