@@ -31,6 +31,10 @@ document.addEventListener("DOMContentLoaded", () => {
 						for (const [addr, strnm] of Object.entries(two)) {
 							console.log(addr);
 							console.log(strnm);
+							const li = document.createElement("li");
+							li.id = strnm;
+							li.textContent = addr;
+							zipresults.appendChild(li);
 						}
 					}
 				});
