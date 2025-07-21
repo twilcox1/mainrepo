@@ -13,11 +13,7 @@ TOKEN_URL = "https://api.kroger.com/v1/connect/oauth2/token"
 
 
 def main():
-    location = "62000032"
-    product = "milk"
-    tup = find_prod(product, location)
-    save_loc(tup)
-
+    print("hi")
     # loc_check()
     # while True:
     #     choice = input(
