@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add(
 								"transition-all",
-								"duration-300",
+								"duration-600",
 								"opacity",
 								"scale-95"
 							);
