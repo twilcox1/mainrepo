@@ -38,7 +38,7 @@ def location():
         print("bye")
         print(type(zip_entry))
         a = get_loc(zip_entry)
-        print(a)
+        return jsonify(a)
 
 
 @app.route("/product")
