@@ -37,11 +37,12 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.classList.add(
 								"transition-all",
 								"duration-300",
-								" h-0",
+								"h-0",
 								"opacity-0"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
+								
 								fetch("/save-store", {
 									method: "POST",
 									headers: {
