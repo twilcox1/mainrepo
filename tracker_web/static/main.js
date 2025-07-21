@@ -18,21 +18,18 @@ document.addEventListener("DOMContentLoaded", () => {
 	zipbutton.addEventListener("click", () => {
 		ziplist.appendChild(document.createElement("li"));
 		if (zipinput.checkValidity()) {
-			fetch("/location"),
-				{
-					method: "POST",
-					headers: {
-						"Content-Type": "text/plain",
-					},
-					body: `${zipresults.value}`,
-				};
-				.then(res => res.json())
-				.then(data => {
-					for (const one of many) {
-
-					}
-				})
-			})
+			fetch("/location", {
+				method: "POST",
+				headers: {
+					"Content-Type": "text/plain",
+				},
+				body: `${zipresults.value}`
+					.then((res) => res.json())
+					.then((data) => {
+						for (const one of many) {
+						}
+					}),
+			});
 
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
