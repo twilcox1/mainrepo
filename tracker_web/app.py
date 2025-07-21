@@ -4,6 +4,7 @@ from flask import Flask, flash, redirect, render_template, request, session
 from flask_session import Session
 from werkzeug.security import check_password_hash, generate_password_hash
 import sqlite3
+from logic import find_prod()
 
 
 app = Flask(__name__)
@@ -27,4 +28,15 @@ def index():
         return render_template("index.html")
     else:
         return render_template("error.html")
+
+@app.route("/location")
+def location():
+    if request.method == "GET":
+        ...
+
+@app.route("/product")
+def product():
+    if request.method == "GET":
+        find_prod()
+        location
 
