@@ -38,5 +38,5 @@ def location():
 def product():
     if request.method == "GET":
         find_prod()
-        location
+        
 
