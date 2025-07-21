@@ -88,7 +88,7 @@ def find_prod(product, location):
         for prod in prodz['data']:
             for i in prod['images']:
                 if i.get("perspective") == "front":
-                    print("omg")
+                    
                 #         desc = prod["description"]
                 #         prod_id = prod["productId"]
 
