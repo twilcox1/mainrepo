@@ -27,12 +27,13 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then((res) => res.json())
 				.then((data) => {
 					for (const two of data) {
-						for (const one of two) {
-							zipresults.appendChild("li")
+						console.log(two);
+					}
+				}
+
+							);
 
 						}
-
-					}
 				});
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
