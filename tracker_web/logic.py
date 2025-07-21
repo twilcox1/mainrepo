@@ -16,7 +16,7 @@ def main():
     location = "62000032"
     product = "milk"
     tup = find_prod(product, location)
-    # save_loc(tup)
+    save_loc(tup)
 
     # loc_check()
     # while True:
@@ -86,17 +86,18 @@ def find_prod(product, location):
     prodz = prodlists.json()
     if prodz.get("data"):
         for prod in prodz['data']:
-            desc = prod["description"]
-            prod_id = prod["productId"]
             for i in prod:
-                
-            if desc not in options.values():
-                options[prod_id] = desc
-            else:
-                continue
-    else:
-        return options
-    return options
+                print(i)
+    #         desc = prod["description"]
+    #         prod_id = prod["productId"]
+
+    #         if desc not in options.values():
+    #             options[prod_id] = desc
+    #         else:
+    #             continue
+    # else:
+    #     return options
+    # return options
 
 
 def get_price(products, location):
@@ -174,7 +175,7 @@ def get_kroger_token():
 
 
 def save_loc(tup):
-    with open("location_data.json", "w") as file:
+    with open("test.json", "w") as file:
         json.dump(tup, file, indent=2)
 
 
