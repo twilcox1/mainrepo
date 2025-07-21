@@ -27,8 +27,11 @@ document.addEventListener("DOMContentLoaded", () => {
 			})
 				.then((res) => res.json())
 				.then((data) => {
-					for (const one of data) {
-						console.log(one.key);
+					for (const two of data) {
+						for (const one of two) {
+							
+						}
+
 					}
 				});
 			requestAnimationFrame(() => {
