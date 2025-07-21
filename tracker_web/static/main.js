@@ -18,14 +18,15 @@ document.addEventListener("DOMContentLoaded", () => {
 	zipbutton.addEventListener("click", () => {
 		ziplist.appendChild(document.createElement("li"));
 		if (zipinput.checkValidity()) {
-			fetch("/location"), {
-				method: "POST",
-				headers: {
-					"Content-Type": "text/plain"
-				}, `${zipresults}`
-				body:
-			}
-
+			fetch("/location"),
+				{
+					method: "POST",
+					headers: {
+						"Content-Type": "text/plain",
+					},
+					body: `${zipresults.value}`,
+				};
+				.then
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
 				zipresults.classList.add("mt-2", "opacity-100", "h-10");
