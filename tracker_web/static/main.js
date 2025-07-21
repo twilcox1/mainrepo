@@ -44,11 +44,11 @@ document.addEventListener("DOMContentLoaded", () => {
 							);
 							ziplist.appendChild(li);
 							requestAnimationFrame(() => {
-							requestAnimationFrame(() => {
-								li.classList.remove("opacity-0", "scale-95");
-								li.classList.add("opacity-100", "scale-100");
+								requestAnimationFrame(() => {
+									li.classList.remove("opacity-0", "scale-95");
+									li.classList.add("opacity-100", "scale-100");
+								});
 							});
-						})
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
@@ -58,9 +58,9 @@ document.addEventListener("DOMContentLoaded", () => {
 									body: JSON.stringify({ strnm: addr }),
 								});
 							});
-						})
+						}
 					}
-
+				});
 		}
 	});
 });
