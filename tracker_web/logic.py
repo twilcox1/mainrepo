@@ -86,7 +86,7 @@ def find_prod(product, location):
     prodz = prodlists.json()
     if prodz.get("data"):
         for prod in prodz['data']:
-            for i in prod:
+            for i in prod['images']:
                 print(i)
     #         desc = prod["description"]
     #         prod_id = prod["productId"]
