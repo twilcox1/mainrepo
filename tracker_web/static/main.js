@@ -35,7 +35,9 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.id = strnm;
 							li.textContent = addr;
 							li.classList.add("transition-all", "duration-300 h-0 opacity-0");
-							li.add
+							li.addEventListener("click", () => {
+								
+							})
 							zipresults.appendChild(li);
 						}
 					}
