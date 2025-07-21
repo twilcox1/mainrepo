@@ -41,6 +41,10 @@ document.addEventListener("DOMContentLoaded", () => {
 								"h-0"
 							);
 							ziplist.appendChild(li);
+							requestAnimationFrame(() => {
+								li.classList.remove("opacity-0", "h-0");
+								li.classList.add("opacity-100", "h-auto");
+							});
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
