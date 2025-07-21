@@ -35,7 +35,7 @@ def location():
     if request.method == "POST":
         zip_entry = request.get_json()
         if len(zip_entry) == 5:
-            
+            print(get_loc(zip_entry))
 
 
 @app.route("/product")
