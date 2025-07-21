@@ -87,20 +87,19 @@ def find_prod(product, location):
     if prodz.get("data"):
         for prod in prodz['data']:
             for i in prod['images']:
-                for a, b in i.items():
-                    for c in b:
-                        print(c)
+                for a in i.keys():
+                    
+                        print("hi")
+                #         desc = prod["description"]
+                #         prod_id = prod["productId"]
 
-    #         desc = prod["description"]
-    #         prod_id = prod["productId"]
-
-    #         if desc not in options.values():
-    #             options[prod_id] = desc
-    #         else:
-    #             continue
-    # else:
-    #     return options
-    # return options
+                #         if desc not in options.values():
+                #             options[prod_id] = desc
+                #         else:
+                #             continue
+                # else:
+                #     return options
+                # return options
 
 
 def get_price(products, location):
