@@ -17,10 +17,8 @@ document.addEventListener("DOMContentLoaded", () => {
 	});
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			requestAnimationFrame(() => {
-				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
-				zipresults.classList.add("mt-2", "opacity-100", "flex-col");
-			});
+			zipresults.classList.remove("h-0", "opacity-0", "mt-5");
+			zipresults.classList.add("mt-2", "opacity-100", "flex-col");
 			fetch("/location", {
 				method: "POST",
 				headers: {
@@ -41,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.classList.add(
 								"transition-all",
 								"duration-600",
-								"opacity",
+								"opacity-0",
 								"scale-95"
 							);
 							ziplist.appendChild(li);
