@@ -35,6 +35,7 @@ def index():
 def location():
     if request.method == "POST":
         zip_entry = request.get_json()
+        if len(zip_entry) == 5:
         get_loc(zip_entry)
 
 
