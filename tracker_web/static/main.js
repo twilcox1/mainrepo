@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
 					.then((res) => res.json())
 					.then((data) => {
 						for (const one of many) {
-							console.log(one);
+							console.log(one.key);
 						}
 					}),
 			});
