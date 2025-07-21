@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", () => {
 	const zipbutton = document.getElementById("zip_button");
 	const zipelements = document.getElementById("zipelements");
 	const zipresults = document.getElementById("zip_results");
-	const ziplist = document.getElementById("ziplist");
 
 	zipinput.addEventListener("input", () => {
 		if (zipinput.checkValidity()) {
@@ -42,12 +41,10 @@ document.addEventListener("DOMContentLoaded", () => {
 								"opacity-0",
 								"scale-95"
 							);
-							ziplist.appendChild(li);
-							requestAnimationFrame(() => {
-								requestAnimationFrame(() => {
-									li.classList.remove("opacity-0", "scale-95");
-									li.classList.add("opacity-100", "scale-100");
-								});
+							zipresults.appendChild(li);
+							setTimeout(() => {
+								li.classList.remove("opacity-0", "scale-95");
+								li.classList.add("opacity-100", "scale-100");
 							});
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
