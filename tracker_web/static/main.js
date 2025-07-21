@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				headers: {
 					"Content-Type": "text/plain",
 				},
-				body: `${zipresults.value}`,
+				body: `${zipinput.value}`,
 			})
 				.then((res) => res.json())
 				.then((data) => {
