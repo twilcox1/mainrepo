@@ -1,6 +1,6 @@
 import os
 from db import get_db, close_db
-from flask import Flask, flash, redirect, render_template, request, session
+from flask import Flask, flash, redirect, render_template, request, session, jsonify
 from flask_session import Session
 from werkzeug.security import check_password_hash, generate_password_hash
 import sqlite3
@@ -35,11 +35,10 @@ def location():
     if request.method == "POST":
         zip_entry = request.get_json()
         if len(zip_entry) == 5:
-            get_loc(zip_entry)
+            
 
 
 @app.route("/product")
 def product():
     if request.method == "GET":
-        find_prod()
-        
+        return jsonify(find_prod())
