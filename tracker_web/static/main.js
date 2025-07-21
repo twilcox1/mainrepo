@@ -27,7 +27,9 @@ document.addEventListener("DOMContentLoaded", () => {
 			})
 				.then((res) => res.json())
 				.then((data) => {
-					console.log(data);
+					for (const one of data) {
+						console.log(one);
+					}
 				});
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
