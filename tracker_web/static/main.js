@@ -28,8 +28,10 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then((data) => {
 					for (const two of data) {
 						console.log(two);
-					}});
+						for (const one of two) {
+							console.log(one.key);
 						}
+					}
 				});
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
