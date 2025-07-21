@@ -15,7 +15,8 @@ TOKEN_URL = "https://api.kroger.com/v1/connect/oauth2/token"
 def main():
     location = "62000032"
     product = "milk"
-    find_prod(product, location)
+    tup = find_prod(product, location)
+    save_loc(tup)
 
     # loc_check()
     # while True:
@@ -84,6 +85,7 @@ def find_prod(product, location):
     prodlists = requests.get(url, headers=headers)
     prodz = prodlists.json()
     print(prodz)
+    return prodz
     # if prodz.get("data"):
     #     for prod in prodz['data']:
     #         desc = prod["description"]
