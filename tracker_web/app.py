@@ -47,4 +47,5 @@ def product():
 @app.route("/save-store", methods=["POST"])
 def save_store():
     if request.method == "POST":
+        storeinfo = request.get_json()
         save_loc

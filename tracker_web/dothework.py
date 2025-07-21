@@ -173,6 +173,9 @@ def get_kroger_token():
 
 
 def save_loc(x):
+    
+    db = get_db()
+    db.execute("INSERT INTO stores (store_number, address) VALUES (?, ?)", )
 
 
 def load_loc():
