@@ -42,3 +42,8 @@ def location():
 def product():
     if request.method == "GET":
         return jsonify(find_prod())
+
+@app.route("/get-store", methods=["POST"])
+def get_store():
+    if request.method == "POST":
+        

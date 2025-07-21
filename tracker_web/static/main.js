@@ -36,14 +36,14 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add("transition-all", "duration-300 h-0 opacity-0");
 							li.addEventListener("click", () => {
-								fetch("/get-loc", {
+								fetch("/get-store", {
 									method: "POST",
 									headers: {
 										"Content-Type": "application/json",
 									},
-									body: JSON.stringify({})
-								}
-							})
+									body: JSON.stringify({ strnm: addr }),
+								});
+							});
 							zipresults.appendChild(li);
 						}
 					}
