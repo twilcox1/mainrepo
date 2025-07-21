@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
-								
+								event.target.classList.remove("h-0", "opacity-0");
 								fetch("/save-store", {
 									method: "POST",
 									headers: {
