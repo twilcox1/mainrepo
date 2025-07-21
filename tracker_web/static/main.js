@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then((data) => {
 					for (const two of data) {
 						console.log(two);
-						for (const addr, strnm in two.) {
+						for (const [addr, strnm] of Object.entries(two)) {
 							console.log(addr);
 							console.log(strnm);
 						}
