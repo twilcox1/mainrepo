@@ -54,13 +54,14 @@ def get_loc(zip):
             addr = result["address"]
             address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
             options.append({f"{address}: {result["locationId"]}"})
-            # options[address] = result["locationId"]
-    if options != []:
-        print(options)
-        return options
-    else:
-        options.append({"error": "error"})
-        return options
+    return options
+    # options[address] = result["locationId"]
+    # if options != []:
+    #     print(options)
+    #     return options
+    # else:
+    #     options.append({"error": "error"})
+    #     return options
 
     #     while True:
     #         try:
