@@ -16,9 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		}
 	});
 	zipbutton.addEventListener("click", () => {
-		while (i = 0, i < 2)
 		ziplist.appendChild(document.createElement("li"));
-
 		if (zipinput.checkValidity()) {
 			requestAnimationFrame(() => {
 				zipresults.classList.remove("h-0", "opacity-0", "mt-5");
