@@ -16,7 +16,6 @@ document.addEventListener("DOMContentLoaded", () => {
 		}
 	});
 	zipbutton.addEventListener("click", () => {
-		ziplist.appendChild(document.createElement("li"));
 		if (zipinput.checkValidity()) {
 			fetch("/location", {
 				method: "POST",
@@ -29,7 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
 				.then((data) => {
 					for (const two of data) {
 						for (const one of two) {
-							
+							zipresults.appendChild("li")
+
 						}
 
 					}
