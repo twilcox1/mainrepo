@@ -21,9 +21,9 @@ document.addEventListener("DOMContentLoaded", () => {
 			fetch("/location", {
 				method: "POST",
 				headers: {
-					"Content-Type": "text/plain",
+					"Content-Type": "application/json",
 				},
-				body: `${zipinput.value}`,
+				body: JSON.stringify(zipinput.value),
 			})
 				.then((res) => res.json())
 				.then((data) => {
