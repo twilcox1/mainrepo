@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"opacity-0"
 							);
 							zipresults.appendChild(li);
-							li.addEventListener("click", () => {
+							li.addEventListener("click", (event) => {
 								event.target.classList.remove("h-0", "opacity-0");
 								fetch("/save-store", {
 									method: "POST",
