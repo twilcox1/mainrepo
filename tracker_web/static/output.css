@@ -1559,6 +1559,14 @@ select {
   position: relative;
 }
 
+.top-full {
+  top: 100%;
+}
+
+.left-0 {
+  left: 0px;
+}
+
 .m-1 {
   margin: 0.25rem;
 }
@@ -1589,6 +1597,10 @@ select {
 
 .h-screen {
   height: 100vh;
+}
+
+.w-full {
+  width: 100%;
 }
 
 @keyframes bounce {

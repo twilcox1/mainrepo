@@ -30,7 +30,9 @@ document.addEventListener("DOMContentLoaded", () => {
 		"justify-center",
 		"font-poppins",
 		"ease-in-out",
-		"duration-1000"
+		"duration-1000",
+		"w-full",
+		"items-stretch"
 	);
 
 	zipbutton.addEventListener("click", () => {
