@@ -1681,6 +1681,10 @@ select {
   --tw-ring-color: rgb(239 68 68 / var(--tw-ring-opacity));
 }
 
+.delay-50 {
+  transition-delay: 50ms;
+}
+
 @keyframes enter {
   from {
     opacity: var(--tw-enter-opacity, 1);
@@ -1711,6 +1715,10 @@ select {
 
 .slide-in-from-bottom {
   --tw-enter-translate-y: 100%;
+}
+
+.delay-50 {
+  animation-delay: 50ms;
 }
 
 .hover\:bg-blue-900:hover {
