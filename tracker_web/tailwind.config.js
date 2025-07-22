@@ -2,7 +2,19 @@
 module.exports = {
 	content: ["./static/**/*.js", "./templates/**/*.html"],
 	theme: {
-		extend: {},
+		extend: {
+			animationDelay: {
+				10: "10ms",
+				20: "20ms",
+				30: "30ms",
+				40: "40ms",
+				50: "50ms",
+				60: "60ms",
+				70: "70ms",
+				80: "80ms",
+				90: "90ms",
+			},
+		},
 	},
 	plugins: [
 		require("tailwindcss-motion"),
