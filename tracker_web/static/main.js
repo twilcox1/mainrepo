@@ -55,7 +55,11 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-pippins",
 								"font-bold",
 								"text-sm",
-								"p-2"
+								"p-2",
+								"animate-in",
+								"fade-in",
+								"slide-in-from-bottom",
+								"delay-100"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
