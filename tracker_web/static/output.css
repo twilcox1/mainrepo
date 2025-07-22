@@ -1738,6 +1738,10 @@ select {
   --tw-enter-translate-y: 100%;
 }
 
+.slide-in-from-bottom-10 {
+  --tw-enter-translate-y: 2.5rem;
+}
+
 .duration-1000 {
   animation-duration: 1000ms;
 }
