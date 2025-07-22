@@ -3,7 +3,7 @@ module.exports = {
 	content: ["./static/**/*.js", "./templates/**/*.html"],
 	theme: {
 		extend: {
-			animationDelay: {
+			transitionDelay: {
 				10: "10ms",
 				20: "20ms",
 				30: "30ms",
