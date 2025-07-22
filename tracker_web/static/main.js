@@ -37,8 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add(
 								"transition-all",
-								"duration-300",
-								"scale-95",
+								"duration-300",,
 								"m-1",
 								"h-0",
 								"font-pippins",
@@ -48,9 +47,6 @@ document.addEventListener("DOMContentLoaded", () => {
 								"fade-in"
 							);
 							zipresults.appendChild(li);
-							setTimeout(() => {
-								li.classList.remove("scale-95");
-							}, 20);
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
