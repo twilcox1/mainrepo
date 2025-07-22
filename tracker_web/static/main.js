@@ -23,12 +23,11 @@ document.addEventListener("DOMContentLoaded", () => {
 				"fade-in",
 				"bg-gray-100",
 				"mt-2",
-				
-
-
-			)
-			zipresults.classList.remove("h-0", "opacity-0", "mt-5");
-			zipresults.classList.add("mt-2", "opacity-100", "flex-col");
+				"border",
+				"shadow-md",
+				"rounded",
+				"flex-col"
+			);
 			fetch("/location", {
 				method: "POST",
 				headers: {
@@ -47,10 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.id = strnm;
 							li.textContent = addr;
 							li.classList.add(
-								"transition-all",
-								"duration-300",,
 								"m-1",
-								"h-0",
 								"font-pippins",
 								"font-bold",
 								"text-sm",
@@ -58,6 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"fade-in"
 							);
 							zipresults.appendChild(li);
+							
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
