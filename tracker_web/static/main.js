@@ -20,7 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
 		"fade-in",
 		"slide-in-from-bottom-10",
 		"bg-gray-100",
-		"mt-2",
 		"border",
 		"shadow-md",
 		"rounded",
