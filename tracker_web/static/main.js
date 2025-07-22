@@ -54,7 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
 								"fade-in"
 							);
 							zipresults.appendChild(li);
-							
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
