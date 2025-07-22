@@ -61,7 +61,9 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-bold",
 								"text-sm",
 								"p-2",
-								"shadow-sm"
+								"shadow-sm",
+								"animate-in",
+								"fade-in"
 							);
 
 							li.addEventListener("click", () => {
