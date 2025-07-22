@@ -31,6 +31,8 @@ document.addEventListener("DOMContentLoaded", () => {
 		"delay-300",
 		"duration-500"
 	);
+
+	zipelements.appendChild(zipresults);
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
 			fetch("/location", {
