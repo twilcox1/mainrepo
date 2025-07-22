@@ -31,7 +31,8 @@ document.addEventListener("DOMContentLoaded", () => {
 				"item-stretch",
 				"justify-center",
 				"font-poppins",
-				"delay-75"
+				"delay-75",
+				"duration-[9000ms]"
 			);
 			fetch("/location", {
 				method: "POST",
@@ -59,7 +60,8 @@ document.addEventListener("DOMContentLoaded", () => {
 								"animate-in",
 								"fade-in",
 								"slide-in-from-bottom",
-								"delay-100"
+								"delay-100",
+								"duration-500"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
