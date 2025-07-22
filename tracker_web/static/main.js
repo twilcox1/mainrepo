@@ -31,8 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				"item-stretch",
 				"justify-center",
 				"font-poppins",
-				"delay-75",
-				"duration-1000"
+				"delay-75"
 			);
 			fetch("/location", {
 				method: "POST",
