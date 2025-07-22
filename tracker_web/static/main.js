@@ -37,21 +37,19 @@ document.addEventListener("DOMContentLoaded", () => {
 							li.textContent = addr;
 							li.classList.add(
 								"transition-all",
-								"duration-900",
-								"opacity-0",
+								"duration-300",
 								"scale-95",
-								"ease-in-out",
 								"m-1",
 								"h-0",
 								"font-pippins",
 								"font-bold",
 								"text-sm",
-								
+								"animate-in",
+								"fade-in"
 							);
 							zipresults.appendChild(li);
 							setTimeout(() => {
-								li.classList.remove("opacity-0", "scale-95", "h-0");
-								li.classList.add("opacity-100", "scale-100");
+								li.classList.remove("scale-95");
 							}, 20);
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
