@@ -27,7 +27,10 @@ document.addEventListener("DOMContentLoaded", () => {
 				"shadow-md",
 				"rounded",
 				"flex-col",
-				"p-2"
+				"p-2",
+				"item-stretch",
+				"justify-center",
+				"font-poppins">
 			);
 			fetch("/location", {
 				method: "POST",
