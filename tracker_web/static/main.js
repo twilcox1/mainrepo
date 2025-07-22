@@ -31,7 +31,6 @@ document.addEventListener("DOMContentLoaded", () => {
 		"delay-300",
 		"duration-500"
 	);
-	zipelements.appendChild(zipresults);
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
 			fetch("/location", {
@@ -48,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
 						for (const [addr, strnm] of Object.entries(two)) {
 							console.log(addr);
 							console.log(strnm);
-							const li = document.createElement("li");
+							const li = document.createElement("div");
 							li.id = strnm;
 							li.textContent = addr;
 							li.classList.add(
@@ -56,7 +55,8 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-pippins",
 								"font-bold",
 								"text-sm",
-								"p-2"
+								"p-2",
+								"shadow-sm"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							});
 						}
 					}
-					// 	zipelements.appendChild(zipresults);
+					zipelements.appendChild(zipresults);
 				});
 		}
 	});
