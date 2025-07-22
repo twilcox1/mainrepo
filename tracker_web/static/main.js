@@ -26,7 +26,8 @@ document.addEventListener("DOMContentLoaded", () => {
 				"border",
 				"shadow-md",
 				"rounded",
-				"flex-col"
+				"flex-col",
+				"p-2"
 			);
 			fetch("/location", {
 				method: "POST",
@@ -51,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-bold",
 								"text-sm",
 								"animate-in",
-								"fade-in"
+								"p-2"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
@@ -65,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							});
 						}
 					}
-					
+					zipelements.appendChild(zipresults);
 				});
 		}
 	});
