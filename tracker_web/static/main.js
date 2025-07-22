@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	zipresults.classList.add(
 		"animate-in",
 		"fade-in",
-		"slide-in-from-bottom",
+		"slide-in-from-bottom-",
 		"bg-gray-100",
 		"border",
 		"shadow-md",
