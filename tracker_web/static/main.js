@@ -54,7 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-pippins",
 								"font-bold",
 								"text-sm",
-								"animate-in",
 								"p-2"
 							);
 							zipresults.appendChild(li);
