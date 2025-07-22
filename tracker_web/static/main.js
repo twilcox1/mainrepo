@@ -13,26 +13,27 @@ document.addEventListener("DOMContentLoaded", () => {
 			productinput.classList.add("hidden");
 		}
 	});
+	const zipresults = document.createElement("div");
+	zipresults.id = "zipresults";
+	zipresults.classList.add(
+		"animate-in",
+		"fade-in",
+		"slide-in-from-bottom-10",
+		"bg-gray-100",
+		"mt-2",
+		"border",
+		"shadow-md",
+		"rounded",
+		"flex-col",
+		"p-2",
+		"item-stretch",
+		"justify-center",
+		"font-poppins",
+		"delay-300",
+		"duration-500"
+	);
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			const zipresults = document.createElement("div");
-			zipresults.id = "zipresults";
-			zipresults.classList.add(
-				"animate-in",
-				"slide-in-from-bottom",
-				"fade-in",
-				"bg-gray-100",
-				"mt-2",
-				"border",
-				"shadow-md",
-				"rounded",
-				"flex-col",
-				"p-2",
-				"item-stretch",
-				"justify-center",
-				"font-poppins",
-				"delay-75"
-			);
 			fetch("/location", {
 				method: "POST",
 				headers: {
@@ -58,7 +59,6 @@ document.addEventListener("DOMContentLoaded", () => {
 								"p-2",
 								"animate-in",
 								"fade-in",
-								"slide-in-from-bottom",
 								"delay-100",
 								"duration-500"
 							);

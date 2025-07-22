@@ -1714,6 +1714,10 @@ select {
   transition-delay: 75ms;
 }
 
+.delay-300 {
+  transition-delay: 300ms;
+}
+
 .duration-1000 {
   transition-duration: 1000ms;
 }
@@ -1782,6 +1786,10 @@ select {
 
 .delay-75 {
   animation-delay: 75ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
 }
 
 .hover\:bg-blue-900:hover {
