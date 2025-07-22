@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							});
 						}
 					}
-					zipelements.appendChild(zipresults);
+					// 	zipelements.appendChild(zipresults);
 				});
 		}
 	});
