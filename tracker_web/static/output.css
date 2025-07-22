@@ -1631,12 +1631,21 @@ select {
   background-color: rgb(249 250 251 / var(--tw-bg-opacity));
 }
 
+.bg-yellow-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 249 195 / var(--tw-bg-opacity));
+}
+
 .p-1 {
   padding: 0.25rem;
 }
 
 .p-2 {
   padding: 0.5rem;
+}
+
+.p-4 {
+  padding: 1rem;
 }
 
 .text-sm {
@@ -1693,8 +1702,16 @@ select {
   transition-delay: 100ms;
 }
 
+.delay-300 {
+  transition-delay: 300ms;
+}
+
 .duration-500 {
   transition-duration: 500ms;
+}
+
+.duration-1000 {
+  transition-duration: 1000ms;
 }
 
 @keyframes enter {
@@ -1733,6 +1750,10 @@ select {
   animation-duration: 500ms;
 }
 
+.duration-1000 {
+  animation-duration: 1000ms;
+}
+
 .delay-50 {
   animation-delay: 50ms;
 }
@@ -1743,6 +1764,10 @@ select {
 
 .delay-100 {
   animation-delay: 100ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
 }
 
 .hover\:bg-blue-900:hover {
