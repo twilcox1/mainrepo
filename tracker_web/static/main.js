@@ -28,8 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		"item-stretch",
 		"justify-center",
 		"font-poppins",
-		"delay-300",
-		"duration-500"
+		"duration-1000"
 	);
 
 	zipbutton.addEventListener("click", () => {
@@ -60,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"p-2",
 								"shadow-sm"
 							);
-							
+
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
