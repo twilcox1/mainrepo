@@ -5,6 +5,10 @@ module.exports = {
 		extend: {},
 	},
 	plugins: [
-    require("tailwindcss-motion")
-  ],
+		require("tailwindcss-motion"),
+		require("@tailwindcss/forms"),
+		require("@tailwindcss/typography"),
+		require("@tailwindcss/container-queries"),
+		require("tailwindcss-animate"),
+	],
 };
