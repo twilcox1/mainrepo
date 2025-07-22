@@ -32,9 +32,9 @@ document.addEventListener("DOMContentLoaded", () => {
 		"duration-500"
 	);
 
-	zipelements.appendChild(zipresults);
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
+			zipelements.appendChild(zipresults);
 			fetch("/location", {
 				method: "POST",
 				headers: {
@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"p-2",
 								"shadow-sm"
 							);
-							zipresults.appendChild(li);
+							
 							li.addEventListener("click", () => {
 								fetch("/save-store", {
 									method: "POST",
@@ -70,6 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
 									body: JSON.stringify({ strnm: addr }),
 								});
 							});
+							zipresults.appendChild(li);
 						}
 					}
 				});
