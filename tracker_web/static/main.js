@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	const zipresults = document.createElement("div");
 	zipresults.id = "zipresults";
 	zipresults.classList.add(
-		"flex",
+		"absolute",
 		"animate-in",
 		"fade-in",
 		"slide-in-from-bottom-48",
@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			zipelements.insertAdjacentElement("afterend", zipresults);
+			zipelements.appendChild(zipresults);
 			fetch("/location", {
 				method: "POST",
 				headers: {
