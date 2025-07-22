@@ -1685,6 +1685,10 @@ select {
   transition-delay: 50ms;
 }
 
+.delay-75 {
+  transition-delay: 75ms;
+}
+
 @keyframes enter {
   from {
     opacity: var(--tw-enter-opacity, 1);
@@ -1719,6 +1723,10 @@ select {
 
 .delay-50 {
   animation-delay: 50ms;
+}
+
+.delay-75 {
+  animation-delay: 75ms;
 }
 
 .hover\:bg-blue-900:hover {
