@@ -21,7 +21,10 @@ document.addEventListener("DOMContentLoaded", () => {
 				"animate-in",
 				"slide-in-from-bottom",
 				"fade-in",
-				"bg-
+				"bg-gray-100",
+				"mt-2",
+				
+
 
 			)
 			zipresults.classList.remove("h-0", "opacity-0", "mt-5");
