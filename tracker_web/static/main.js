@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
 				"justify-center",
 				"font-poppins",
 				"delay-75",
-				"duration-[9000ms]"
+				"duration-1000"
 			);
 			fetch("/location", {
 				method: "POST",
