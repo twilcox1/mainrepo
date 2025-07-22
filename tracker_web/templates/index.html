@@ -15,10 +15,32 @@
 {% endblock %}
 
 {% block main %}
-<div class="prose animate-in fade-in duration-900">
-    <form class="space-y-4 mt-4">
-        <input class="form-input w-full" placeholder="hello">
-    </form>
+<div class="prose p-6 max-w-md mx-auto bg-white rounded-xl shadow-md space-y-6 animate-in fade-in duration-1000">
+  <h1 class="text-center">Contact Us</h1>
+
+  <form class="space-y-4">
+    <input
+      type="text"
+      class="form-input w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring focus:ring-blue-200"
+      placeholder="Your name"
+    />
+
+    <input
+      type="email"
+      class="form-input w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring focus:ring-blue-200"
+      placeholder="Your email"
+    />
+
+    <textarea
+      rows="4"
+      class="form-textarea w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring focus:ring-blue-200"
+      placeholder="Your message"
+    ></textarea>
+
+    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition">
+      Send Message
+    </button>
+  </form>
 </div>
     <!-- <div class="flex items-center justify-center h-screen font-poppins">
     <form>
@@ -33,7 +55,6 @@
         class="h-0 opacity-0 bg-gray-300 mt-5 border border-gray-300 transition-all duration-600 ease-in-out flex items-center rounded shadow-md">
         </div>
         <div>
-        <!-- JS insert of results of zip code search-->
         </div>
         <input type="search" id="product_entry" name="product_entry" placeholder="Enter product" class="p-2 text-sm border border-gray-300 rounded-md hidden">
         </form>
