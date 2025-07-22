@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	const zipresults = document.createElement("div");
 	zipresults.id = "zipresults";
 	zipresults.classList.add(
+		"flex",
 		"animate-in",
 		"fade-in",
 		"slide-in-from-bottom-48",
