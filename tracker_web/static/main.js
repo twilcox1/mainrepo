@@ -15,7 +15,11 @@ document.addEventListener("DOMContentLoaded", () => {
 	});
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			const zipresults = document.createElement(")
+			const zipresults = document.createElement("div");
+			zipresults.id = "zipresults";
+			zipresults.classList.add(
+				"
+			)
 			zipresults.classList.remove("h-0", "opacity-0", "mt-5");
 			zipresults.classList.add("mt-2", "opacity-100", "flex-col");
 			fetch("/location", {
