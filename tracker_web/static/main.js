@@ -45,7 +45,8 @@ document.addEventListener("DOMContentLoaded", () => {
 								"h-0",
 								"font-pippins",
 								"font-bold",
-								"text-sm"
+								"text-sm",
+								
 							);
 							zipresults.appendChild(li);
 							setTimeout(() => {
