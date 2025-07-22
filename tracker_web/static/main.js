@@ -31,6 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		"delay-300",
 		"duration-500"
 	);
+	zipelements.appendChild(zipresults);
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
 			fetch("/location", {
@@ -55,11 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-pippins",
 								"font-bold",
 								"text-sm",
-								"p-2",
-								"animate-in",
-								"fade-in",
-								"delay-100",
-								"duration-500"
+								"p-2"
 							);
 							zipresults.appendChild(li);
 							li.addEventListener("click", () => {
