@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			zipelements.appendChild(zipresults);
+			zipelements.insertAdjacentElement("afterend", zipresults);
 			fetch("/location", {
 				method: "POST",
 				headers: {
