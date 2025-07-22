@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", () => {
 	const productinput = document.getElementById("product_entry");
 	const zipbutton = document.getElementById("zip_button");
 	const zipelements = document.getElementById("zipelements");
-	const zipresults = document.getElementById("zip_results");
 
 	zipinput.addEventListener("input", () => {
 		if (zipinput.checkValidity()) {
@@ -16,6 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
 	});
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
+			const zipresults = document.createElement(")
 			zipresults.classList.remove("h-0", "opacity-0", "mt-5");
 			zipresults.classList.add("mt-2", "opacity-100", "flex-col");
 			fetch("/location", {
