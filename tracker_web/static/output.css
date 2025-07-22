@@ -2410,6 +2410,10 @@ select {
   --tw-enter-opacity: 0;
 }
 
+.slide-in-from-bottom {
+  --tw-enter-translate-y: 100%;
+}
+
 .duration-1000 {
   animation-duration: 1000ms;
 }
