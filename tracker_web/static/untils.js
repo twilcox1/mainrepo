@@ -40,5 +40,6 @@ function createProductsearch() {
 		"mt-1"
 	);
     productSearch.appendChild(productElements)
-    productbutton
+    productButton.appendChild(productElements)
+    
 }
