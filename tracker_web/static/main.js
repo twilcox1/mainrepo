@@ -79,7 +79,8 @@ document.addEventListener("DOMContentLoaded", () => {
 									},
 									body: JSON.stringify({ strnm: addr }),
 								});
-							zipresults.classList.remove("
+							zipresults.classList.remove("animate-in", "slide-in-from-bottom-48", "scale-in")
+							zipresults.classList.add(")
 							});
 							zipresults.appendChild(li);
 						}
