@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		"absolute",
 		"animate-in",
 		"fade-in",
-		"slide-in-from-bottom-48",
+		// "slide-in-from-bottom-48",
 		"bg-gray-100",
 		"border",
 		"shadow-md",
@@ -29,11 +29,13 @@ document.addEventListener("DOMContentLoaded", () => {
 		"item-stretch",
 		"justify-center",
 		"font-poppins",
-		"ease-in-out",
+		// "ease-in-out",
 		"duration-1000",
 		"w-full",
 		"items-stretch",
-		"scale-in"
+		"motion-opacity-in-0",
+		"motion-translate-y-in-100"
+		// "scale-in"
 	);
 
 	zipbutton.addEventListener("click", () => {
