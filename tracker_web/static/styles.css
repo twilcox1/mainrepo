@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyuframes x-motion {
+    0% {
+        left: 0;
+    }
+    100% {
+        
+    }
+}
+
 
 .cart {
     position: absolute;
