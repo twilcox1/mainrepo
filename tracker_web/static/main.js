@@ -102,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								setTimeout(() => {
 									zipresults.remove();
 									zipelements.remove();
+									createProductSearch();
 								}, 1000);
 							});
 							zipresults.appendChild(li);
