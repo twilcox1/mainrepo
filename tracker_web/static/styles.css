@@ -10,7 +10,14 @@
 
 
 @keyframes s-motion {
-    0%
+    0% {
+        top: 90%;
+        left: 10%;
+    }
+    10%
+    {
+
+    }
 }
 
 
