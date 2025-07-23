@@ -10,31 +10,23 @@
 
 
 @keyframes s-motion {
-    0% {
-        top: 90%;
-        left: 10%;
-    }
-    10% {
-        top: 80%;
-        left: 20%;
-    }
-    20% {
-        top: 70%;
-        left: 30%;
-    }
-    30% {
-        top: 60%;
-        left: 40%;
-    }
-    100% {
-        top: 50%;
-        left: 50%;
-
-    }
-
-    }
-
-
+  0% {        /* At the very START of animation */
+    left: 20%;
+    top: 80%;
+  }
+  20% {       /* When animation is 20% complete */
+    left: 40%;
+    top: 70%;
+  }
+  40% {       /* When animation is 40% complete */
+    left: 60%;
+    top: 30%;
+  }
+  100% {      /* At the very END of animation */
+    left: 50%;
+    top: 50%;
+  }
+}
 
 
 
@@ -43,5 +35,5 @@
     position: absolute;
     width: 30px;
     height: 30px;
-    animation: x-motion 3s ease-in-out 0s infinite alternate;
+    animation: s-motion 5s ease-in-out;
 }
