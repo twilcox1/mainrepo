@@ -1,4 +1,4 @@
-function createProductDom() {
+function createProductsearch() {
 	const productElements = document.createElement("div");
 	productElements.id = "productelements";
 	productElements.classList.add(
@@ -38,13 +38,7 @@ function createProductDom() {
         "text-sm",
         "shadow-md",
         "mt-1"
+        
     )
-	const productResults = document.createElement("div");
-    productResults.id = "productresults"
-    productResults.classList.add(
-        "animate-in",
-        "fade-in",
-        "slide-in-from-48"
-    )
-	const productCards = document.createElement("div");
+
 }
