@@ -20,7 +20,9 @@ function createProductDom() {
 		"border-gray-300",
 		"rounded-md",
 		"h-10",
-		"bg-gray-50"
+		"bg-gray-50",
+        "flex",
+        "flex-col",
 	);
 	const productButton = document.createElement("button");
     productButton.id = "productbutton";
