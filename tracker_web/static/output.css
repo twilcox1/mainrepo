@@ -1767,12 +1767,23 @@ select {
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-@keyuframes x-motion {
+@keyframes x-motion {
   0% {
     left: 0;
   }
 
   100% {
+    left: calc(100% - 30px)
+  }
+}
+
+@keyframes y-motion {
+  0%, 100% {
+    top: 100%;
+  }
+
+  50% {
+    top: 0%;
   }
 }
 

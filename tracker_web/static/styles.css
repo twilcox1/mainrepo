@@ -2,14 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
-@keyuframes x-motion {
+@keyframes x-motion {
     0% {
         left: 0;
     }
     100% {
-        
+        left: calc(100% - 30px)
     }
 }
+
+@keyframes y-motion {
+    0%, 100% {
+        top: 100%;
+    }
+    50% {
+        top: 0%;
+    }
+}
+
+
+
 
 
 .cart {
