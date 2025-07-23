@@ -1,1 +1,3 @@
-function createProductElement
+function createProductElement() {
+    const productsearch = document.createElement(")
+}
