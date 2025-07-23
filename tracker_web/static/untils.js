@@ -8,6 +8,7 @@ function createProductDom() {
 		"fade-in",
 		"slide-in-from-bottom-48",
         
+
 	);
 	const productSearch = document.createElement("input");
 	const productButton = document.createElement("button");
