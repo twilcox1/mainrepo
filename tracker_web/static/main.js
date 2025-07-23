@@ -79,6 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
 									},
 									body: JSON.stringify({ strnm: addr }),
 								});
+							
 							});
 							zipresults.appendChild(li);
 						}
