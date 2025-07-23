@@ -1,4 +1,4 @@
-import { createProductSearch } from "./utils.js";
+
 
 document.addEventListener("DOMContentLoaded", () => {
 	const zipinput = document.getElementById("zipcode_input");
@@ -102,7 +102,6 @@ document.addEventListener("DOMContentLoaded", () => {
 								setTimeout(() => {
 									zipresults.remove();
 									zipelements.remove();
-									createProductSearch();
 								}, 1000);
 							});
 							zipresults.appendChild(li);
