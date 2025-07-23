@@ -1,6 +1,4 @@
-export function createProductSearch()
-
-function createProductsearch() {
+export function createProductsearch() {
 	const productElements = document.createElement("div");
 	productElements.id = "productelements";
 	productElements.classList.add(
