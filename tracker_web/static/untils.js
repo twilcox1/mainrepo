@@ -39,6 +39,10 @@ function createProductDom() {
     )
 	const productResults = document.createElement("div");
     productResults.id = "productresults"
-    productResults
+    productResults.classList.add(
+        "animate-in",
+        "fade-in",
+        "slide-in-from-48"
+    )
 	const productCards = document.createElement("div");
 }
