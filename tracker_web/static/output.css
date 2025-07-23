@@ -1779,8 +1779,24 @@ select {
     left: 10%;
   }
 
-  10%
-    {
+  10% {
+    top: 80%;
+    left: 20%;
+  }
+
+  20% {
+    top: 70%;
+    left: 30%;
+  }
+
+  30% {
+    top: 60%;
+    left: 40%;
+  }
+
+  100% {
+    top: 50%;
+    left: 50%;
   }
 }
 
@@ -1789,14 +1805,6 @@ select {
   width: 30px;
   height: 30px;
   animation: x-motion 3s ease-in-out 0s infinite alternate;
-}
-
-.cart:before {
-  content: '';
-  width: 30px;
-  height: 30px;
-  position: absolute;
-  animation: y-motion 4s ease-in-out 0s infinite alternate;
 }
 
 .hover\:scale-105:hover {
