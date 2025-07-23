@@ -1771,7 +1771,7 @@ select {
   position: absolute;
   width: 10px;
   height: 10px;
-  animation: motion
+  animation: x-motion 3s forward;
 }
 
 .hover\:scale-105:hover {
