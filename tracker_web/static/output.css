@@ -1769,8 +1769,6 @@ select {
 
 .cart {
   position: absolute;
-  width: 10px;
-  height: 10px;
   animation: x-motion 3s forward;
 }
 
