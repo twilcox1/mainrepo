@@ -1,3 +1,5 @@
+import { createProductSearch } from "./utils.js";
+
 document.addEventListener("DOMContentLoaded", () => {
 	const zipinput = document.getElementById("zipcode_input");
 	const productinput = document.getElementById("product_entry");
