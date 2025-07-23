@@ -1,9 +1,11 @@
-export function createProductsearch() {
+export function createProductSearch() {
+	const bigDiv = document.getElementById("bigdiv");
+	if (!bigDiv) return;
 	const productElements = document.createElement("div");
 	productElements.id = "productelements";
 	productElements.classList.add(
 		"item-stretch",
-		"flex",
+		"relative",
 		"animate-in",
 		"fade-in",
 		"slide-in-from-bottom-48",
@@ -12,7 +14,7 @@ export function createProductsearch() {
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
 	productSearch.placeholder = "Enter product name";
-	productSearch.required = True;
+	productSearch.required = true;
 	productSearch.type = "text";
 	productSearch.classList.add(
 		"p-2",
@@ -22,28 +24,27 @@ export function createProductsearch() {
 		"rounded-md",
 		"h-10",
 		"bg-gray-50",
-		"flex",
-		"flex-col"
+		"relative"
 	);
 	const productButton = document.createElement("button");
 	productButton.id = "productbutton";
 	productButton.type = "button";
 	productButton.textContent = "Search";
-	product.classList.add(
+	productButton.classList.add(
 		"h-10",
 		"bg-blue-500",
 		"text-white",
 		"rounded",
+		"border",
 		"hover:bg-blue-900",
 		"p-1",
 		"text-sm",
 		"shadow-md",
 		"mt-1"
 	);
-	const bigDiv = document.getElementById("bigdiv");
-	productSearch.appendChild(productElements);
-	productButton.appendChild(productElements);
+	productElements.appendChild(productSearch);
+	productElements.appendChild(productButton);
 	setTimeout(() => {
-		productElements.appendChild(bigDiv);
+		bigDiv.appendChild(productElements);
 	}, 1000);
 }

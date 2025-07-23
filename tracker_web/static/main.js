@@ -1,5 +1,4 @@
-
-
+import { createProductSearch } from "./untils.js";
 document.addEventListener("DOMContentLoaded", () => {
 	const zipinput = document.getElementById("zipcode_input");
 	const productinput = document.getElementById("product_entry");
@@ -57,6 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							const li = document.createElement("button");
 							li.id = strnm;
 							li.textContent = addr;
+							li.dataset.role = "zippie";
 							li.setAttribute("type", "button");
 							li.classList.add(
 								"m-1",
@@ -84,7 +84,8 @@ document.addEventListener("DOMContentLoaded", () => {
 								zipresults.classList.remove(
 									"animate-in",
 									"slide-in-from-bottom-48",
-									"scale-in"
+									"scale-in",
+									"fade-in"
 								);
 								zipresults.classList.add("animate-out", "fade-out", "collapse");
 								zipinput.classList.add(
@@ -93,16 +94,22 @@ document.addEventListener("DOMContentLoaded", () => {
 									"collapse",
 									"duration-1000"
 								);
-								zipbutton.classList.add(
-									"animate-out",
-									"fade-out",
-									"collapse",
-									"duration-1000"
-								);
+								document
+									.querySelectorAll('[data-role="zippie"]')
+									.forEach((el) => {
+										el.classList.remove("fade-in", "animate-in"),
+											el.classList.add(
+												"animate-out",
+												"fade-out",
+												"collapse",
+												"duration-1000"
+											);
+									});
 								setTimeout(() => {
 									zipresults.remove();
 									zipelements.remove();
-								}, 1000);
+									createProductSearch();
+								}, 500);
 							});
 							zipresults.appendChild(li);
 						}

@@ -3,8 +3,7 @@
 {% block title %}
 <link rel="stylesheet" href="{{ url_for('static', filename='output.css') }}">
 <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-<script src="{{ url_for('static', filename='main.js') }}"></script>
-<script type="module" src="/static/main.js"></script>
+<script type="module" src="{{ url_for('static', filename='main.js') }}"></script>
   <!-- <img src="{{ url_for('static', filename='cart.png') }}" alt="Shopping cart" class="w-8 h-8"> -->
 <style>
     .font-poppins {
@@ -18,13 +17,8 @@
 {% block main %}
 
 
-
-
-
     <div id="bigdiv" class="flex items-center justify-center h-screen font-poppins">
-
         <div id="zipelements" class="items-stretch relative">
-
         <input required type="text" id="zipcode_input" name="zipcode_input" placeholder="Enter your zip" pattern="[0-9]{5}"
         maxlength="5" title="Enter valid zip"
         class="p-2 text-sm border border-gray-300 rounded-md h-10 bg-gray-50">
