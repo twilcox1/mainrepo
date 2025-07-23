@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								"font-bold",
 								"text-sm",
 								"p-2",
-								"shadow-sm",
+								"shadow-md",
 								"animate-in",
 								"fade-in",
 								"w-full",
