@@ -9,25 +9,26 @@
 }
 
 
-@keyframes s-motion {
-  0% {        /* At the very START of animation */
-    left: 20%;
-    top: 80%;
+@keyframes cart-snake {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
   }
-  20% {       /* When animation is 20% complete */
-    left: 40%;
-    top: 70%;
+  20% {
+    transform: translate(50px, 20px) rotate(5deg);
   }
-  40% {       /* When animation is 40% complete */
-    left: 60%;
-    top: 30%;
+  40% {
+    transform: translate(100px, 40px) rotate(-5deg);
   }
-  100% {      /* At the very END of animation */
-    left: 50%;
-    top: 50%;
+  60% {
+    transform: translate(150px, 60px) rotate(3deg);
+  }
+  80% {
+    transform: translate(200px, 90px) rotate(-3deg);
+  }
+  100% {
+    transform: translate(250px, 120px) rotate(0deg);
   }
 }
-
 
 
 
@@ -35,5 +36,5 @@
     position: absolute;
     width: 30px;
     height: 30px;
-    animation: s-motion 5s ease-in-out;
+    animation: cart-snake 2s ease-in-out forwards;
 }
