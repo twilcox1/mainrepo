@@ -99,6 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
 								);
 								setTimeout(() => {
 									zipresults.remove();
+									zipelements.remove();
 								}, 1000);
 							});
 							zipresults.appendChild(li);
