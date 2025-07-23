@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
 						for (const [addr, strnm] of Object.entries(two)) {
 							console.log(addr);
 							console.log(strnm);
-							const li = document.createElement("li");
+							const li = document.createElement("button");
 							li.id = strnm;
 							li.textContent = addr;
 							li.classList.add(
