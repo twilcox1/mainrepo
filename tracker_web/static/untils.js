@@ -1,3 +1,4 @@
 function createProductElement() {
-    const productsearch = document.createElement(")
+    const productelements = document.createElement("div");
+    const
 }
