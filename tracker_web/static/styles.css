@@ -30,3 +30,11 @@
     height: 30px;
     animation: x-motion 3s ease-in-out 0s infinite alternate;
 }
+
+.cart:before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    animation: y-motion 4s ease-in-out 0s infinite alternate;
+}
