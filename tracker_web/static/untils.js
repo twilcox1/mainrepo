@@ -1,6 +1,6 @@
 function createProductElement() {
     const productelements = document.createElement("div");
-    const productSearch = document.createElement("div");
+    const productSearch = document.createElement("input");
     const productButton = document.createElement("button");
-    const product
+    const productResults = document.createElement(")
 }
