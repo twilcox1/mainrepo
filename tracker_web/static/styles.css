@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+.container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+
 @keyframes x-motion {
     0% {
         left: 0;

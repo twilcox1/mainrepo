@@ -1767,6 +1767,12 @@ select {
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+.container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
 @keyframes x-motion {
   0% {
     left: 0;
