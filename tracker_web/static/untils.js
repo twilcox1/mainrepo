@@ -7,8 +7,6 @@ function createProductsearch() {
 		"animate-in",
 		"fade-in",
 		"slide-in-from-bottom-48",
-        "h-screen",
-        "font-poppins";
 	);
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
