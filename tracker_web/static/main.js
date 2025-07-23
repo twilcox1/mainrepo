@@ -79,9 +79,15 @@ document.addEventListener("DOMContentLoaded", () => {
 									},
 									body: JSON.stringify({ strnm: addr }),
 								});
-							zipresults.classList.remove("animate-in", "slide-in-from-bottom-48", "scale-in")
-							zipresults.classList.add("animate-out", "fade-out", "collapse")
-							zipresults.
+								zipresults.classList.remove(
+									"animate-in",
+									"slide-in-from-bottom-48",
+									"scale-in"
+								);
+								zipresults.classList.add("animate-out", "fade-out", "collapse");
+								setTimeout(() => {
+									zipresults.remove();
+								}, 1000);
 							});
 							zipresults.appendChild(li);
 						}
