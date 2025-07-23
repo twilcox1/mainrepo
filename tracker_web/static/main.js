@@ -38,7 +38,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 	zipbutton.addEventListener("click", () => {
 		if (zipinput.checkValidity()) {
-			zipelements.appendChild(zipresults);
 			fetch("/location", {
 				method: "POST",
 				headers: {
@@ -64,7 +63,9 @@ document.addEventListener("DOMContentLoaded", () => {
 								"p-2",
 								"shadow-sm",
 								"animate-in",
-								"fade-in"
+								"fade-in",
+								"w-full",
+								"h-full"
 							);
 
 							li.addEventListener("click", () => {
@@ -79,6 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							zipresults.appendChild(li);
 						}
 					}
+					zipelements.appendChild(zipresults);
 				});
 		}
 	});
