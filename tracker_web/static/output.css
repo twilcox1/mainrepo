@@ -1767,31 +1767,6 @@ select {
   animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.container {
-  position: relative;
-  height: 100%;
-  width: 100%;
-}
-
-@keyframes cart-snake-path {
-  0% {
-    top: 50%;
-    left: 10%;
-  }
-
-  100% {
-    top: 50%;
-    left: 50%;
-  }
-}
-
-.cart {
-  position: absolute;
-  width: 30px;
-  height: 30px;
-  animation: cart-snake-path 2.5s forwards;
-}
-
 .hover\:scale-105:hover {
   --tw-scale-x: 1.05;
   --tw-scale-y: 1.05;
