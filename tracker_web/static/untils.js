@@ -38,5 +38,6 @@ function createProductDom() {
         "mt-1"
     )
 	const productResults = document.createElement("div");
+    productResults
 	const productCards = document.createElement("div");
 }
