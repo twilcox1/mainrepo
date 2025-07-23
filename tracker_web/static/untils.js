@@ -10,7 +10,9 @@ function createProductDom() {
 	);
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
-    productSearch.classList.add(")
+    productSearch.placeholder = "Enter product name"
+    productSearch.required = True
+    productSearch.classList.add("")
 	const productButton = document.createElement("button");
 	const productResults = document.createElement("div");
 	const productCards = document.createElement("div");
