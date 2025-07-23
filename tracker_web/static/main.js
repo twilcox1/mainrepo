@@ -85,7 +85,18 @@ document.addEventListener("DOMContentLoaded", () => {
 									"scale-in"
 								);
 								zipresults.classList.add("animate-out", "fade-out", "collapse");
-								zipinput.classList.add
+								zipinput.classList.add(
+									"animate-out",
+									"fade-out",
+									"collapse",
+									"duration-1000"
+								);
+								zipbutton.classList.add(
+									"animate-out",
+									"fade-out",
+									"collapse",
+									"duration-1000"
+								);
 								setTimeout(() => {
 									zipresults.remove();
 								}, 1000);
