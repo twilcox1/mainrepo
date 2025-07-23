@@ -26,5 +26,7 @@
 
 .cart {
     position: absolute;
-    animation: x-motion 3s forward;
+    width: 30px;
+    height: 30px;
+    animation: x-motion 3s ease-in-out 0s infinite alternate;
 }
