@@ -37,7 +37,7 @@ function createProductsearch() {
         "p-1",
         "text-sm",
         "shadow-md",
-        "mt-1"
+        "mt-1",
         
     )
 
