@@ -6,5 +6,5 @@ function createProductDom() {
 	const productButton = document.createElement("button");
 	const productResults = document.createElement("div");
 	const productCards = document.createElement("div");
-    productElements.classid 
+    productElements.classList.add()
 }
