@@ -7,6 +7,7 @@ function createProductsearch() {
 		"animate-in",
 		"fade-in",
 		"slide-in-from-bottom-48",
+		"duration-1000"
 	);
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
@@ -39,7 +40,10 @@ function createProductsearch() {
 		"shadow-md",
 		"mt-1"
 	);
-    productSearch.appendChild(productElements)
-    productButton.appendChild(productElements)
-    
+	const bigDiv = document.getElementById("bigdiv");
+	productSearch.appendChild(productElements);
+	productButton.appendChild(productElements);
+	setTimeout(() => {
+		productElements.appendChild(bigDiv);
+	}, 1000);
 }
