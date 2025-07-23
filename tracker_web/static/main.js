@@ -67,7 +67,8 @@ document.addEventListener("DOMContentLoaded", () => {
 								"fade-in",
 								"w-full",
 								"h-full",
-								"hover:scale-105"
+								"hover:scale-105",
+								"transition:
 							);
 
 							li.addEventListener("click", () => {
