@@ -1,5 +1,6 @@
 function createProductDom() {
 	const productelements = document.createElement("div");
+    div.id 
 	const productSearch = document.createElement("input");
 	const productButton = document.createElement("button");
 	const productResults = document.createElement("div");
