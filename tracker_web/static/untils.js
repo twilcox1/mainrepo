@@ -25,7 +25,18 @@ function createProductDom() {
 	const productButton = document.createElement("button");
     productButton.id = "productbutton";
     productButton.type = "button";
-    productButton.
+    productButton.textContent = "Search";
+    product.classList.add(
+        "h-10",
+        "bg-blue-500",
+        "text-white",
+        "rounded",
+        "hover:bg-blue-900",
+        "p-1",
+        "text-sm",
+        "shadow-md",
+        "mt-1"
+    )
 	const productResults = document.createElement("div");
 	const productCards = document.createElement("div");
 }
