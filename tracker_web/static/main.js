@@ -55,6 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
 							const li = document.createElement("button");
 							li.id = strnm;
 							li.textContent = addr;
+							li.setAttribute("type", "button");
 							li.classList.add(
 								"m-1",
 								"font-pippins",
