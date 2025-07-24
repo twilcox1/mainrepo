@@ -1,3 +1,4 @@
+
 import { createProductSearch } from "./untils.js";
 document.addEventListener("DOMContentLoaded", () => {
 	const zipinput = document.getElementById("zipcode_input");
