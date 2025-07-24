@@ -111,7 +111,6 @@ export function createProductResults() {
 	title.classList.add(
 		"text-l",
 		"font-bold",
-		"mb-2",
 		"col-span-2",
 		"text-center",
 		"m-auto"
