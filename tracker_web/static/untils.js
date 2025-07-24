@@ -73,7 +73,6 @@ export function createProductResults() {
 		);
 		productElements.appendChild(resultsContainer);
 	}
-	const resultsContainer = document.getElementById("resultscontainer");
 	const card = document.createElement("div");
 	card.id = "cardtest";
 	card.classList.add(
