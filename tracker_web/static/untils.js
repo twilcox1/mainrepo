@@ -85,7 +85,8 @@ export function createProductResults() {
 		"p-2",
 		"w-[358px]",
 		"h-[196px]",
-		"hover:motion-preset-seesaw"
+		"hover:motion-preset-seesaw",
+		"m-10"
 	);
 	const image = document.createElement("img");
 	image.src =
