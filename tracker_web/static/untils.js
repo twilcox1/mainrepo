@@ -84,10 +84,13 @@ export function createProductResults() {
 		"grid-cols-3",
 		"bg-gray-100",
 		"overflow-hidden",
-		"p-2"
+		"p-2",
+		"w-64",
+		"h-40"
 	);
 	const image = document.createElement("img");
-	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
+	image.src =
+		"https://www.kroger.com/product/images/thumbnail/front/0001111050277";
 	image.alt = "milk";
 	image.classList.add(
 		"rounded-md",
