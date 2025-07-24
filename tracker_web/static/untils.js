@@ -68,9 +68,8 @@ export function createProductResults() {
 			"grid-col-3",
 			"bg-gray-300",
 			"rounded",
-			"shadow",
-			"p-2",
-			"mt-1"
+			"p-1",
+			"mt-0.5"
 		);
 		productElements.appendChild(resultsContainer);
 	}
@@ -84,7 +83,7 @@ export function createProductResults() {
 		"grid-cols-3",
 		"bg-gray-100",
 		"p-2",
-		"w-64",
+		"w-128",
 		"h-40"
 	);
 	const image = document.createElement("img");
