@@ -4,7 +4,7 @@ export function createProductSearch() {
 	const productElements = document.createElement("div");
 	productElements.id = "productelements";
 	productElements.classList.add(
-		"item-stretch",
+		"items-stretch",
 		"relative",
 		"animate-in",
 		"fade-in",
@@ -34,7 +34,6 @@ export function createProductSearch() {
 		"bg-blue-500",
 		"text-white",
 		"rounded",
-		"border",
 		"hover:bg-blue-900",
 		"p-1",
 		"text-sm",
