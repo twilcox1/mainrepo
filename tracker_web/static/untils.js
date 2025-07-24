@@ -81,10 +81,10 @@ export function createProductResults() {
 		"duration-200",
 		"grid",
 		"grid-cols-3",
-		"bg-gray-100",
+		"bg-white",
 		"p-2",
-		"w-128",
-		"h-40"
+		"w-[358px]",
+		"h-[196px]"
 	);
 	const image = document.createElement("img");
 	image.src =
