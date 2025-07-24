@@ -68,7 +68,9 @@ export function createProductResults() {
 			"p-2",
 			"mt-1"
 		)
-		productElements.appendChild(resultsContainer)
+		productElements.appendChild(resultsContainer);
+
 	}
 	
+
 }
