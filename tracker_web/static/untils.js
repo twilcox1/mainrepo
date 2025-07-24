@@ -23,7 +23,8 @@ export function createProductSearch() {
 		"border-gray-300",
 		"rounded-md",
 		"h-10",
-		"bg-gray-50"
+		"bg-gray-50",
+		"font-poppins"
 	);
 	const productButton = document.createElement("button");
 	productButton.id = "productbutton";
@@ -38,7 +39,8 @@ export function createProductSearch() {
 		"p-1",
 		"text-sm",
 		"shadow-md",
-		"mt-1"
+		"mt-1",
+		"font-poppins"
 	);
 	productButton.addEventListener("click", () => {
 		createProductResults();
@@ -69,7 +71,8 @@ export function createProductResults() {
 			"bg-gray-300",
 			"rounded",
 			"p-1",
-			"mt-0.5"
+			"mt-0.5",
+			"font-poppins"
 		);
 		productElements.appendChild(resultsContainer);
 	}
@@ -85,8 +88,11 @@ export function createProductResults() {
 		"p-2",
 		"w-[358px]",
 		"h-[196px]",
-		"hover:motion-preset-seesaw",
-		"m-10"
+		"scale-95",
+		"hover:scale-105",
+		"m-10",
+		"rounded",
+		"m-auto"
 	);
 	const image = document.createElement("img");
 	image.src =
@@ -94,8 +100,7 @@ export function createProductResults() {
 	image.alt = "milk";
 	image.classList.add(
 		"rounded-md",
-		"mt-1",
-		"mb-1",
+		"m-auto",
 		"w-full",
 		"h-full",
 		"object-contain"
@@ -104,11 +109,12 @@ export function createProductResults() {
 	title.id = "title";
 	title.textContent = "Juicy Mommy Milkers";
 	title.classList.add(
-		"text-xl",
+		"text-l",
 		"font-bold",
 		"mb-2",
 		"col-span-2",
-		"text-center"
+		"text-center",
+		"m-auto"
 	);
 	const productDescription = document.createElement("p");
 	productDescription.id = "description";
@@ -116,7 +122,8 @@ export function createProductResults() {
 		"text-m",
 		"mb-2",
 		"col-span-2",
-		"text-center"
+		"text-center",
+		"m-auto"
 	);
 	productDescription.textContent = "soft kitty";
 	const textContainer = document.createElement("div");
@@ -125,7 +132,9 @@ export function createProductResults() {
 		"flex",
 		"flex-col",
 		"justify-center",
-		"p-4"
+		"p-4",
+		"font-poppins",
+		"m-auto"
 	);
 
 	textContainer.appendChild(title);
