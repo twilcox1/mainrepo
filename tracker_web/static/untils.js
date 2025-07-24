@@ -41,7 +41,9 @@ export function createProductSearch() {
 		"mt-1"
 	);
 	productElements.appendChild(productSearch);
+	productElements.appendChild(document.createTextNode(" "));
 	productElements.appendChild(productButton);
+
 	setTimeout(() => {
 		bigDiv.appendChild(productElements);
 	}, 1000);
