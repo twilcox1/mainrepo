@@ -90,7 +90,7 @@ export function createProductResults() {
 	);
 	const image = document.createElement("img");
 	image.src =
-		"https://www.kroger.com/product/images/thumbnail/front/0001111050277";
+		"https://www.kroger.com/product/images/medium/front/0001111050277";
 	image.alt = "milk";
 	image.classList.add(
 		"rounded-md",
@@ -98,7 +98,7 @@ export function createProductResults() {
 		"mb-1",
 		"w-full",
 		"h-full",
-		"object-cover"
+		"object-contain"
 	);
 	const title = document.createElement("h3");
 	title.id = "title";
