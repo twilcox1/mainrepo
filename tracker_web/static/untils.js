@@ -92,7 +92,8 @@ export function createProductResults() {
 		"hover:scale-105",
 		"m-10",
 		"rounded",
-		"m-auto"
+		"m-auto",
+		"hover
 	);
 	const image = document.createElement("img");
 	image.src =
