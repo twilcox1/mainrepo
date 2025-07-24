@@ -68,7 +68,7 @@ export function createProductResults() {
 			"grid-col-3",
 			"bg-gray-300",
 			"rounded",
-			"shadow-md",
+			"shadow",
 			"p-2",
 			"mt-1"
 		);
@@ -95,6 +95,7 @@ export function createProductResults() {
 	const productDescription = document.createElement("p");
 	productDescription.id = "description";
 	productDescription.classList.add("text-m", "mb-2");
+	productDescription.textContent = "soft kitty"
 
 	card.appendChild(title);
 	card.appendChild(image);
