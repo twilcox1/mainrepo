@@ -40,6 +40,9 @@ export function createProductSearch() {
 		"shadow-md",
 		"mt-1"
 	);
+	productButton.addEventListener("click", () => {
+		createProductResults();
+	});
 	productElements.appendChild(productSearch);
 	productElements.appendChild(document.createTextNode(" "));
 	productElements.appendChild(productButton);
@@ -50,44 +53,39 @@ export function createProductSearch() {
 }
 
 export function createProductResults() {
-	const productElements = document.getElementById("productelements")
+	const productElements = document.getElementById("productelements");
 
 	if (!resultsContainer) {
 		const resultsContainer = document.createElement("div");
-		resultsContainer.id = "resultscontainer"
+		resultsContainer.id = "resultscontainer";
 		resultsContainer.classList.add(
 			"animate-in",
 			"fade-in",
 			"slide-in-from-bottom-48",
 			"duration-500",
 			"grid",
-			"grid-col-3"
+			"grid-col-3",
 			"bg-gray-300",
 			"rounded",
 			"shadow-md",
 			"p-2",
 			"mt-1"
-		)
+		);
 		productElements.appendChild(resultsContainer);
-
 	}
-	const resultsContainer = document.getElementById("resultscontainer")
+	const resultsContainer = document.getElementById("resultscontainer");
 	const card = document.createElement("div");
-	card.id = "cardtest"
+	card.id = "cardtest";
 	card.classList.add(
 		"animate-in",
 		"fade-in",
 		"duration-200",
 		"flex",
-		"bg-gray-100",
-
-	)
+		"bg-gray-100"
+	);
 	const image = document.createElement("img");
 	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
 	image.alt = "milk";
-	image.classList.add("rounded-md", "mt-1", "mb-1")
-	resultsContainer.appendChild(image)
-
-
-
+	image.classList.add("rounded-md", "mt-1", "mb-1");
+	resultsContainer.appendChild(image);
 }
