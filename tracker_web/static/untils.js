@@ -54,9 +54,9 @@ export function createProductSearch() {
 
 export function createProductResults() {
 	const productElements = document.getElementById("productelements");
+	let resultsContainer = document.getElementById("resultscontainer");
 
 	if (!resultsContainer) {
-		const resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
 		resultsContainer.classList.add(
 			"animate-in",
@@ -87,6 +87,7 @@ export function createProductResults() {
 	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
 	image.alt = "milk";
 	image.classList.add("rounded-md", "mt-1", "mb-1");
-	resultsContainer.appendChild(image);
+	card.appendChild(image);
+	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
