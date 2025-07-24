@@ -88,4 +88,5 @@ export function createProductResults() {
 	image.alt = "milk";
 	image.classList.add("rounded-md", "mt-1", "mb-1");
 	resultsContainer.appendChild(image);
+	productElements.appendChild(resultsContainer);
 }
