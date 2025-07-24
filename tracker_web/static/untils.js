@@ -83,7 +83,6 @@ export function createProductResults() {
 		"grid",
 		"grid-cols-3",
 		"bg-gray-100",
-		"overflow-hidden",
 		"p-2",
 		"w-64",
 		"h-40"
