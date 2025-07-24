@@ -131,7 +131,6 @@ export function createProductResults() {
 		"flex",
 		"flex-col",
 		"justify-center",
-		"p-4",
 		"font-poppins",
 		"m-auto"
 	);
