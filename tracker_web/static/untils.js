@@ -95,11 +95,12 @@ export function createProductResults() {
 	const productDescription = document.createElement("p");
 	productDescription.id = "description";
 	productDescription.classList.add("text-m", "mb-2");
-	productDescription.textContent = "soft kitty"
+	productDescription.textContent = "soft kitty";
 
 	card.appendChild(title);
-	card.appendChild(image);
 	card.appendChild(productDescription);
+	card.appendChild(image);
+
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
