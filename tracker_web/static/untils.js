@@ -93,7 +93,7 @@ export function createProductResults() {
 		"m-10",
 		"rounded",
 		"m-auto",
-		"hover
+		"hover:shadow"
 	);
 	const image = document.createElement("img");
 	image.src =
