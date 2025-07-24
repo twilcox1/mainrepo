@@ -52,5 +52,8 @@ export function createProductSearch() {
 export function createProductResults() {
 	const bigDiv = document.getElementById("bigdiv")
 
-	if (!resultsContainer) 
+	if (!resultsContainer) {
+		const resultsContainer = document.createElement("div");
+		
+	}
 }
