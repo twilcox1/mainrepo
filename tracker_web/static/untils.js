@@ -82,6 +82,9 @@ export function createProductResults() {
 
 	)
 	const image = document.createElement("img");
-	image.src = 
+	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
+	img.alt = "milk";
+	img.classList.add("rounded-md", "mt-1", "mb-1")
+	
 
 }
