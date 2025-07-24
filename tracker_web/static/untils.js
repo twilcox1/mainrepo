@@ -71,6 +71,13 @@ export function createProductResults() {
 		productElements.appendChild(resultsContainer);
 
 	}
-	
+	const card = document.createElement("div");
+	card.id = "cardtest"
+	card.classList.add(
+		"animate-in",
+		"fade-in",
+		"duration-200",
+		"flex"
+	)
 
 }
