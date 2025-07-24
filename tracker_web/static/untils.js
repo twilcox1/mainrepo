@@ -48,3 +48,9 @@ export function createProductSearch() {
 		bigDiv.appendChild(productElements);
 	}, 1000);
 }
+
+export function createProductResults() {
+	const bigDiv = document.getElementById("bigdiv")
+
+	if (!resultsContainer) 
+}
