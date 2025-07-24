@@ -77,7 +77,11 @@ export function createProductResults() {
 		"animate-in",
 		"fade-in",
 		"duration-200",
-		"flex"
+		"flex",
+		"bg-gray-100",
+
 	)
+	const image = document.createElement("img");
+	image.src = 
 
 }
