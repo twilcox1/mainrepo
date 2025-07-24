@@ -50,7 +50,7 @@ export function createProductSearch() {
 }
 
 export function createProductResults() {
-	const bigDiv = document.getElementById("bigdiv")
+	const productElements = document.getElementById("productelements")
 
 	if (!resultsContainer) {
 		const resultsContainer = document.createElement("div");
@@ -68,7 +68,7 @@ export function createProductResults() {
 			"p-2",
 			"mt-1"
 		)
-		
-
+		productElements.appendChild(resultsContainer)
 	}
+	
 }
