@@ -113,7 +113,8 @@ export function createProductResults() {
 		"font-bold",
 		"col-span-2",
 		"text-center",
-		"m-auto"
+		"m-auto",
+		"h-[60px]"
 	);
 	const productDescription = document.createElement("p");
 	productDescription.id = "description";
