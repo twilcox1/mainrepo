@@ -1663,6 +1663,10 @@ select {
   height: 60px;
 }
 
+.h-\[80px\] {
+  height: 80px;
+}
+
 .min-h-screen {
   min-height: 100vh;
 }
