@@ -144,3 +144,7 @@ export function createProductResults() {
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
+
+
+
+

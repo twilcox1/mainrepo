@@ -1,7 +1,8 @@
 import sqlite3
 from flask import g
 
-DATABASE = "tracker.db"
+DATABASE = "kroger_api.db"
+
 
 def get_db():
     if "db" not in g:
@@ -10,9 +11,8 @@ def get_db():
         g.db.execute("PRAGMA foreign_keys = ON;")
         return g.db
 
+
 def close_db(e=None):
     db = g.pop("db", None)
     if db is not None:
         db.close()
-
-        
