@@ -71,6 +71,7 @@ export function createProductResults() {
 		productElements.appendChild(resultsContainer);
 
 	}
+	const resultsContainer = document.getElementById("resultscontainer")
 	const card = document.createElement("div");
 	card.id = "cardtest"
 	card.classList.add(
@@ -83,8 +84,10 @@ export function createProductResults() {
 	)
 	const image = document.createElement("img");
 	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
-	img.alt = "milk";
-	img.classList.add("rounded-md", "mt-1", "mb-1")
-	
+	image.alt = "milk";
+	image.classList.add("rounded-md", "mt-1", "mb-1")
+	resultsContainer.appendChild(image)
+
+
 
 }
