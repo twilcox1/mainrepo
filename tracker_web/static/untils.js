@@ -84,7 +84,8 @@ export function createProductResults() {
 		"bg-white",
 		"p-2",
 		"w-[358px]",
-		"h-[196px]"
+		"h-[196px]",
+		"hover:
 	);
 	const image = document.createElement("img");
 	image.src =
