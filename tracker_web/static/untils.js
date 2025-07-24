@@ -23,8 +23,7 @@ export function createProductSearch() {
 		"border-gray-300",
 		"rounded-md",
 		"h-10",
-		"bg-gray-50",
-		"relative"
+		"bg-gray-50"
 	);
 	const productButton = document.createElement("button");
 	productButton.id = "productbutton";
@@ -40,8 +39,7 @@ export function createProductSearch() {
 		"p-1",
 		"text-sm",
 		"shadow-md",
-		"mt-1",
-		"ml-1"
+		"mt-1"
 	);
 	productElements.appendChild(productSearch);
 	productElements.appendChild(productButton);
