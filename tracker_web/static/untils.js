@@ -57,7 +57,7 @@ export function createProductResults() {
 	let resultsContainer = document.getElementById("resultscontainer");
 
 	if (!resultsContainer) {
-		const resultsContainer = document.createElement("div");
+		resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
 		resultsContainer.classList.add(
 			"animate-in",
