@@ -62,7 +62,13 @@ export function createProductResults() {
 			"duration-500",
 			"grid",
 			"grid-col-3"
+			"bg-gray-300",
+			"rounded",
+			"shadow-md",
+			"p-2",
+			"mt-1"
 		)
+		
 
 	}
 }
