@@ -92,10 +92,13 @@ export function createProductResults() {
 	title.id = "title";
 	title.textContent = "Juicy Mommy Milkers";
 	title.classList.add("text-xl", "font-bold", "mb-2");
-	const productDescription = document.createElement("p")
+	const productDescription = document.createElement("p");
+	productDescription.id = "description";
+	productDescription.classList.add("text-m", "mb-2");
 
 	card.appendChild(title);
 	card.appendChild(image);
+	card.appendChild(productDescription);
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
