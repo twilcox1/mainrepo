@@ -84,9 +84,17 @@ export function createProductResults() {
 		"bg-gray-100"
 	);
 	const image = document.createElement("img");
+
 	image.src = "https://www.kroger.com/product/images/small/front/0001111050277";
 	image.alt = "milk";
 	image.classList.add("rounded-md", "mt-1", "mb-1");
+	const title = document.createElement("h3");
+	title.id = "title";
+	title.textContent = "Juicy Mommy Milkers";
+	title.classList.add("text-xl", "font-bold", "mb-2");
+	const productDescription = document.createElement("p")
+
+	card.appendChild(title);
 	card.appendChild(image);
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
