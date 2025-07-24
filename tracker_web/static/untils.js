@@ -82,6 +82,7 @@ export function createProductResults() {
 		"duration-200",
 		"flex",
 		"bg-gray-100"
+		"p-2"
 	);
 	const image = document.createElement("img");
 
