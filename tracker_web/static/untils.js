@@ -116,7 +116,7 @@ export function createProductResults() {
 		"text-center"
 	);
 	productDescription.textContent = "soft kitty";
-	const textContainer = createElement("div");
+	const textContainer = document.createElement("div");
 	textContainer.classList.add(
 		"col-span-2",
 		"flex",
