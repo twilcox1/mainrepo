@@ -54,6 +54,14 @@ export function createProductResults() {
 
 	if (!resultsContainer) {
 		const resultsContainer = document.createElement("div");
-		
+		resultsContainer.id = "resultscontainer"
+		resultsContainer.classList.add(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48",
+			"duration-500"
+			
+		)
+
 	}
 }

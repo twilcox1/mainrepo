@@ -1713,6 +1713,10 @@ select {
   transition-duration: 1000ms;
 }
 
+.duration-500 {
+  transition-duration: 500ms;
+}
+
 .ease-in-out {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -1765,6 +1769,10 @@ select {
 
 .duration-1000 {
   animation-duration: 1000ms;
+}
+
+.duration-500 {
+  animation-duration: 500ms;
 }
 
 .ease-in-out {
