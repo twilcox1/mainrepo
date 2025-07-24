@@ -59,8 +59,9 @@ export function createProductResults() {
 			"animate-in",
 			"fade-in",
 			"slide-in-from-bottom-48",
-			"duration-500"
-			
+			"duration-500",
+			"grid",
+			"grid-col-3"
 		)
 
 	}
