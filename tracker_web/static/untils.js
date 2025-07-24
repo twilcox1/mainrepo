@@ -40,7 +40,8 @@ export function createProductSearch() {
 		"p-1",
 		"text-sm",
 		"shadow-md",
-		"mt-1"
+		"mt-1",
+		"ml-1"
 	);
 	productElements.appendChild(productSearch);
 	productElements.appendChild(productButton);
