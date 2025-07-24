@@ -80,8 +80,10 @@ export function createProductResults() {
 		"animate-in",
 		"fade-in",
 		"duration-200",
-		"flex",
-		"bg-gray-100"
+		"grid",
+		"grid-cols-3",
+		"bg-gray-100",
+		"overflow-hidden",
 		"p-2"
 	);
 	const image = document.createElement("img");
