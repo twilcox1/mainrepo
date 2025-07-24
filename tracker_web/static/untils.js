@@ -127,8 +127,8 @@ export function createProductResults() {
 
 	textContainer.appendChild(title);
 	textContainer.appendChild(productDescription);
+	card.appendChild(textContainer);
 	card.appendChild(image);
-
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
