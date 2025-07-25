@@ -177,7 +177,7 @@ def save_loc(x):
     storeid = int(storeid)
     db = get_db()
     db.execute(
-        "INSERT INTO stores (store_number, address) VALUES (?, ?)", (storeid, storeaddr))
+        "INSERT OR IGNORE INTO stores (store_number, address) VALUES (?, ?)", (storeid, storeaddr))
     db.commit()
     db.close()
 
