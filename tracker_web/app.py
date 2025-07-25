@@ -51,3 +51,4 @@ def save_store():
         print(storeinfo)
         save_loc(storeinfo)
         return
+
