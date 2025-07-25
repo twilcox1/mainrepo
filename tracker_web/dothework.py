@@ -77,7 +77,7 @@ def get_loc(zip):
 def find_prod(product, location):
     accesstoken = get_kroger_token()
     options = []
-    counter = 0
+    seen_ids = set()
     url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}"
     headers = {
         "Authorization": f"Bearer {accesstoken}",
@@ -89,8 +89,9 @@ def find_prod(product, location):
         for prod in prodz['data']:
             desc = prod["description"]
             prod_id = prod["productId"]
-            if desc not in options.values() and prod_id not in options.values():
+            if prod_id not in seen_ids:
                 options.append({"productid": prod_id, "productdesc": desc})
+                seen_ids.add(prod_id)
             else:
                 continue
     else:
