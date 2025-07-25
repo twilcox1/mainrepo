@@ -117,10 +117,12 @@ export function createProductResults(productlist) {
 		"hover:shadow"
 	);
 	for (const product in productlist) {
+		const id = product.productid
+		const desc = product.productdesc
 		const image = document.createElement("img");
 		image.src =
-			`https://www.kroger.com/product/images/medium/front/${x}}`;
-		image.alt = "milk";
+			`https://www.kroger.com/product/images/medium/front/${id}}`;
+		image.alt = desc;
 		image.classList.add(
 			"rounded-md",
 			"m-auto",
