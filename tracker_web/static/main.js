@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
 										"Content-Type": "application/json",
 									},
 
-									body: JSON.stringify({ strnm: addr }),
+									body: JSON.stringify({ [strnm]: addr }),
 								});
 								zipresults.classList.remove(
 									"animate-in",
