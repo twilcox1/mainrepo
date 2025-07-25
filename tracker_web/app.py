@@ -50,3 +50,4 @@ def save_store():
         storeinfo = request.get_json()
         print(storeinfo)
         save_loc(storeinfo)
+        return
