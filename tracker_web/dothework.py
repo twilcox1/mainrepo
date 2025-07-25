@@ -89,7 +89,7 @@ def find_prod(product, location):
         for prod in prodz['data']:
             desc = prod["description"]
             prod_id = prod["productId"]
-            if desc not in options.values():
+            if desc not in options.values() and prod_id not in options.values():
                 options["productid"] = prod_id
                 options["productdesc"] = desc
             else:
