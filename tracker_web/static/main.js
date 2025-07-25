@@ -1,4 +1,3 @@
-
 import { createProductSearch } from "./untils.js";
 document.addEventListener("DOMContentLoaded", () => {
 	const zipinput = document.getElementById("zipcode_input");
@@ -75,11 +74,14 @@ document.addEventListener("DOMContentLoaded", () => {
 							);
 
 							li.addEventListener("click", () => {
+								console.log(strnm);
+								console.log(addr);
 								fetch("/save-store", {
 									method: "POST",
 									headers: {
 										"Content-Type": "application/json",
 									},
+
 									body: JSON.stringify({ strnm: addr }),
 								});
 								zipresults.classList.remove(
