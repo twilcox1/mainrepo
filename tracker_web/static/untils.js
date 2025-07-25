@@ -52,7 +52,11 @@ export function createProductSearch() {
 			body: JSON.stringify(searchvalue)
 		})
 		.then(res => res.json())
-		.then(data)
+		.then(productlist => {
+			for (const prod in productlist) {
+				
+			}
+		})
 
 		createProductResults();
 	});
