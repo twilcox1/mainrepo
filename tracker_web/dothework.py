@@ -76,7 +76,7 @@ def get_loc(zip):
 
 def find_prod(product, location):
     accesstoken = get_kroger_token()
-    options = {}
+    options = []
     counter = 0
     url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}"
     headers = {
