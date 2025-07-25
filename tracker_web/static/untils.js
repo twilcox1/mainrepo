@@ -53,9 +53,7 @@ export function createProductSearch() {
 		})
 		.then(res => res.json())
 		.then(productlist => {
-			for (const prod in productlist) {
-				
-			}
+			createProductResults(productlist);
 		})
 
 		createProductResults();
@@ -69,7 +67,7 @@ export function createProductSearch() {
 	}, 1000);
 }
 
-export function createProductResults() {
+export function createProductResults(productlist) {
 	const productElements = document.getElementById("productelements");
 	let resultsContainer = document.getElementById("resultscontainer");
 	console.log("found resultsContainer?", resultsContainer);
