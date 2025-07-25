@@ -48,6 +48,5 @@ def product():
 def save_store():
     if request.method == "POST":
         storeinfo = request.get_json()
+        print(storeinfo)
         save_loc(storeinfo)
-
-
