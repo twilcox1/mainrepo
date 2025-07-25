@@ -130,17 +130,17 @@ export function createProductResults(productlist) {
 			"h-full",
 			"object-contain"
 		);
-		const title = document.createElement("h3");
-		title.id = "title";
-		title.textContent = "Juicy Mommy Milkers";
-		title.classList.add(
-			"text-l",
-			"font-bold",
-			"col-span-2",
-			"text-center",
-			"m-auto",
-			"h-[80px]"
-		);
+		// const title = document.createElement("h3");
+		// title.id = "title";
+		// title.textContent = "Juicy Mommy Milkers";
+		// title.classList.add(
+		// 	"text-l",
+		// 	"font-bold",
+		// 	"col-span-2",
+		// 	"text-center",
+		// 	"m-auto",
+		// 	"h-[80px]"
+		// );
 		const productDescription = document.createElement("p");
 		productDescription.id = "description";
 		productDescription.classList.add(
@@ -150,7 +150,7 @@ export function createProductResults(productlist) {
 			"text-center",
 			"m-auto"
 		);
-		productDescription.textContent = "soft kitty";
+		productDescription.textContent = desc;
 		const textContainer = document.createElement("div");
 		textContainer.classList.add(
 			"col-span-2",
