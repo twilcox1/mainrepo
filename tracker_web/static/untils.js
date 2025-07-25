@@ -57,6 +57,7 @@ export function createProductSearch() {
 export function createProductResults() {
 	const productElements = document.getElementById("productelements");
 	let resultsContainer = document.getElementById("resultscontainer");
+	console.log("found resultsContainer?", resultsContainer);
 
 	if (!resultsContainer) {
 		resultsContainer = document.createElement("div");
@@ -76,6 +77,13 @@ export function createProductResults() {
 		);
 		productElements.appendChild(resultsContainer);
 	}
+	resultsContainer.addEventListener("animationend", () => {
+		resultsContainer.classList.remove(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48"
+		);
+	});
 	const card = document.createElement("div");
 	card.id = "cardtest";
 	card.classList.add(
@@ -144,7 +152,3 @@ export function createProductResults() {
 	resultsContainer.appendChild(card);
 	productElements.appendChild(resultsContainer);
 }
-
-
-
-
