@@ -43,6 +43,7 @@ export function createProductSearch() {
 		"font-poppins"
 	);
 	productButton.addEventListener("click", (products) => {
+		
 		createProductResults();
 	});
 	productElements.appendChild(productSearch);
