@@ -43,13 +43,16 @@ export function createProductSearch() {
 		"font-poppins"
 	);
 	productButton.addEventListener("click", (products) => {
+		const searchvalue = document.getElementById('productSearch').value;
 		fetch("/productlist", {
 			method: "POST",
 			headers: {
 				'Content-Type': 'application/json'
 			},
-			body: JSON.stringify()
-		}
+			body: JSON.stringify(searchvalue)
+		})
+		.then(res => res.json())
+		.then(data)
 
 		createProductResults();
 	});
