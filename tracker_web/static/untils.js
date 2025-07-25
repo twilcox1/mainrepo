@@ -116,52 +116,53 @@ export function createProductResults(productlist) {
 		"m-auto",
 		"hover:shadow"
 	);
-	const image = document.createElement("img");
-	image.src =
-		"https://www.kroger.com/product/images/medium/front/0001111050277";
-	image.alt = "milk";
-	image.classList.add(
-		"rounded-md",
-		"m-auto",
-		"w-full",
-		"h-full",
-		"object-contain"
-	);
-	const title = document.createElement("h3");
-	title.id = "title";
-	title.textContent = "Juicy Mommy Milkers";
-	title.classList.add(
-		"text-l",
-		"font-bold",
-		"col-span-2",
-		"text-center",
-		"m-auto",
-		"h-[80px]"
-	);
-	const productDescription = document.createElement("p");
-	productDescription.id = "description";
-	productDescription.classList.add(
-		"text-m",
-		"mb-2",
-		"col-span-2",
-		"text-center",
-		"m-auto"
-	);
-	productDescription.textContent = "soft kitty";
-	const textContainer = document.createElement("div");
-	textContainer.classList.add(
-		"col-span-2",
-		"flex",
-		"flex-col",
-		"justify-center",
-		"font-poppins",
-		"m-auto"
-	);
+	for (const product in productlist) {
+		const image = document.createElement("img");
+		image.src =
+			`https://www.kroger.com/product/images/medium/front/${x}}`;
+		image.alt = "milk";
+		image.classList.add(
+			"rounded-md",
+			"m-auto",
+			"w-full",
+			"h-full",
+			"object-contain"
+		);
+		const title = document.createElement("h3");
+		title.id = "title";
+		title.textContent = "Juicy Mommy Milkers";
+		title.classList.add(
+			"text-l",
+			"font-bold",
+			"col-span-2",
+			"text-center",
+			"m-auto",
+			"h-[80px]"
+		);
+		const productDescription = document.createElement("p");
+		productDescription.id = "description";
+		productDescription.classList.add(
+			"text-m",
+			"mb-2",
+			"col-span-2",
+			"text-center",
+			"m-auto"
+		);
+		productDescription.textContent = "soft kitty";
+		const textContainer = document.createElement("div");
+		textContainer.classList.add(
+			"col-span-2",
+			"flex",
+			"flex-col",
+			"justify-center",
+			"font-poppins",
+			"m-auto"
+		);
 
-	textContainer.appendChild(title);
-	textContainer.appendChild(productDescription);
-	card.appendChild(textContainer);
-	card.appendChild(image);
-	resultsContainer.appendChild(card);
-	productElements.appendChild(resultsContainer);
+		textContainer.appendChild(title);
+		textContainer.appendChild(productDescription);
+		card.appendChild(textContainer);
+		card.appendChild(image);
+		resultsContainer.appendChild(card);
+		productElements.appendChild(resultsContainer);
 }
