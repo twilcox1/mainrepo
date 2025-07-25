@@ -178,6 +178,8 @@ def save_loc(x):
     db = get_db()
     db.execute(
         "INSERT INTO stores (store_number, address) VALUES (?, ?)", (storeid, storeaddr))
+    db.commit()
+    db.close()
 
 
 def load_loc():
