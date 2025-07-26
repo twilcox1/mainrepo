@@ -66,22 +66,20 @@ export function createProductSearch() {
 }
 
 export function createProductResults(productlist) {
+	console.log(productlist);
 	const productElements = document.getElementById("productelements");
 	let resultsContainer = document.getElementById("resultscontainer");
+	console.log("found resultsContainer?", resultsContainer);
 
-	// Create the container if it doesn't exist
 	if (!resultsContainer) {
 		resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
-		// Start hidden and shifted down
 		resultsContainer.classList.add(
 			"opacity-0",
 			"translate-y-4",
 			"transition-all"
 		);
 		productElements.appendChild(resultsContainer);
-
-		// Force a reflow, then switch to the 'animate-in' classes on the next frame
 		void resultsContainer.offsetHeight;
 		requestAnimationFrame(() => {
 			resultsContainer.classList.remove("opacity-0", "translate-y-4");
@@ -97,40 +95,30 @@ export function createProductResults(productlist) {
 				"p-1",
 				"mt-0.5",
 				"font-poppins",
+				"grid-rows-4",
 				"min-h-[1082px]",
 				"min-w-[792px]",
 				"overflow-hidden"
 			);
 		});
 	}
-
-	// Listen for the animation end just once to clean up animation classes
-	resultsContainer.addEventListener(
-		"animationend",
-		() => {
-			resultsContainer.classList.remove(
-				"animate-in",
-				"fade-in",
-				"slide-in-from-bottom-48"
-			);
-		},
-		{ once: true } // listener is removed automatically
-	);
-
-	// Populate the cards after a short delay (optional)
+	resultsContainer.addEventListener("animationend", () => {
+		resultsContainer.classList.remove(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48"
+		);
+	});
 	setTimeout(() => {
 		let index = 0;
 		for (const product of productlist) {
 			const id = product.productid;
 			const desc = product.productdesc;
-
 			const card = document.createElement("div");
 			card.id = "cardtest";
-			// Initial hidden state
-			card.classList.add("opacity-0", "translate-y-14", "transition-all");
+			card.classList.add("opacity-0", "translate-y-4", "transition-all");
+			index++;
 			card.dataset.productId = id;
-
-			// Create image and description
 			const image = document.createElement("img");
 			image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
 			image.alt = desc;
@@ -141,9 +129,19 @@ export function createProductResults(productlist) {
 				"h-full",
 				"object-contain"
 			);
-
+			// const title = document.createElement("h3");
+			// title.id = "title";
+			// title.textContent = "Juicy Mommy Milkers";
+			// title.classList.add(
+			// 	"text-l",
+			// 	"font-bold",
+			// 	"col-span-2",
+			// 	"text-center",
+			// 	"m-auto",
+			// 	"h-[80px]"
+			// );
 			const productDescription = document.createElement("p");
-			productDescription.textContent = desc;
+			productDescription.id = "description";
 			productDescription.classList.add(
 				"text-m",
 				"mb-2",
@@ -151,7 +149,7 @@ export function createProductResults(productlist) {
 				"text-center",
 				"m-auto"
 			);
-
+			productDescription.textContent = desc;
 			const textContainer = document.createElement("div");
 			textContainer.classList.add(
 				"col-span-2",
@@ -161,19 +159,19 @@ export function createProductResults(productlist) {
 				"font-poppins",
 				"m-auto"
 			);
-			textContainer.appendChild(productDescription);
 
+			textContainer.appendChild(productDescription);
 			card.appendChild(textContainer);
 			card.appendChild(image);
 			resultsContainer.appendChild(card);
 
-			// Start the card's animation on the next frame
 			requestAnimationFrame(() => {
-				card.classList.remove("opacity-0", "translate-y-12");
+				card.classList.remove("opacity-0", "translate-y-4");
 				card.classList.add(
-					"opacity-100",
-					"translate-y-0",
-					"duration-300",
+					"animate-in",
+					"fade-in",
+					"grid",
+					"grid-cols-3",
 					"bg-white",
 					"p-2",
 					"w-[358px]",
@@ -183,13 +181,11 @@ export function createProductResults(productlist) {
 					"m-10",
 					"rounded",
 					"m-auto",
-					"hover:shadow"
+					"hover:shadow",
+					"duration-900"
 				);
-				// Apply per-card delay via style, not a dynamic class
 				card.style.animationDelay = `${index * 100}ms`;
 			});
-
-			index++;
 		}
 	}, 500);
 }
