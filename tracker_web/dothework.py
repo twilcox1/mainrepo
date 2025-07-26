@@ -103,7 +103,7 @@ def get_price(products, location):
     tracklist = {}
     accesstoken = get_kroger_token()
     for product in products:
-        url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}"
+        url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}&filter.limit=9"
         headers = {
             "Authorization": f"Bearer {accesstoken}",
             "Content-Type": "application/json; charset=utf-8"

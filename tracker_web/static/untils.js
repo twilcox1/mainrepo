@@ -80,13 +80,13 @@ export function createProductResults(productlist) {
 			"slide-in-from-bottom-48",
 			"duration-500",
 			"grid",
-			"grid-col-3",
+			"grid-cols-3",
 			"bg-gray-300",
 			"rounded",
 			"p-1",
 			"mt-0.5",
 			"font-poppins",
-			"grid-row-3"
+			"grid-rows-3"
 		);
 		productElements.appendChild(resultsContainer);
 	}
