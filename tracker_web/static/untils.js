@@ -120,7 +120,7 @@ export function createProductResults(productlist) {
 		);
 		card.dataset.productId = id;
 		const image = document.createElement("img");
-		image.src = `https://www.kroger.com/product/images/medium/front/${id}}`;
+		image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
 		image.alt = desc;
 		image.classList.add(
 			"rounded-md",
