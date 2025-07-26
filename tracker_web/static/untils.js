@@ -97,26 +97,27 @@ export function createProductResults(productlist) {
 			"slide-in-from-bottom-48"
 		);
 	});
-	const card = document.createElement("div");
-	card.id = "cardtest";
-	card.classList.add(
-		"animate-in",
-		"fade-in",
-		"duration-200",
-		"grid",
-		"grid-cols-3",
-		"bg-white",
-		"p-2",
-		"w-[358px]",
-		"h-[196px]",
-		"scale-95",
-		"hover:scale-105",
-		"m-10",
-		"rounded",
-		"m-auto",
-		"hover:shadow"
-	);
 	for (const product in productlist) {
+		const card = document.createElement("div");
+		card.id = "cardtest";
+		card.classList.add(
+			"animate-in",
+			"fade-in",
+			"duration-200",
+			"grid",
+			"grid-cols-3",
+			"bg-white",
+			"p-2",
+			"w-[358px]",
+			"h-[196px]",
+			"scale-95",
+			"hover:scale-105",
+			"m-10",
+			"rounded",
+			"m-auto",
+			"hover:shadow"
+		);
+		card.datasert
 		const id = product.productid
 		const desc = product.productdesc
 		const image = document.createElement("img");
