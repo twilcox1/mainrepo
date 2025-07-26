@@ -163,9 +163,8 @@ export function createProductResults(productlist) {
 			textContainer.appendChild(productDescription);
 			card.appendChild(textContainer);
 			card.appendChild(image);
-
+			resultsContainer.appendChild(card);
 			setTimeout(() => {
-				resultsContainer.appendChild(card);
 				requestAnimationFrame(() => {
 					card.classList.remove("opacity-0", "translate-y-4");
 					card.classList.add(
@@ -188,7 +187,7 @@ export function createProductResults(productlist) {
 						`delay-[${index * 100}ms]`
 					);
 				});
-			}, 500);
+			}, 100);
 		}
 	}, 500);
 }
