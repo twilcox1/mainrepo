@@ -43,18 +43,18 @@ export function createProductSearch() {
 		"font-poppins"
 	);
 	productButton.addEventListener("click", (products) => {
-		const searchvalue = document.getElementById('productSearch').value;
+		const searchvalue = document.getElementById("productSearch").value;
 		fetch("/productlist", {
 			method: "POST",
 			headers: {
-				'Content-Type': 'application/json'
+				"Content-Type": "application/json",
 			},
-			body: JSON.stringify(searchvalue)
+			body: JSON.stringify(searchvalue),
 		})
-		.then(res => res.json())
-		.then(productlist => {
-			createProductResults(productlist);
-		})
+			.then((res) => res.json())
+			.then((productlist) => {
+				createProductResults(productlist);
+			});
 
 		createProductResults();
 	});
@@ -117,12 +117,11 @@ export function createProductResults(productlist) {
 			"m-auto",
 			"hover:shadow"
 		);
-		card.dataset.productId = id
-		const id = product.productid
-		const desc = product.productdesc
+		card.dataset.productId = id;
+		const id = product.productid;
+		const desc = product.productdesc;
 		const image = document.createElement("img");
-		image.src =
-			`https://www.kroger.com/product/images/medium/front/${id}}`;
+		image.src = `https://www.kroger.com/product/images/medium/front/${id}}`;
 		image.alt = desc;
 		image.classList.add(
 			"rounded-md",
@@ -162,10 +161,11 @@ export function createProductResults(productlist) {
 			"m-auto"
 		);
 
-		textContainer.appendChild('placeholder');
+		textContainer.appendChild("placeholder");
 		textContainer.appendChild(productDescription);
 		card.appendChild(textContainer);
 		card.appendChild(image);
 		resultsContainer.appendChild(card);
 		productElements.appendChild(resultsContainer);
+	}
 }
