@@ -42,7 +42,7 @@ export function createProductSearch() {
 		"mt-1",
 		"font-poppins"
 	);
-	productButton.addEventListener("click", (products) => {
+	productButton.addEventListener("click", () => {
 		const searchvalue = document.getElementById("productSearch").value;
 		fetch("/productlist", {
 			method: "POST",
