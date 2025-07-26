@@ -71,18 +71,16 @@ export function createProductResults(productlist) {
 	let resultsContainer = document.getElementById("resultscontainer");
 	console.log("found resultsContainer?", resultsContainer);
 
-	if (!resultsContainer) {
-		resultsContainer = document.createElement("div");
+			resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
 		resultsContainer.classList.add(
 			"opacity-0",
-			"translate-y-4",
 			"transition-all"
 		);
 		productElements.appendChild(resultsContainer);
 		void resultsContainer.offsetHeight;
 		requestAnimationFrame(() => {
-			resultsContainer.classList.remove("opacity-0", "translate-y-4");
+			resultsContainer.classList.remove("opacity-0");
 			resultsContainer.classList.add(
 				"animate-in",
 				"fade-in",
@@ -99,9 +97,8 @@ export function createProductResults(productlist) {
 				"min-h-[1082px]",
 				"min-w-[792px]",
 				"overflow-hidden",
-				"ease-in-out"
-			);
-		});
+				"ease-in-out"))
+			}
 	}
 	resultsContainer.addEventListener("animationend", () => {
 		resultsContainer.classList.remove(
