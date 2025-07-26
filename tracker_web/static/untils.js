@@ -66,6 +66,7 @@ export function createProductSearch() {
 }
 
 export function createProductResults(productlist) {
+	console.log(productlist);
 	const productElements = document.getElementById("productelements");
 	let resultsContainer = document.getElementById("resultscontainer");
 	console.log("found resultsContainer?", resultsContainer);
