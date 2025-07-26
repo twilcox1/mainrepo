@@ -164,6 +164,8 @@ export function createProductResults(productlist) {
 			card.appendChild(textContainer);
 			card.appendChild(image);
 
+
+			setTimeout(() => {
 			resultsContainer.appendChild(card);
 			requestAnimationFrame(() => {
 				card.classList.remove("opacity-0", "translate-y-4");
@@ -183,7 +185,7 @@ export function createProductResults(productlist) {
 					"rounded",
 					"m-auto",
 					"hover:shadow",
-					"duration-100",
+					"duration-900",
 					`delay-[${index * 100}ms]`
 				);
 			});
