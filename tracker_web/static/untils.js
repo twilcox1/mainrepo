@@ -127,7 +127,7 @@ export function createProductResults(productlist) {
 			const card = document.createElement("div");
 			card.id = "cardtest";
 			// Initial hidden state
-			card.classList.add("opacity-0", "translate-y-4", "transition-all");
+			card.classList.add("opacity-0", "translate-y-14", "transition-all");
 			card.dataset.productId = id;
 
 			// Create image and description
@@ -169,11 +169,10 @@ export function createProductResults(productlist) {
 
 			// Start the card's animation on the next frame
 			requestAnimationFrame(() => {
-				card.classList.remove("opacity-0", "translate-y-4");
+				card.classList.remove("opacity-0", "translate-y-12");
 				card.classList.add(
-					"animate-in",
-					"fade-in",
-					"slide-in-from-bottom-48",
+					"opacity-100",
+					"translate-y-0",
 					"duration-300",
 					"bg-white",
 					"p-2",
