@@ -38,7 +38,7 @@ def location():
         return jsonify(a)
 
 
-@app.route("/productlist")
+@app.route("/productlist", methods=["POST"])
 def productlist():
     if request.method == "POST":
         input = request.get_json()
