@@ -55,8 +55,6 @@ export function createProductSearch() {
 			.then((productlist) => {
 				createProductResults(productlist);
 			});
-
-		createProductResults();
 	});
 	productElements.appendChild(productSearch);
 	productElements.appendChild(document.createTextNode(" "));
