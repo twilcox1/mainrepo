@@ -42,6 +42,13 @@ export function createProductSearch() {
 		"mt-1",
 		"font-poppins"
 	);
+	productElements.appendChild(productSearch);
+	productElements.appendChild(document.createTextNode(" "));
+	productElements.appendChild(productButton);
+
+	setTimeout(() => {
+		bigDiv.appendChild(productElements);
+	}, 1000);
 	productButton.addEventListener("click", () => {
 		const searchvalue = document.getElementById("productSearch").value;
 		fetch("/productlist", {
@@ -56,13 +63,6 @@ export function createProductSearch() {
 				createProductResults(productlist);
 			});
 	});
-	productElements.appendChild(productSearch);
-	productElements.appendChild(document.createTextNode(" "));
-	productElements.appendChild(productButton);
-
-	setTimeout(() => {
-		bigDiv.appendChild(productElements);
-	}, 1000);
 }
 
 export function createProductResults(productlist) {
