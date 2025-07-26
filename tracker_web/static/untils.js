@@ -50,7 +50,7 @@ export function createProductSearch() {
 		bigDiv.appendChild(productElements);
 	}, 1000);
 	productButton.addEventListener("click", () => {
-		const searchvalue = document.getElementById("productSearch").value;
+		const searchvalue = document.getElementById("productsearch").value;
 		fetch("/productlist", {
 			method: "POST",
 			headers: {
