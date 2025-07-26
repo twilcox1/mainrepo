@@ -97,6 +97,8 @@ export function createProductResults(productlist) {
 		);
 	});
 	for (const product in productlist) {
+		const id = product.productid;
+		const desc = product.productdesc;
 		const card = document.createElement("div");
 		card.id = "cardtest";
 		card.classList.add(
@@ -117,8 +119,6 @@ export function createProductResults(productlist) {
 			"hover:shadow"
 		);
 		card.dataset.productId = id;
-		const id = product.productid;
-		const desc = product.productdesc;
 		const image = document.createElement("img");
 		image.src = `https://www.kroger.com/product/images/medium/front/${id}}`;
 		image.alt = desc;
