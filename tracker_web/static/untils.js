@@ -164,31 +164,31 @@ export function createProductResults(productlist) {
 			card.appendChild(textContainer);
 			card.appendChild(image);
 
-
 			setTimeout(() => {
-			resultsContainer.appendChild(card);
-			requestAnimationFrame(() => {
-				card.classList.remove("opacity-0", "translate-y-4");
-				card.classList.add(
-					"animate-in",
-					"fade-in",
-					"duration-200",
-					"grid",
-					"grid-cols-3",
-					"bg-white",
-					"p-2",
-					"w-[358px]",
-					"h-[196px]",
-					"scale-95",
-					"hover:scale-105",
-					"m-10",
-					"rounded",
-					"m-auto",
-					"hover:shadow",
-					"duration-900",
-					`delay-[${index * 100}ms]`
-				);
-			});
+				resultsContainer.appendChild(card);
+				requestAnimationFrame(() => {
+					card.classList.remove("opacity-0", "translate-y-4");
+					card.classList.add(
+						"animate-in",
+						"fade-in",
+						"duration-200",
+						"grid",
+						"grid-cols-3",
+						"bg-white",
+						"p-2",
+						"w-[358px]",
+						"h-[196px]",
+						"scale-95",
+						"hover:scale-105",
+						"m-10",
+						"rounded",
+						"m-auto",
+						"hover:shadow",
+						"duration-900",
+						`delay-[${index * 100}ms]`
+					);
+				});
+			}, 500);
 		}
 	}, 500);
 }
