@@ -160,7 +160,7 @@ export function createProductResults(productlist) {
 
 		resultsContainer.appendChild(card);
 		requestAnimationFrame(() => {
-			card.classList.remove("opacity-0", "tranlate-y-4");
+			card.classList.remove("opacity-0", "translate-y-4");
 			card.classList.add(
 				"animate-in",
 				"fade-in",
