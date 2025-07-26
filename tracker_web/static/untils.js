@@ -86,7 +86,9 @@ export function createProductResults(productlist) {
 			"p-1",
 			"mt-0.5",
 			"font-poppins",
-			"grid-rows-4"
+			"grid-rows-4",
+			"h-[1082px]",
+			"w-[792px]"
 		);
 		productElements.appendChild(resultsContainer);
 	}
