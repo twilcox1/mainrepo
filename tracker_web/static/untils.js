@@ -174,7 +174,8 @@ export function createProductResults(productlist) {
 					"m-auto",
 					"hover:shadow",
 					"ease-in-out",
-					"slide-in-from-bottom"
+					"slide-in-from-bottom-48",
+					"fill-mode-forwards"
 				);
 			});
 		}
