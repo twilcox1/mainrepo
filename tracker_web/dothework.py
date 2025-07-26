@@ -175,10 +175,10 @@ def get_kroger_token():
 
 def save_loc(x):
     storeid, storeaddr = next(iter(x.items()))
-    storeid = int(storeid)
+    storeid = storeid
     db = get_db()
     db.execute(
-        "INSERT OR IGNORE INTO stores (store_number, address) VALUES (?, ?)", (storeid, storeaddr))
+        "INSERT OR IGNORE INTO stores (store_id, address) VALUES (?, ?)", (storeid, storeaddr))
     db.commit()
     db.close()
 

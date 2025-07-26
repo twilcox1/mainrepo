@@ -41,7 +41,7 @@ def location():
 @app.route("/productlist")
 def product():
     if request.method == "POST":
-        results = request.get_json()
+         = request.get_json()
         return jsonify(results)
 
 
