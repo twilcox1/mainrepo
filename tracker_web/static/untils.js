@@ -80,6 +80,7 @@ export function createProductResults(productlist) {
 			"transition-all"
 		);
 		productElements.appendChild(resultsContainer);
+		void resultsContainer.offsetHeight;
 		requestAnimationFrame(() => {
 			resultsContainer.classList.remove("opacity-0", "translate-y-4");
 			resultsContainer.classList.add(
