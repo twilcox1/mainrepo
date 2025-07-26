@@ -74,24 +74,28 @@ export function createProductResults(productlist) {
 	if (!resultsContainer) {
 		resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
-		resultsContainer.classList.add(
-			"animate-in",
-			"fade-in",
-			"slide-in-from-bottom-48",
-			"duration-500",
-			"grid",
-			"grid-cols-3",
-			"bg-gray-300",
-			"rounded",
-			"p-1",
-			"mt-0.5",
-			"font-poppins",
-			"grid-rows-4",
-			"h-[1082px]",
-			"w-[792px]",
-			"overflow-hidden"
-		);
+		resultsContainer.classList.add("opacity-0", "y-4");
 		productElements.appendChild(resultsContainer);
+		requestAnimationFrame(() => {
+			resultsContainer.classList.remove("opacity-0", "y-4");
+			resultsContainer.classList.add(
+				"animate-in",
+				"fade-in",
+				"slide-in-from-bottom-48",
+				"duration-500",
+				"grid",
+				"grid-cols-3",
+				"bg-gray-300",
+				"rounded",
+				"p-1",
+				"mt-0.5",
+				"font-poppins",
+				"grid-rows-4",
+				"h-[1082px]",
+				"w-[792px]",
+				"overflow-hidden"
+			);
+		});
 	}
 	resultsContainer.addEventListener("animationend", () => {
 		resultsContainer.classList.remove(
