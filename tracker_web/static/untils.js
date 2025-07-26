@@ -48,7 +48,7 @@ export function createProductSearch() {
 
 	setTimeout(() => {
 		bigDiv.appendChild(productElements);
-	}, 1000);
+	}, 50);
 	productButton.addEventListener("click", () => {
 		const searchvalue = document.getElementById("productsearch").value;
 		fetch("/productlist", {
