@@ -38,10 +38,11 @@ def location():
         return jsonify(a)
 
 
-@app.route("/product")
+@app.route("/productlist")
 def product():
-    if request.method == "GET":
-        return jsonify(find_prod())
+    if request.method == "POST":
+        results = request.get_json()
+        return jsonify(results)
 
 
 @app.route("/save-store", methods=["POST"])
@@ -51,4 +52,3 @@ def save_store():
         print(storeinfo)
         save_loc(storeinfo)
         return
-
