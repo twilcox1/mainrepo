@@ -181,3 +181,5 @@ export function createProductResults(productlist) {
 		}
 	}, 1000);
 }
+
+
