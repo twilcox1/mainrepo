@@ -113,80 +113,81 @@ export function createProductResults(productlist) {
 
 	let index = 0;
 	setTimeout(() => {
-	for (const product of productlist) {
-		const id = product.productid;
-		const desc = product.productdesc;
-		const card = document.createElement("div");
-		card.id = "cardtest";
-		card.classList.add("opacity-0", "transition-all");
-		index++;
-		card.dataset.productId = id;
-		const image = document.createElement("img");
-		image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
-		image.alt = desc;
-		image.classList.add(
-			"rounded-md",
-			"m-auto",
-			"w-full",
-			"h-full",
-			"object-contain"
-		);
-		// const title = document.createElement("h3");
-		// title.id = "title";
-		// title.textContent = "Juicy Mommy Milkers";
-		// title.classList.add(
-		// 	"text-l",
-		// 	"font-bold",
-		// 	"col-span-2",
-		// 	"text-center",
-		// 	"m-auto",
-		// 	"h-[80px]"
-		// );
-		const productDescription = document.createElement("p");
-		productDescription.id = "description";
-		productDescription.classList.add(
-			"text-m",
-			"mb-2",
-			"col-span-2",
-			"text-center",
-			"m-auto"
-		);
-		productDescription.textContent = desc;
-		const textContainer = document.createElement("div");
-		textContainer.classList.add(
-			"col-span-2",
-			"flex",
-			"flex-col",
-			"justify-center",
-			"font-poppins",
-			"m-auto"
-		);
-
-		textContainer.appendChild(productDescription);
-		card.appendChild(textContainer);
-		card.appendChild(image);
-		resultsContainer.appendChild(card);
-
-		requestAnimationFrame(() => {
-			card.classList.remove("opacity-0");
-			card.classList.add(
-				"animate-in",
-				"fade-in",
-				"grid",
-				"grid-cols-3",
-				"bg-white",
-				"p-2",
-				"w-[358px]",
-				"h-[196px]",
-				"scale-95",
-				"hover:scale-105",
-				"m-10",
-				"rounded",
+		for (const product of productlist) {
+			const id = product.productid;
+			const desc = product.productdesc;
+			const card = document.createElement("div");
+			card.id = "cardtest";
+			card.classList.add("opacity-0", "transition-all");
+			index++;
+			card.dataset.productId = id;
+			const image = document.createElement("img");
+			image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
+			image.alt = desc;
+			image.classList.add(
+				"rounded-md",
 				"m-auto",
-				"hover:shadow",
-				"ease-in-out",
-				"slide-in-from-bottom"
+				"w-full",
+				"h-full",
+				"object-contain"
 			);
-		});
-	}
+			// const title = document.createElement("h3");
+			// title.id = "title";
+			// title.textContent = "Juicy Mommy Milkers";
+			// title.classList.add(
+			// 	"text-l",
+			// 	"font-bold",
+			// 	"col-span-2",
+			// 	"text-center",
+			// 	"m-auto",
+			// 	"h-[80px]"
+			// );
+			const productDescription = document.createElement("p");
+			productDescription.id = "description";
+			productDescription.classList.add(
+				"text-m",
+				"mb-2",
+				"col-span-2",
+				"text-center",
+				"m-auto"
+			);
+			productDescription.textContent = desc;
+			const textContainer = document.createElement("div");
+			textContainer.classList.add(
+				"col-span-2",
+				"flex",
+				"flex-col",
+				"justify-center",
+				"font-poppins",
+				"m-auto"
+			);
+
+			textContainer.appendChild(productDescription);
+			card.appendChild(textContainer);
+			card.appendChild(image);
+			resultsContainer.appendChild(card);
+
+			requestAnimationFrame(() => {
+				card.classList.remove("opacity-0");
+				card.classList.add(
+					"animate-in",
+					"fade-in",
+					"grid",
+					"grid-cols-3",
+					"bg-white",
+					"p-2",
+					"w-[358px]",
+					"h-[196px]",
+					"scale-95",
+					"hover:scale-105",
+					"m-10",
+					"rounded",
+					"m-auto",
+					"hover:shadow",
+					"ease-in-out",
+					"slide-in-from-bottom"
+				);
+			});
+		}
+	}, 1000);
 }
