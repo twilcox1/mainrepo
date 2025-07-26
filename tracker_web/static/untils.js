@@ -122,8 +122,9 @@ export function createProductResults(productlist) {
 			"m-auto",
 			"hover:shadow",
 			"duration-100",
-			"delay-[' + i * 100 + 'ms]"
+			`delay-[${index * 100}ms]`
 		);
+		index++;
 		card.dataset.productId = id;
 		const image = document.createElement("img");
 		image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
