@@ -85,7 +85,8 @@ export function createProductResults(productlist) {
 			"rounded",
 			"p-1",
 			"mt-0.5",
-			"font-poppins"
+			"font-poppins",
+			"grid-row-3"
 		);
 		productElements.appendChild(resultsContainer);
 	}
