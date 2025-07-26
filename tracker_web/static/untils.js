@@ -96,7 +96,7 @@ export function createProductResults(productlist) {
 			"slide-in-from-bottom-48"
 		);
 	});
-	for (const product in productlist) {
+	for (const product of productlist) {
 		const id = product.productid;
 		const desc = product.productdesc;
 		const card = document.createElement("div");
@@ -160,7 +160,6 @@ export function createProductResults(productlist) {
 			"m-auto"
 		);
 
-		textContainer.appendChild("placeholder");
 		textContainer.appendChild(productDescription);
 		card.appendChild(textContainer);
 		card.appendChild(image);
