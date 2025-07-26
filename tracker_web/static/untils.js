@@ -119,7 +119,8 @@ export function createProductResults(productlist) {
 			"m-10",
 			"rounded",
 			"m-auto",
-			"hover:shadow"
+			"hover:shadow",
+			"duration-500"
 		);
 		card.dataset.productId = id;
 		const image = document.createElement("img");
