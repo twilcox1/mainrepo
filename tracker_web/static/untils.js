@@ -49,22 +49,24 @@ export function createProductSearch() {
 	wrapper.appendChild(productSearch);
 	wrapper.appendChild(productButton);
 	productElements.appendChild(wrapper);
+
 	bigDiv.appendChild(productElements);
 
-	// ✅ Trigger animation after insertion
-	requestAnimationFrame(() => {
-		productElements.classList.add(
-			"animate-in",
-			"fade-in",
-			"slide-in-from-bottom-48",
-			"duration-1000"
-		);
-		productElements.classList.remove("opacity-0", "translate-y-12");
-	});
+	// 🧠 This works better than requestAnimationFrame in your case
+	void productElements.offsetWidth;
+	productElements.classList.add(
+		"animate-in",
+		"fade-in",
+		"slide-in-from-bottom-48",
+		"duration-1000"
+	);
+	productElements.classList.remove("opacity-0", "translate-y-12");
 
+	// 👇 Real fix: ensure event fires
 	productButton.addEventListener("click", () => {
 		const searchvalue = productSearch.value.trim();
 		if (!searchvalue) return;
+
 		fetch("/productlist", {
 			method: "POST",
 			headers: {
@@ -75,12 +77,15 @@ export function createProductSearch() {
 			.then((res) => res.json())
 			.then((productlist) => {
 				createProductResults(productlist);
-			});
+			})
+			.catch((err) => console.error("Product fetch error:", err));
 	});
 }
 
 export function createProductResults(productlist) {
 	const productElements = document.getElementById("productelements");
+	if (!productElements) return;
+
 	let resultsContainer = document.getElementById("resultscontainer");
 
 	if (!resultsContainer) {
@@ -96,16 +101,14 @@ export function createProductResults(productlist) {
 		);
 		productElements.appendChild(resultsContainer);
 
-		// ✅ Animate container in
-		requestAnimationFrame(() => {
-			resultsContainer.classList.add(
-				"animate-in",
-				"fade-in",
-				"slide-in-from-bottom-48",
-				"duration-700"
-			);
-			resultsContainer.classList.remove("opacity-0", "translate-y-12");
-		});
+		void resultsContainer.offsetWidth;
+		resultsContainer.classList.add(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48",
+			"duration-700"
+		);
+		resultsContainer.classList.remove("opacity-0", "translate-y-12");
 	}
 
 	let index = 0;
@@ -136,16 +139,15 @@ export function createProductResults(productlist) {
 		card.appendChild(desc);
 		resultsContainer.appendChild(card);
 
-		// ✅ Animate card in AFTER append
-		requestAnimationFrame(() => {
-			card.classList.add(
-				"animate-in",
-				"fade-in",
-				"slide-in-from-bottom-48",
-				"duration-500"
-			);
-			card.classList.remove("opacity-0", "translate-y-12");
-		});
+		// Force style to take effect *before* triggering animation
+		void card.offsetWidth;
+		card.classList.add(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48",
+			"duration-500"
+		);
+		card.classList.remove("opacity-0", "translate-y-12");
 
 		index++;
 	}
