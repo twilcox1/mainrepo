@@ -112,6 +112,7 @@ export function createProductResults(productlist) {
 	});
 
 	let index = 0;
+	setTimeout(() => {
 	for (const product of productlist) {
 		const id = product.productid;
 		const desc = product.productdesc;
@@ -186,7 +187,6 @@ export function createProductResults(productlist) {
 				"ease-in-out",
 				"slide-in-from-bottom"
 			);
-			card.style.animationDelay = `${index * 100}ms`;
 		});
 	}
 }
