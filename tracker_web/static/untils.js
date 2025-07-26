@@ -49,6 +49,7 @@ export function createProductSearch() {
 	setTimeout(() => {
 		bigDiv.appendChild(productElements);
 	}, 50);
+
 	productButton.addEventListener("click", () => {
 		const searchvalue = document.getElementById("productsearch").value;
 		fetch("/productlist", {
@@ -71,35 +72,33 @@ export function createProductResults(productlist) {
 	let resultsContainer = document.getElementById("resultscontainer");
 	console.log("found resultsContainer?", resultsContainer);
 
-			resultsContainer = document.createElement("div");
-		resultsContainer.id = "resultscontainer";
+	resultsContainer = document.createElement("div");
+	resultsContainer.id = "resultscontainer";
+	resultsContainer.classList.add("opacity-0", "transition-all");
+
+	void resultsContainer.offsetHeight;
+	requestAnimationFrame(() => {
+		resultsContainer.classList.remove("opacity-0");
 		resultsContainer.classList.add(
-			"opacity-0",
-			"transition-all"
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48",
+			"duration-500",
+			"grid",
+			"grid-cols-3",
+			"bg-gray-300",
+			"rounded",
+			"p-1",
+			"mt-0.5",
+			"font-poppins",
+			"grid-rows-4",
+			"min-h-[1082px]",
+			"min-w-[792px]",
+			"overflow-hidden",
+			"ease-in-out"
 		);
-		productElements.appendChild(resultsContainer);
-		void resultsContainer.offsetHeight;
-		requestAnimationFrame(() => {
-			resultsContainer.classList.remove("opacity-0");
-			resultsContainer.classList.add(
-				"animate-in",
-				"fade-in",
-				"slide-in-from-bottom-48",
-				"duration-500",
-				"grid",
-				"grid-cols-3",
-				"bg-gray-300",
-				"rounded",
-				"p-1",
-				"mt-0.5",
-				"font-poppins",
-				"grid-rows-4",
-				"min-h-[1082px]",
-				"min-w-[792px]",
-				"overflow-hidden",
-				"ease-in-out"))
-			}
-	}
+	});
+
 	resultsContainer.addEventListener("animationend", () => {
 		resultsContainer.classList.remove(
 			"animate-in",
@@ -118,6 +117,7 @@ export function createProductResults(productlist) {
 			card.classList.add("opacity-0", "transition-all");
 			index++;
 			card.dataset.productId = id;
+
 			const image = document.createElement("img");
 			image.src = `https://www.kroger.com/product/images/medium/front/${id}`;
 			image.alt = desc;
@@ -128,17 +128,7 @@ export function createProductResults(productlist) {
 				"h-full",
 				"object-contain"
 			);
-			// const title = document.createElement("h3");
-			// title.id = "title";
-			// title.textContent = "Juicy Mommy Milkers";
-			// title.classList.add(
-			// 	"text-l",
-			// 	"font-bold",
-			// 	"col-span-2",
-			// 	"text-center",
-			// 	"m-auto",
-			// 	"h-[80px]"
-			// );
+
 			const productDescription = document.createElement("p");
 			productDescription.id = "description";
 			productDescription.classList.add(
@@ -149,6 +139,7 @@ export function createProductResults(productlist) {
 				"m-auto"
 			);
 			productDescription.textContent = desc;
+
 			const textContainer = document.createElement("div");
 			textContainer.classList.add(
 				"col-span-2",
@@ -163,6 +154,7 @@ export function createProductResults(productlist) {
 			card.appendChild(textContainer);
 			card.appendChild(image);
 			resultsContainer.appendChild(card);
+			productElements.appendChild(resultsContainer);
 
 			requestAnimationFrame(() => {
 				card.classList.remove("opacity-0");
