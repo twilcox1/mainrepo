@@ -110,25 +110,7 @@ export function createProductResults(productlist) {
 		const desc = product.productdesc;
 		const card = document.createElement("div");
 		card.id = "cardtest";
-		card.classList.add(
-			"animate-in",
-			"fade-in",
-			"duration-200",
-			"grid",
-			"grid-cols-3",
-			"bg-white",
-			"p-2",
-			"w-[358px]",
-			"h-[196px]",
-			"scale-95",
-			"hover:scale-105",
-			"m-10",
-			"rounded",
-			"m-auto",
-			"hover:shadow",
-			"duration-100",
-			`delay-[${index * 100}ms]`
-		);
+		card.classList.add("opacity-0", "y-4");
 		index++;
 		card.dataset.productId = id;
 		const image = document.createElement("img");
@@ -175,9 +157,30 @@ export function createProductResults(productlist) {
 		textContainer.appendChild(productDescription);
 		card.appendChild(textContainer);
 		card.appendChild(image);
-		resultsContainer.appendChild(card);
+
 		setTimeout(() => {
-			productElements.appendChild(resultsContainer);
+			resultsContainer.appendChild(card);
+			requestAnimationFrame(() => {
+				card.classList.add(
+					"animate-in",
+					"fade-in",
+					"duration-200",
+					"grid",
+					"grid-cols-3",
+					"bg-white",
+					"p-2",
+					"w-[358px]",
+					"h-[196px]",
+					"scale-95",
+					"hover:scale-105",
+					"m-10",
+					"rounded",
+					"m-auto",
+					"hover:shadow",
+					"duration-100",
+					`delay-[${index * 100}ms]`
+				);
+			});
 		}, 100);
 	}
 }
