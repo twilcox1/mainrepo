@@ -2,23 +2,15 @@ export function createProductSearch() {
 	const bigDiv = document.getElementById("bigdiv");
 	if (!bigDiv) return;
 
-	// Create container
 	const productElements = document.createElement("div");
 	productElements.id = "productelements";
 	productElements.classList.add(
 		"items-stretch",
 		"relative",
-		"animate-in",
-		"fade-in",
-		"slide-in-from-bottom-48",
-		"duration-1000",
-		"p-4",
-		"bg-white",
-		"rounded",
-		"shadow"
+		"opacity-0",
+		"translate-y-12"
 	);
 
-	// Create input
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
 	productSearch.placeholder = "Enter product name";
@@ -35,7 +27,6 @@ export function createProductSearch() {
 		"font-poppins"
 	);
 
-	// Create button
 	const productButton = document.createElement("button");
 	productButton.id = "productbutton";
 	productButton.type = "button";
@@ -53,14 +44,23 @@ export function createProductSearch() {
 		"ml-2"
 	);
 
-	// Build layout
 	const wrapper = document.createElement("div");
-	wrapper.classList.add("flex");
+	wrapper.classList.add("flex", "gap-2");
 	wrapper.appendChild(productSearch);
 	wrapper.appendChild(productButton);
-
 	productElements.appendChild(wrapper);
 	bigDiv.appendChild(productElements);
+
+	// ✅ Trigger animation after insertion
+	requestAnimationFrame(() => {
+		productElements.classList.add(
+			"animate-in",
+			"fade-in",
+			"slide-in-from-bottom-48",
+			"duration-1000"
+		);
+		productElements.classList.remove("opacity-0", "translate-y-12");
+	});
 
 	productButton.addEventListener("click", () => {
 		const searchvalue = productSearch.value.trim();
@@ -91,12 +91,21 @@ export function createProductResults(productlist) {
 			"grid-cols-3",
 			"gap-4",
 			"mt-6",
-			"animate-in",
-			"fade-in",
-			"slide-in-from-bottom-48",
-			"duration-700"
+			"opacity-0",
+			"translate-y-12"
 		);
 		productElements.appendChild(resultsContainer);
+
+		// ✅ Animate container in
+		requestAnimationFrame(() => {
+			resultsContainer.classList.add(
+				"animate-in",
+				"fade-in",
+				"slide-in-from-bottom-48",
+				"duration-700"
+			);
+			resultsContainer.classList.remove("opacity-0", "translate-y-12");
+		});
 	}
 
 	let index = 0;
@@ -109,10 +118,8 @@ export function createProductResults(productlist) {
 			"p-4",
 			"transition",
 			"hover:scale-105",
-			"animate-in",
-			"fade-in",
-			"slide-in-from-bottom-48",
-			"duration-500"
+			"opacity-0",
+			"translate-y-12"
 		);
 		card.style.animationDelay = `${index * 100}ms`;
 
@@ -128,6 +135,17 @@ export function createProductResults(productlist) {
 		card.appendChild(image);
 		card.appendChild(desc);
 		resultsContainer.appendChild(card);
+
+		// ✅ Animate card in AFTER append
+		requestAnimationFrame(() => {
+			card.classList.add(
+				"animate-in",
+				"fade-in",
+				"slide-in-from-bottom-48",
+				"duration-500"
+			);
+			card.classList.remove("opacity-0", "translate-y-12");
+		});
 
 		index++;
 	}
