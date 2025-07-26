@@ -43,6 +43,7 @@ def productlist():
     if request.method == "POST":
         input = request.get_json()
         print(input)
+        for each in input
         results = find_prod(input, "62000032")
         return jsonify(results)
 
