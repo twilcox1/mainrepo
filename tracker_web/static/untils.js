@@ -95,8 +95,8 @@ export function createProductResults(productlist) {
 				"mt-0.5",
 				"font-poppins",
 				"grid-rows-4",
-				"h-[1082px]",
-				"w-[792px]",
+				"min-h-[1082px]",
+				"min-w-[792px]",
 				"overflow-hidden"
 			);
 		});
