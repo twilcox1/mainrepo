@@ -98,7 +98,8 @@ export function createProductResults(productlist) {
 				"grid-rows-4",
 				"min-h-[1082px]",
 				"min-w-[792px]",
-				"overflow-hidden"
+				"overflow-hidden",
+				"ease-in-out"
 			);
 		});
 	}
@@ -182,7 +183,7 @@ export function createProductResults(productlist) {
 				"rounded",
 				"m-auto",
 				"hover:shadow",
-				"duration-900"
+				"ease-in-out"
 			);
 			card.style.animationDelay = `${index * 100}ms`;
 		});
