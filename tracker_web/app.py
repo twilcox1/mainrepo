@@ -41,7 +41,8 @@ def location():
 @app.route("/productlist")
 def product():
     if request.method == "POST":
-         = request.get_json()
+        input = request.get_json()
+        results = find_prod(input, "62000032")
         return jsonify(results)
 
 
