@@ -74,10 +74,10 @@ export function createProductResults(productlist) {
 	if (!resultsContainer) {
 		resultsContainer = document.createElement("div");
 		resultsContainer.id = "resultscontainer";
-		resultsContainer.classList.add("opacity-0", "y-4");
+		resultsContainer.classList.add("opacity-0", "translate-y-4");
 		productElements.appendChild(resultsContainer);
 		requestAnimationFrame(() => {
-			resultsContainer.classList.remove("opacity-0", "y-4");
+			resultsContainer.classList.remove("opacity-0", "translate-y-4");
 			resultsContainer.classList.add(
 				"animate-in",
 				"fade-in",
@@ -110,7 +110,7 @@ export function createProductResults(productlist) {
 		const desc = product.productdesc;
 		const card = document.createElement("div");
 		card.id = "cardtest";
-		card.classList.add("opacity-0", "y-4");
+		card.classList.add("opacity-0", "translate-y-4");
 		index++;
 		card.dataset.productId = id;
 		const image = document.createElement("img");
@@ -158,29 +158,28 @@ export function createProductResults(productlist) {
 		card.appendChild(textContainer);
 		card.appendChild(image);
 
-		setTimeout(() => {
-			resultsContainer.appendChild(card);
-			requestAnimationFrame(() => {
-				card.classList.add(
-					"animate-in",
-					"fade-in",
-					"duration-200",
-					"grid",
-					"grid-cols-3",
-					"bg-white",
-					"p-2",
-					"w-[358px]",
-					"h-[196px]",
-					"scale-95",
-					"hover:scale-105",
-					"m-10",
-					"rounded",
-					"m-auto",
-					"hover:shadow",
-					"duration-100",
-					`delay-[${index * 100}ms]`
-				);
-			});
-		}, 100);
+		resultsContainer.appendChild(card);
+		requestAnimationFrame(() => {
+			card.classList.remove("opacity-0", "tranlate-y-4");
+			card.classList.add(
+				"animate-in",
+				"fade-in",
+				"duration-200",
+				"grid",
+				"grid-cols-3",
+				"bg-white",
+				"p-2",
+				"w-[358px]",
+				"h-[196px]",
+				"scale-95",
+				"hover:scale-105",
+				"m-10",
+				"rounded",
+				"m-auto",
+				"hover:shadow",
+				"duration-100",
+				`delay-[${index * 100}ms]`
+			);
+		});
 	}
 }
