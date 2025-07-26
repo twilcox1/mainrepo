@@ -159,8 +159,6 @@ export function createProductResults(productlist) {
 			requestAnimationFrame(() => {
 				card.classList.remove("opacity-0");
 				card.classList.add(
-					"animate-in",
-					"fade-in",
 					"grid",
 					"grid-cols-3",
 					"bg-white",
@@ -173,13 +171,9 @@ export function createProductResults(productlist) {
 					"rounded",
 					"m-auto",
 					"hover:shadow",
-					"ease-in-out",
-					"slide-in-from-bottom-48",
-					"fill-mode-forwards"
+					"ease-in-out"
 				);
 			});
 		}
 	}, 1000);
 }
-
-
