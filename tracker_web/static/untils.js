@@ -117,7 +117,7 @@ export function createProductResults(productlist) {
 			"m-auto",
 			"hover:shadow"
 		);
-		card.datasert
+		card.dataset.productId = id
 		const id = product.productid
 		const desc = product.productdesc
 		const image = document.createElement("img");
@@ -162,7 +162,7 @@ export function createProductResults(productlist) {
 			"m-auto"
 		);
 
-		textContainer.appendChild(title);
+		textContainer.appendChild('placeholder');
 		textContainer.appendChild(productDescription);
 		card.appendChild(textContainer);
 		card.appendChild(image);
