@@ -117,7 +117,7 @@ export function createProductResults(productlist) {
 		const desc = product.productdesc;
 		const card = document.createElement("div");
 		card.id = "cardtest";
-		card.classList.add("opacity-0", "translate-y-4", "transition-all");
+		card.classList.add("opacity-0", "transition-all");
 		index++;
 		card.dataset.productId = id;
 		const image = document.createElement("img");
@@ -167,7 +167,7 @@ export function createProductResults(productlist) {
 		resultsContainer.appendChild(card);
 
 		requestAnimationFrame(() => {
-			card.classList.remove("opacity-0", "translate-y-4");
+			card.classList.remove("opacity-0");
 			card.classList.add(
 				"animate-in",
 				"fade-in",
@@ -183,7 +183,8 @@ export function createProductResults(productlist) {
 				"rounded",
 				"m-auto",
 				"hover:shadow",
-				"ease-in-out"
+				"ease-in-out",
+				"slide-in-from-bottom"
 			);
 			card.style.animationDelay = `${index * 100}ms`;
 		});
