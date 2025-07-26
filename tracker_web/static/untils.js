@@ -172,6 +172,8 @@ export function createProductResults(productlist) {
 		card.appendChild(textContainer);
 		card.appendChild(image);
 		resultsContainer.appendChild(card);
-		productElements.appendChild(resultsContainer);
+		setTimeout(() => {
+			productElements.appendChild(resultsContainer);
+		}, 100);
 	}
 }
