@@ -99,6 +99,7 @@ export function createProductResults(productlist) {
 			"slide-in-from-bottom-48"
 		);
 	});
+	let index = 0;
 	for (const product of productlist) {
 		const id = product.productid;
 		const desc = product.productdesc;
@@ -120,7 +121,8 @@ export function createProductResults(productlist) {
 			"rounded",
 			"m-auto",
 			"hover:shadow",
-			"duration-500"
+			"duration-100",
+			"delay-[' + i * 100 + 'ms]"
 		);
 		card.dataset.productId = id;
 		const image = document.createElement("img");
