@@ -92,7 +92,7 @@ export function createSearch() {
 function createResultsContainer() {
 	createCart();
 	createLocationButton();
-	const productElements = document.getElementById("productelements");
+	const productElements = getProductElements();
 	const resultsContainer = document.createElement("div");
 	resultsContainer.id = "resultscontainer";
 	resultsContainer.classList.add(
@@ -503,9 +503,12 @@ function changeSearchHabit(mode = "product") {
 	}
 }
 
-function doesResultsExist() {
+function doesResultsExist(mode = "auto") {
 	let doesdivexist = document.getElementById("resultscontainer");
 	if (doesdivexist) {
+		if (mode === "clear") {
+			doesdivexist.replaceChildren();
+		}
 		return doesdivexist;
 	}
 	doesdivexist = createResultsContainer();
@@ -515,9 +518,6 @@ function doesResultsExist() {
 function getProductElements(mode = "auto") {
 	let productElements = document.getElementById("productelements");
 	if (productElements) {
-		if (mode === "clear") {
-			productElements.replaceChildren();
-		}
 		return productElements;
 	} else {
 		productElements = document.createElement("div");
