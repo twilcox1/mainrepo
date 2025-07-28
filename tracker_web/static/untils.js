@@ -511,7 +511,7 @@ function changeSearchHabit(mode = "product") {
 function doesResultsExist() {
 	let doesdivexist = document.getElementById("resultscontainer");
 	if (doesdivexist) {
-		return true;
+		return doesdivexist;
 	}
 	doesdivexist = createResultsContainer();
 	return doesdivexist;
