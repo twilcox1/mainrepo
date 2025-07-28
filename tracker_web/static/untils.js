@@ -291,7 +291,7 @@ export function createProductResults(productlist) {
 
 export function createCurrentlyTracked(uniqueStores, productList) {
 	let resultsContainer = doesResultsExist("clear");
-	let productElements = getProductElements()
+	let productElements = getProductElements();
 	let storeSelector = document.getElementById("storeselector");
 	if (!storeSelector) {
 		storeSelector = document.createElement("select");
