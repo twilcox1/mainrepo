@@ -495,6 +495,9 @@ function doesResultsExist(mode = "auto") {
 		}
 		return doesdivexist;
 	}
+	if (mode === "dontcreate") {
+		return false;
+	}
 	doesdivexist = createResultsContainer();
 	return doesdivexist;
 }
@@ -504,9 +507,6 @@ function getProductElements(mode = "auto") {
 	if (productElements) {
 		return productElements;
 	} else {
-		if (mode === "dontcreate") {
-			return false;
-		}
 		productElements = document.createElement("div");
 		productElements.id = "productelements";
 		productElements.classList.add(
