@@ -140,6 +140,7 @@ function createResultsContainer() {
 export function createProductSearch(mode = "newsearch") {
 	const bigDiv = document.getElementById("bigdiv");
 	if (!bigDiv) return;
+	const productElements = getProductElements("manual");
 	const productSearch = document.createElement("input");
 	productSearch.id = "productsearch";
 	productSearch.placeholder = "Enter product name";
