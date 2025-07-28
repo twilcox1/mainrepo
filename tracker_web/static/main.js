@@ -4,6 +4,7 @@ import {
 	createCart,
 } from "./untils.js";
 document.addEventListener("DOMContentLoaded", () => {
+	console.log("domisready");
 	createCart();
 	function createZipSearch() {
 		const bigDiv = document.getElementById("bigdiv");
