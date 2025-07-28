@@ -15,26 +15,6 @@ TOKEN_URL = "https://api.kroger.com/v1/connect/oauth2/token"
 
 def main():
     print("hi")
-    # loc_check()
-    # while True:
-    #     choice = input(
-    #         "What would you like to do? \n1. Update Location \n2. Track a new product \n3. Check price history \n4. Perform a price check \n5. Exit \n")
-    #     if choice == "1":
-    #         _ = get_loc()
-    #         save_loc(_)
-    #     elif choice == "2":
-    #         _ = load_loc()
-    #         new_item = (find_prod(_[1]))
-    #         save_prod(new_item)
-    #     elif choice == "3":
-    #         print(load_prod())
-    #     elif choice == "4":
-    #         prod_list = load_prod()
-    #         _ = load_loc()
-    #         new_check = get_price(prod_list, _[1])
-    #         new_csv(new_check)
-    #     elif choice == "5":
-    #         break
 
 
 def get_loc(zip):
@@ -56,29 +36,13 @@ def get_loc(zip):
             address = f"{addr["addressLine1"]} {addr["city"]} {addr["state"]}"
             options.append({f"{address}": f"{result["locationId"]}"})
     return options
-    # options[address] = result["locationId"]
-    # if options != []:
-    #     print(options)
-    #     return options
-    # else:
-    #     options.append({"error": "error"})
-    #     return options
-
-    #     while True:
-    #         try:
-    #             return options[int(input("which store #? "))]
-    #         except:
-    #             continue
-    # elif not checkerror:
-    #     print("Invalid zip code or there is not a kroger location within 100 miles")
-    #     continue
 
 
 def find_prod(product, location):
     accesstoken = get_kroger_token()
     options = []
     seen_ids = set()
-    url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}&filter.limit=12"
+    url = f"https://api.kroger.com/v1/products?filter.term={product}&filter.locationId={str(location)}&filter.limit=24"
     headers = {
         "Authorization": f"Bearer {accesstoken}",
         "Content-Type": "application/json; charset=utf-8"
@@ -132,28 +96,10 @@ def get_price(products, location):
             return "error"
 
     return tracklist
-    # print(regular, promo, prodid)
-    # print(f"{counter} {prod["description"]} {price}")
-
-# print(json.dumps(prodz[], indent=2))
 
 
 def new_csv(list):
-    file_exists = os.path.isfile("price_history.csv")
-    with open("price_history.csv", "a", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=[
-                                "product_id", "description", "regular_price", "promo_price", "date"])
-        if not file_exists:
-            writer.writeheader()
-        for prod_id, info in list.items():
-            row = {
-                "product_id": prod_id,
-                "description": info["description"],
-                "regular_price": info["regular price"],
-                "promo_price": info["promo price"],
-                "date": today,
-            }
-            writer.writerow(row)
+    ...
 
 
 def get_kroger_token():
@@ -184,38 +130,49 @@ def save_loc(x):
 
 
 def load_loc():
-    file_exists = os.path.isfile("location_data.json")
-    if file_exists:
-        with open("location_data.json", "r") as file:
-            return json.load(file)
-    else:
-        return "error"
+    db = get_db()
+    cur = db.execute("SELECT store_id FROM stores")
+    row = cur.fetchone()
+    if row:
+        store_id = row["store_id"]
+    return store_id
 
 
-def save_prod(prods):
-    print(prods)
-    file_exists = os.path.isfile("product_list.csv")
-    with open("product_list.csv", "a", encoding="utf-8", newline="") as file:
-        writer = csv.writer(file)
-        if not file_exists:
-            writer.writerow(["product_id", "product_description"])
-        for product_id, description in prods.items():
-            writer.writerow([product_id, description])
+def save_prod(prods, location):
+    productid = prods["productid"]
+    productdesc = prods["productdesc"]
+
+    db = get_db()
+    cur = db.execute(
+        "SELECT 1 FROM products WHERE product_id = ? AND store_id = ?", (productid, location))
+    exists = cur.fetchone()
+    if not exists:
+        db.execute(
+            "INSERT INTO products (product_id, description, store_id) VALUES (?, ?, ?)", (
+                productid, productdesc, location)
+        )
+        db.commit()
+        db.close()
 
 
 def load_prod():
-    id_list = []
-    desc_list = []
-    file_exists = os.path.isfile("product_list.csv")
-    if file_exists:
-        with open("product_list.csv", "r") as file:
-            reader = csv.DictReader(file)
-            for row in reader:
-                id_list.append(row["product_id"])
-                desc_list.append(row["product_description"])
-    else:
-        return
-    return id_list, desc_list
+    unique_stores = []
+    productlist = []
+    db = get_db()
+    stores = db.execute("SELECT * FROM stores")
+    for store in stores:
+        id = store["store_id"]
+        address = store["address"]
+        unique_stores.append({"store_id": id, "address": address})
+    products = db.execute("SELECT * FROM products")
+    for product in products:
+        product_id = product["product_id"]
+        product_desc = product["description"]
+        store_id = product["store_id"]
+        productlist.append(
+            {"product_id": product_id, "product_desc": product_desc, "store_id": store_id})
+    db.close()
+    return unique_stores, productlist
 
 
 def log_error(err):
@@ -259,6 +216,16 @@ def open_csv():
             os.startfile("price_history.csv")
     else:
         return
+
+
+def remove_product(product):
+    productid = product["productid"]
+    storeid = product["storeid"]
+    db = get_db()
+    db.execute(
+        "DELETE FROM products WHERE product_id = ? AND store_id = ?", (productid, storeid))
+    db.commit()
+    db.close()
 
 
 if __name__ == "__main__":
