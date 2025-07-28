@@ -196,13 +196,9 @@ export function createProductSearch(mode = "newsearch") {
 
 export function createProductResults(productlist) {
 	console.log(productlist);
-	const productElements = document.getElementById("productelements");
-	let resultsContainer = document.getElementById("resultscontainer");
+	const productElements = getProductElements();
+	let resultsContainer = doesResultsExist();
 	console.log("found resultsContainer?", resultsContainer);
-	if (!resultsContainer) {
-		resultsContainer = createResultsContainer();
-	}
-
 	for (const product of productlist) {
 		const id = product.productid;
 		const desc = product.productdesc;
