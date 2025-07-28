@@ -178,10 +178,7 @@ export function createProductSearch(mode = "newsearch") {
 	if (mode === "newsearch") {
 		productButton.addEventListener("click", () => {
 			const searchvalue = document.getElementById("productsearch").value;
-			let doesdivexist = document.getElementById("resultscontainer");
-			if (doesdivexist) {
-				doesdivexist.replaceChildren();
-			}
+			let doesdivexist = doesResultsExist("clear");
 			fetch("/productlist", {
 				method: "POST",
 				headers: {
@@ -293,11 +290,8 @@ export function createProductResults(productlist) {
 }
 
 export function createCurrentlyTracked(uniqueStores, productList) {
-	let resultsContainer = document.getElementById("resultscontainer");
-	if (resultsContainer) {
-		resultsContainer.replaceChildren();
-	}
-	let productElements = document.getElementById("productelements");
+	let resultsContainer = doesResultsExist("clear");
+	let productElements = getProductElements()
 	let storeSelector = document.getElementById("storeselector");
 	if (!storeSelector) {
 		storeSelector = document.createElement("select");
