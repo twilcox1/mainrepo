@@ -513,6 +513,7 @@ function doesResultsExist() {
 	if (doesdivexist) {
 		return true;
 	}
+	doesdivexist = create
 	return false;
 }
 
