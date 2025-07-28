@@ -26,6 +26,9 @@ export function createCart() {
 	const bigDiv = document.getElementById("bigdiv");
 	const cartbutton = document.createElement("button");
 	let doesdivexist = doesResultsExist("dontcreate");
+	if (doesdivexist) {
+		doesResultsExist("clear");
+	}
 	cartbutton.id = "cartbutton";
 	cartbutton.classList.add(
 		"fixed",
