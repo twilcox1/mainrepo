@@ -513,8 +513,8 @@ function doesResultsExist() {
 	if (doesdivexist) {
 		return true;
 	}
-	doesdivexist = create
-	return false;
+	doesdivexist = createResultsContainer();
+	return doesdivexist;
 }
 
 function getProductElements(mode = "auto") {
