@@ -65,10 +65,7 @@ export function createSearch() {
 	let cartButton = document.getElementById("cartbutton");
 	const bigDiv = document.getElementById("bigdiv");
 	const searchButton = document.createElement("button");
-	let doesdivexist = document.getElementById("resultscontainer");
-	if (doesdivexist) {
-		doesdivexist.replaceChildren();
-	}
+	let doesdivexist = doesResultsExist("clear");
 	searchButton.id = "searchbutton";
 	searchButton.classList.add(
 		"fixed",
