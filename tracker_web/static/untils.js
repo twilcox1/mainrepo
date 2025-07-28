@@ -46,9 +46,7 @@ export function createCart() {
 	cartbutton.innerHTML = `<img src="/static/cart.svg" alt="cart" class="w-6 h-6" />`;
 	cartbutton.addEventListener("click", () => {
 		changeSearchHabit("history");
-		if (!doesResultsExist()) {
-			createResultsContainer();
-		}
+		doesResultsExist();
 		fetch("/load-products")
 			.then((res) => res.json())
 			.then((data) => {
