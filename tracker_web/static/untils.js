@@ -518,6 +518,9 @@ function doesResultsExist() {
 function getProductElements(mode = "auto") {
 	let productElements = document.getElementById("productelements");
 	if (productElements) {
+		if (mode === "clear") {
+			productElements.replaceChildren();
+		}
 		return productElements;
 	} else {
 		productElements = document.createElement("div");
