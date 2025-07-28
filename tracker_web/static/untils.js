@@ -462,10 +462,7 @@ function searchNew() {
 	const newButton = document.getElementById("productbutton");
 	newButton.addEventListener("click", () => {
 		const searchvalue = document.getElementById("productsearch").value;
-		let doesdivexist = document.getElementById("resultscontainer");
-		if (doesdivexist) {
-			doesdivexist.replaceChildren();
-		}
+		let doesdivexist = doesResultsExist("clear");
 		fetch("/productlist", {
 			method: "POST",
 			headers: {
