@@ -6,6 +6,7 @@ import {
 document.addEventListener("DOMContentLoaded", () => {
 	console.log("domisready");
 	createCart();
+	console.log("bigDiv?", document.getElementById("bigdiv"));
 	function createZipSearch() {
 		const bigDiv = document.getElementById("bigdiv");
 		const zipelements = document.createElement("div");
