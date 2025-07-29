@@ -82,3 +82,8 @@ def delete_product():
     productinfo = request.get_json()
     remove_product(productinfo)
     return jsonify({"status": "ok"})
+
+
+@app.route("get-locations")
+def get_locations():
+    

@@ -288,57 +288,7 @@ export function createProductResults(productlist) {
 export function createCurrentlyTracked(uniqueStores, productList) {
 	let resultsContainer = doesResultsExist("clear");
 	let productElements = getProductElements();
-	let storeSelector = document.getElementById("storeselector");
-	if (!storeSelector) {
-		storeSelector = document.createElement("select");
-		storeSelector.id = "storeselector";
-		storeSelector.classList.add(
-			"h-10",
-			"p-2",
-			"font-poppins",
-			"rounded-md",
-			"shadow-md",
-			"text-sm",
-			"pr-8"
-		);
-		const defaultOption = document.createElement("option");
-		defaultOption.textContent = "All stores...";
-		defaultOption.selected = true;
-		defaultOption.value = "all";
-		storeSelector.appendChild(defaultOption);
-		for (const store of uniqueStores) {
-			const options = document.createElement("option");
-			options.value = store.store_id;
-			options.textContent = store.address;
-			storeSelector.appendChild(options);
-		}
-		storeSelector.addEventListener("change", (event) => {
-			const allCards = document.querySelectorAll("[data-storeid]");
-			const selectedValue = event.target.value;
-			console.log(selectedValue);
-			if (selectedValue === "all") {
-				for (const card of allCards) {
-					card.classList.remove("hidden");
-				}
-			} else {
-				const hidecards = document.querySelectorAll(
-					`[data-storeid]:not([data-storeid="${selectedValue}"])`
-				);
-				const showcards = document.querySelectorAll(
-					`[data-storeid="${selectedValue}"]`
-				);
-				for (const card of hidecards) {
-					card.classList.add("hidden");
-				}
-				for (const card of showcards) {
-					card.classList.remove("hidden");
-				}
-			}
-		});
-		const spacer = document.createTextNode(" ");
-		productElements.insertBefore(spacer, resultsContainer);
-		productElements.insertBefore(storeSelector, resultsContainer);
-	}
+	let storeSelector = doesSelectorExist();
 	for (const product of productList) {
 		const productId = product.product_id;
 		const desc = product.product_desc;
@@ -444,6 +394,7 @@ function sortCards(storeId) {
 }
 
 function searchFilter() {
+	let resultsContainer = doesResultsExist("dontcreate");
 	document.getElementById("storeselector").value = "all";
 	const allCards = document.querySelectorAll("[data-productdesc]");
 	const searchResults = document
@@ -527,5 +478,62 @@ function getProductElements(mode = "auto") {
 		} else if (mode === "manual") {
 			return productElements;
 		}
+	}
+}
+
+function doesSelectorExist(mode = "auto") {
+	let productElements = getProductElements();
+	let storeSelector = document.getElementById("storeselector");
+	if (storeSelector) {
+		return storeSelector;
+	} else if (!storeSelector) {
+		storeSelector = document.createElement("select");
+		storeSelector.id = "storeselector";
+		storeSelector.classList.add(
+			"h-10",
+			"p-2",
+			"font-poppins",
+			"rounded-md",
+			"shadow-md",
+			"text-sm",
+			"pr-8"
+		);
+		const defaultOption = document.createElement("option");
+		defaultOption.textContent = "All stores...";
+		defaultOption.selected = true;
+		defaultOption.value = "all";
+		storeSelector.appendChild(defaultOption);
+		for (const store of uniqueStores) {
+			const options = document.createElement("option");
+			options.value = store.store_id;
+			options.textContent = store.address;
+			storeSelector.appendChild(options);
+		}
+		storeSelector.addEventListener("change", (event) => {
+			const allCards = document.querySelectorAll("[data-storeid]");
+			const selectedValue = event.target.value;
+			console.log(selectedValue);
+			if (selectedValue === "all") {
+				for (const card of allCards) {
+					card.classList.remove("hidden");
+				}
+			} else {
+				const hidecards = document.querySelectorAll(
+					`[data-storeid]:not([data-storeid="${selectedValue}"])`
+				);
+				const showcards = document.querySelectorAll(
+					`[data-storeid="${selectedValue}"]`
+				);
+				for (const card of hidecards) {
+					card.classList.add("hidden");
+				}
+				for (const card of showcards) {
+					card.classList.remove("hidden");
+				}
+			}
+		});
+		const spacer = document.createTextNode(" ");
+		productElements.insertBefore(spacer, resultsContainer);
+		productElements.insertBefore(storeSelector, resultsContainer);
 	}
 }

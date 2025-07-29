@@ -131,11 +131,12 @@ def save_loc(x):
 
 def load_loc():
     db = get_db()
-    cur = db.execute("SELECT store_id FROM stores")
-    row = cur.fetchone()
+    cur = db.execute("SELECT * FROM stores")
+    row = cur.fetchall()
     if row:
-        store_id = row["store_id"]
-    return store_id
+        for store in row:
+        store_id = store["store_id"]
+        address = store["address"]
 
 
 def save_prod(prods, location):
