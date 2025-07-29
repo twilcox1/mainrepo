@@ -4,7 +4,7 @@ from flask import Flask, flash, redirect, render_template, request, session, jso
 from flask_session import Session
 from werkzeug.security import check_password_hash, generate_password_hash
 import sqlite3
-from dothework import find_prod, get_loc, save_loc, save_prod, load_prod, remove_product
+from dothework import find_prod, get_loc, save_loc, save_prod, load_prod, remove_product, load_loc
 
 
 app = Flask(__name__)
@@ -86,4 +86,5 @@ def delete_product():
 
 @app.route("get-locations")
 def get_locations():
-    
+    stores = load_loc()
+    return jsonify(stores)
